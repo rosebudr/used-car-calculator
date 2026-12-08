@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>문의하기 | YourTools (유어툴즈)</title>
+<meta name="description" content="YourTools 계산 오류 제보, 최신 세법·요율 반영 요청, 신규 도구 제안 및 운영 문의">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yourtools.co.kr/contact">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/pages.css">
+</head>
+<body>
+<nav class="yt-gnb" aria-label="YourTools 상단 메뉴">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <span class="yt-breadcrumb-current">문의하기</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">서비스 소개</a>
+      <a href="/privacy" class="yt-gnb-link yt-hide-mobile">개인정보처리방침</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+
+<main class="yt-doc-wrap">
+  <article class="yt-doc-card">
+    <h1>문의하기</h1>
+    <p class="yt-doc-meta">YourTools 운영팀 · 응답 기준: 영업일 1~2일 이내</p>
+
+    <p>계산기 산식 오류 제보, 개정 세법·최저임금·보험요율 업데이트 요청, 새로운 웹 도구 제안 및 기타 운영 문의는 아래 이메일로 보내주시면 빠르게 확인하겠습니다.</p>
+
+    <div class="yt-info-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+      <div>
+        <div style="font-size:12.5px;color:#64748b;">공식 운영 이메일</div>
+        <div style="font-size:17px;font-weight:700;color:#0f172a;">aringding@naver.com</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="mailto:aringding@naver.com?subject=[YourTools]%20문의%20및%20제보" style="display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:8px;background:#1d4ed8;color:#ffffff;text-decoration:none;font-size:13.5px;font-weight:600;">메일 보내기</a>
+        <button type="button" id="copyEmailBtn" style="height:38px;padding:0 14px;border-radius:8px;border:1px solid #cbd5e1;background:#ffffff;color:#0f172a;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;">주소 복사</button>
+      </div>
+    </div>
+
+    <h2>문의 시 함께 보내주시면 좋은 정보</h2>
+    <ul>
+      <li><strong>계산 결과 오류 제보</strong>: 이용하신 도구 주소(URL), 입력하신 조건 값, 예상 결과와 다른 항목</li>
+      <li><strong>제도·요율 개정 반영 요청</strong>: 관련 법령 또는 공공기관 고시 출처</li>
+      <li><strong>화면 표시·모바일 오류</strong>: 사용 중인 기기 및 브라우저 종류</li>
+    </ul>
+
+    <h2>개인정보 안내</h2>
+    <p>문의 메일을 통해 전달된 회신용 이메일 주소와 문의 내용은 답변 처리 목적에 한해서만 사용되며, 관련 내용은 <a href="/privacy">개인정보처리방침</a>을 따릅니다.</p>
+  </article>
+</main>
+
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">일상·금융·세금·건강 무료 웹 도구 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+document.getElementById('copyEmailBtn').addEventListener('click', function () {
+  var btn = this;
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText('aringding@naver.com').then(function () {
+      btn.textContent = '복사됨';
+      setTimeout(function () { btn.textContent = '주소 복사'; }, 1800);
+    });
+  }
+});
+</script>
+<script defer src="/shared/portal.js"></script>
+</body>
+</html>

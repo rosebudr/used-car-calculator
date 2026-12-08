@@ -1,0 +1,3368 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>주식 물타기 계산기 2026 - 평단가 낮추기·추가매수 역산·목표 수익률 탈출 시뮬레이터</title>
+
+<!-- SEO 최적화 메타태그 (구글, 네이버 서치어드바이저, 토스 검색 최적화) -->
+<meta name="description" content="주식 물타기 평단가 계산기 및 목표 수익률 시뮬레이터. 보유 단가와 수량, 추가 매수 단가 입력 시 물타기 후 평단가 및 평단 하락률 1초 산출. 목표 평단가 도달을 위한 필요 매수금액·수량 역산, 손익분기점 탈출 및 목표 수익률 매도가 정밀 계산.">
+<meta name="keywords" content="주식 물타기 계산기, 주식 평단가 계산기, 물타기 계산법, 주식 추가매수 계산기, 목표 평단가 계산기, 주식 불타기 계산기, 주식 평단 낮추기, 주식 분할매수 계산기, 주식 본전 탈출, 주식 목표수익률 계산기, 코스피 물타기, 미국주식 물타기">
+<meta name="author" content="글로벌 주식 금융 퀀트 리서치">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/stock-water-calculator">
+
+<!-- Open Graph (카카오톡, 네이버 블로그/카페, 토스 인앱 브라우저 공유 최적화) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="주식 물타기 평단가 & 목표 수익률 계산 포털">
+<meta property="og:title" content="주식 물타기 계산기 | 평단가 낮추기·추가매수 역산·목표 수익률 정밀 계산">
+<meta property="og:description" content="현재 물려있는 주식, 추가 매수하면 평단가가 얼마가 될까? 목표 평단가 만들기 필요 자금 역산 및 본전 탈출 목표가 1초 무료 계산.">
+<meta property="og:url" content="https://yourtools.co.kr/stock-water-calculator">
+<meta property="og:image" content="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="주식 물타기 계산기 - 평단가 낮추기 & 목표 수익률 탈출 시뮬레이터">
+<meta name="twitter:description" content="주식 추가 매수 시 변경 평단가, 손익분기점, 목표 수익률 달성 매도가 자동 계산. 분할 매수 퀀트 시뮬레이션 무료 제공.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80">
+
+<!-- 포털 검색엔진 소유권 확인 태그 슬롯 -->
+<meta name="naver-site-verification" content="naver_stockwater_verification_code">
+<meta name="google-site-verification" content="google_stockwater_verification_code">
+
+<!-- 구글 애드센스 공식 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- 구조화된 데이터 1: WebApplication Schema (구글 리치 검색 결과) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "주식 물타기 평단가 및 목표 수익률 정밀 계산기",
+  "url": "https://yourtools.co.kr/stock-water-calculator",
+  "description": "국내주식 및 미국주식 물타기(추가 매수) 시 변경 평단가, 평단가 하락률, 목표 평단가 도달 필요 수량 역산, 목표 수익률 매도가 및 손익분기점을 정밀 계산하는 온라인 금융 도구",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- 구조화된 데이터 2: FAQPage Schema (네이버/구글 검색창 아코디언 노출로 상위노출 CTR 극대화) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "주식 물타기 평단가는 어떤 공식으로 계산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "물타기 후 새로운 평균 매수단가(평단가)는 '(기존 총 매수금액 + 추가 매수금액) ÷ (기존 보유수량 + 추가 매수수량)'으로 계산됩니다. 예를 들어 10만 원에 10주를 매수한 상태(총 100만 원)에서 주가가 6만 원으로 하락했을 때 10주를 추가 매수(총 60만 원)하면, 총 매수금액 160만 원을 총 20주로 나누어 새 평단가는 8만 원이 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "목표 평단가를 만들기 위해 얼마를 더 사야 하는지 역산할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 가능합니다. 본 계산기의 '목표 평단가 역산' 모드를 이용하면 원하는 목표 평단가를 입력했을 때 현재 추가 매수 단가 기준으로 몇 주를 얼마의 자금으로 매수해야 하는지 자동으로 역산해 드립니다. 단, 목표 평단가는 추가 매수 단가보다 높아야 물리적으로 달성 가능합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "물타기와 불타기의 차이점은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "물타기(Averaging Down)는 주가가 하락했을 때 추가 매수하여 평균 매수단가를 낮추고 반등 시 빠른 탈출을 노리는 전략입니다. 반면 불타기(Averaging Up)는 주가가 상승 추세에 있을 때 수익을 극대화하기 위해 추가 매수하는 피라미딩 전략입니다. 물타기는 하락 추세가 지속될 경우 손실이 급격히 커질 위험이 있으므로 철저한 분할 매수와 손절선 원칙이 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "물타기 후 본전 탈출을 위한 손익분기점 매도가는 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "단순 물타기 평단가에 증권사 매매 수수료(약 0.015%)와 유관기관 제비용, 그리고 주식 매도 시 발생하는 증권거래세(국내주식 기준)를 가산하여 계산합니다. 본 계산기에서는 거래 수수료 및 거래세 반영 옵션을 제공하여 1원의 오차도 없는 실질 손익분기 탈출 가격을 확인하실 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "미국 주식(소수점 매수)이나 달러 환율도 적용 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 통화 단위를 달러($)로 변경하여 미국 주식 및 소수점 매수 단가를 손쉽게 계산하실 수 있습니다. 해외주식은 별도의 증권거래세가 없으며 미국 증권거래위원회(SEC Fee) 등 미세한 제비용만 차감되므로 수수료율 설정을 통해 정확한 산출이 가능합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "물타기를 할 때 가장 주의해야 할 리스크는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가장 큰 위험은 기업의 펀더멘털 훼손이나 상장폐지 위기 종목에서 무한정 물타기를 진행하여 계좌 비중이 과도하게 쏠리는 것입니다. 물타기는 반드시 기업 가치에 이상이 없고 시장 전체의 하락으로 일시적 조정을 겪는 우량주에 한해, 총 투자 자금의 한도를 정해두고 3~4회에 나누어 분할 매수하는 것이 안전합니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- 구조화된 데이터 3: HowTo Schema (물타기 분할매수 전략 5단계) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "성공적인 주식 물타기 및 평단가 관리 5단계 가이드",
+  "description": "주가 하락 시 감정적 매수를 피하고 합리적인 평단가 희석을 통해 본전 탈출 및 수익 전환을 달성하는 체계적인 5단계 프로세스",
+  "step": [
+    {"@type": "HowToStep", "name": "보유 주식 단가 및 비중 점검", "text": "현재 계좌에서 해당 종목이 차지하는 비중과 기존 보유 평단가, 총 손실률을 정확히 파악합니다."},
+    {"@type": "HowToStep", "name": "지지선 및 반등 모멘텀 확인", "text": "하락이 멈추지 않은 상태에서 물타지 않고, 주요 지지선 형성 및 거래량 증가 등 기술적 반등 신호를 확인합니다."},
+    {"@type": "HowToStep", "name": "계산기를 통한 변경 평단가 시뮬레이션", "text": "추가 투입 가능 예산에 맞춰 물타기 후 낮아지는 평단가와 목표 탈출 가격을 계산기로 미리 시뮬레이션합니다."},
+    {"@type": "HowToStep", "name": "계획적 분할 매수 집행", "text": "한 번에 모든 현금을 투입하지 않고 1차, 2차, 3차로 나누어 정해진 가격대에서 규칙적으로 분할 매수합니다."},
+    {"@type": "HowToStep", "name": "손익분기점 도달 시 비중 축소 및 원칙적 익절", "text": "물타기로 평단가가 낮아져 본전 또는 목표 수익률(+3~5%)에 도달하면 욕심내지 않고 물타기했던 수량을 우선 매도하여 현금을 회수합니다."}
+  ]
+}
+</script>
+
+<!-- 웹폰트: Noto Sans KR -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ─── 디자인 시스템 변수 ─── */
+:root {
+  --primary-navy: #090d16;
+  --primary-card: #0f172a;
+  --primary-blue: #2563eb;
+  --primary-blue-dark: #1d4ed8;
+  --primary-blue-light: #3b82f6;
+  --primary-subtle: #eff6ff;
+  --stock-red: #ef4444;       /* 주식 상승/매수 레드 (한국 증시 기준) */
+  --stock-red-bg: #fef2f2;
+  --stock-blue: #3b82f6;      /* 주식 하락/물타기 블루 */
+  --stock-blue-bg: #eff6ff;
+  --accent-emerald: #10b981;
+  --accent-emerald-bg: #ecfdf5;
+  --accent-amber: #f59e0b;
+  --accent-amber-bg: #fffbeb;
+  --bg-slate: #f8fafc;
+  --card-bg: #ffffff;
+  --text-main: #0f172a;
+  --text-sub: #475569;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --border-focus: #3b82f6;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --container-max: 1040px;
+}
+
+/* ─── 기본 리셋 & 타이포그래피 (모바일 줄바꿈 및 글자 밀림 원천 방지) ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+body {
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Malgun Gothic', sans-serif;
+  background-color: var(--bg-slate);
+  color: var(--text-main);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, select {
+  font-family: inherit;
+}
+
+.num-font {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.3px;
+}
+
+/* ─── 상단 네비게이션 바 ─── */
+.top-navbar {
+  background: #090d16;
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.top-navbar-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .top-navbar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 14px;
+  }
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand-badge {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.brand-title {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.brand-title span {
+  color: #60a5fa;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .nav-menu {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 12px;
+  }
+  .nav-menu::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.nav-menu a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: color 0.15s;
+  white-space: nowrap;
+}
+
+.nav-menu a:hover {
+  color: #60a5fa;
+}
+
+.nav-cta {
+  background: rgba(37, 99, 235, 0.2);
+  color: #93c5fd !important;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+}
+
+.nav-cta:hover {
+  background: rgba(37, 99, 235, 0.35);
+  color: #ffffff !important;
+}
+
+/* ─── 데스크톱 양쪽 스카이스크래퍼 광고 (좌/우 플로팅 배너) ─── */
+.skyscraper-ad-wrapper {
+  display: none;
+  position: fixed;
+  top: 90px;
+  width: 160px;
+  height: 600px;
+  z-index: 50;
+}
+
+@media (min-width: 1480px) {
+  .skyscraper-ad-wrapper {
+    display: block;
+  }
+  .skyscraper-ad-left {
+    left: calc(50% - (var(--container-max) / 2) - 180px);
+  }
+  .skyscraper-ad-right {
+    right: calc(50% - (var(--container-max) / 2) - 180px);
+  }
+}
+
+.skyscraper-inner {
+  width: 160px;
+  height: 600px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 4px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.skyscraper-inner .ad-tag {
+  font-size: 10px;
+  color: #94a3b8;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.skyscraper-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 540px;
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 8px;
+  color: #64748b;
+}
+
+.skyscraper-placeholder .ad-icon {
+  font-size: 28px;
+  color: #ef4444;
+}
+
+.skyscraper-placeholder .ad-text-main {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.4;
+}
+
+.skyscraper-placeholder .ad-text-sub {
+  font-size: 11px;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.skyscraper-placeholder .ad-btn {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 4px;
+  text-decoration: none;
+  margin-top: 6px;
+}
+
+/* ─── 메인 히어로 섹션 ─── */
+header.hero-section {
+  background: linear-gradient(145deg, #090d16 0%, #0f172a 45%, #1e293b 100%);
+  color: #ffffff;
+  padding: 44px 20px 54px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  width: 100%;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  header.hero-section {
+    padding: 28px 14px 40px;
+  }
+}
+
+header.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -30%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  max-width: 100vw;
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-inner {
+  max-width: 820px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+.hero-badge-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  padding: 5px 14px;
+  margin-bottom: 16px;
+  font-size: 12.5px;
+  color: #cbd5e1;
+}
+
+.hero-badge-tag {
+  background: #ef4444;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+h1.hero-title {
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.35;
+  letter-spacing: -0.8px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 640px) {
+  h1.hero-title {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+  }
+}
+
+.hero-title .highlight-red {
+  color: #f87171;
+}
+
+.hero-title .highlight-blue {
+  color: #60a5fa;
+}
+
+p.hero-desc {
+  font-size: 14.5px;
+  color: #94a3b8;
+  line-height: 1.6;
+  max-width: 680px;
+  margin: 0 auto 20px;
+}
+
+@media (max-width: 640px) {
+  p.hero-desc {
+    font-size: 13px;
+  }
+}
+
+.hero-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+}
+
+@media (max-width: 500px) {
+  .hero-stats-bar {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+.hero-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-stat-label {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.hero-stat-value {
+  font-size: 14px;
+  font-weight: 800;
+  color: #38bdf8;
+}
+
+/* ─── 상단 리더보드 디스플레이 광고 배너 ─── */
+.top-ad-banner {
+  max-width: var(--container-max);
+  margin: 20px auto 0;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.ad-slot-box {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.ad-slot-box .ad-tag {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+
+.ad-fallback-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 1px solid #dbeafe;
+  border-radius: var(--radius-sm);
+  padding: 12px 18px;
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .ad-fallback-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 12px;
+  }
+}
+
+.ad-fallback-text strong {
+  color: #1e3a8a;
+  font-size: 14px;
+}
+
+.ad-fallback-text p {
+  color: #475569;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.ad-fallback-btn {
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* ─── 메인 컨테이너 레이아웃 ─── */
+.main-wrapper {
+  max-width: var(--container-max);
+  margin: 24px auto 40px;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  box-sizing: border-box;
+}
+
+/* ─── 모드 탭 네비게이션 ─── */
+.mode-tabs-container {
+  display: flex;
+  background: #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 4px;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.mode-tab-btn {
+  flex: 1;
+  padding: 12px 10px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  color: var(--text-sub);
+  text-align: center;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .mode-tab-btn {
+    font-size: 12.5px;
+    padding: 10px 4px;
+  }
+}
+
+.mode-tab-btn.active {
+  background: #ffffff;
+  color: var(--primary-blue-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.mode-tab-btn:hover:not(.active) {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* ─── 계산기 카드 ─── */
+.calc-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  padding: 28px 24px;
+  position: relative;
+}
+
+@media (max-width: 640px) {
+  .calc-card {
+    padding: 20px 14px;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.card-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card-header-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-header-title h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.currency-toggle-wrap {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.currency-btn {
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 999px;
+  color: var(--text-sub);
+}
+
+.currency-btn.active {
+  background: var(--primary-blue);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── 입력 그리드 폼 ─── */
+.input-grid-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+  .input-grid-2col {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.input-group-panel {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.panel-title .badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.badge-hold {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-add {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.input-field-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+
+.field-label small {
+  font-weight: 500;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.input-control-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-control-box input {
+  width: 100%;
+  padding: 12px 44px 12px 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-main);
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  box-sizing: border-box;
+}
+
+.input-control-box input:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.input-unit-tag {
+  position: absolute;
+  right: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* 빠른 증감 칩 버튼들 */
+.quick-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.chip-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-sub);
+  transition: all 0.15s;
+}
+
+.chip-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: var(--text-main);
+}
+
+/* 세부 옵션 아코디언 (수수료, 세금) */
+.options-details {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 22px;
+}
+
+.options-toggle-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+
+.options-content {
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #cbd5e1;
+}
+
+@media (max-width: 600px) {
+  .options-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.options-content.open {
+  display: grid;
+}
+
+/* 계산 & 초기화 버튼 바 */
+.calc-action-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.btn-primary-calc {
+  flex: 3;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.25);
+  transition: all 0.15s;
+  text-align: center;
+}
+
+.btn-primary-calc:hover {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+  transform: translateY(-1px);
+}
+
+.btn-reset {
+  flex: 1;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: var(--text-sub);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  transition: all 0.15s;
+  text-align: center;
+}
+
+.btn-reset:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+/* ─── 계산 결과 대시보드 ─── */
+.result-section {
+  background: #0f172a;
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 24px;
+}
+
+@media (max-width: 640px) {
+  .result-section {
+    padding: 18px 14px;
+  }
+}
+
+.result-main-highlight {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #334155;
+}
+
+@media (max-width: 600px) {
+  .result-main-highlight {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.result-highlight-card {
+  background: #1e293b;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  border: 1px solid #334155;
+}
+
+.result-highlight-card.target-card {
+  border-color: rgba(59, 130, 246, 0.5);
+  background: linear-gradient(145deg, #1e293b 0%, rgba(37, 99, 235, 0.15) 100%);
+}
+
+.res-card-label {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.res-card-value {
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+
+@media (max-width: 480px) {
+  .res-card-value {
+    font-size: 20px;
+  }
+}
+
+.res-card-sub {
+  font-size: 12px;
+  color: #cbd5e1;
+  margin-top: 4px;
+}
+
+.val-down {
+  color: #60a5fa;
+}
+
+.val-up {
+  color: #f87171;
+}
+
+.val-gold {
+  color: #fbbf24;
+}
+
+/* 결과 상세 그리드 */
+.result-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .result-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.detail-stat-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-sm);
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.detail-stat-label {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.detail-stat-val {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #f1f5f9;
+}
+
+/* 목표 수익률 시뮬레이션 인터랙티브 바 */
+.target-profit-box {
+  background: #1e293b;
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  border: 1px solid #334155;
+  margin-top: 16px;
+}
+
+.target-profit-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 800;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.target-preset-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.target-chip {
+  background: #334155;
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  transition: all 0.15s;
+}
+
+.target-chip.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.target-custom-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.target-custom-input-wrap input {
+  max-width: 120px;
+  padding: 8px 12px;
+  background: #0f172a;
+  border: 1px solid #475569;
+  border-radius: var(--radius-sm);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.target-calc-outcome {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background: #0f172a;
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+
+@media (max-width: 500px) {
+  .target-calc-outcome {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 결과 복사 및 공유 */
+.result-share-bar {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.btn-share {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.15s;
+}
+
+.btn-share:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ─── 주가 변동 민감도 시뮬레이션 표 ─── */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 16px 0;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.sim-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 13px;
+}
+
+.sim-table th, .sim-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sim-table th {
+  background: #f1f5f9;
+  color: var(--text-sub);
+  font-weight: 700;
+  text-align: right;
+}
+
+.sim-table th:first-child, .sim-table td:first-child {
+  text-align: left;
+}
+
+.sim-table tr.highlight-zero {
+  background: #eff6ff;
+  font-weight: 800;
+}
+
+/* ─── N차 분할 매수 시뮬레이터 테이블 ─── */
+.multistep-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.multistep-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 1fr 1fr 40px;
+  gap: 8px;
+  align-items: center;
+  background: #f8fafc;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 640px) {
+  .multistep-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}
+
+.btn-row-del {
+  color: #ef4444;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-add-step {
+  align-self: flex-start;
+  background: #eff6ff;
+  border: 1px dashed #3b82f6;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+}
+
+/* ─── 추가 광고 슬롯 디자인 (인콘텐츠, 인아티클, 섹션간 배너) ─── */
+.infeed-ad-box {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  margin: 24px 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.infeed-ad-box .ad-tag {
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.ad-slot-card {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin: 18px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ad-slot-card .ad-tag {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.ad-article-slot {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  margin: 28px 0;
+  text-align: center;
+}
+
+.ad-article-slot .ad-tag {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+
+.ad-footer-leaderboard {
+  max-width: var(--container-max);
+  margin: 40px auto 0;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+/* ─── 고품질 금융 가이드 본문 섹션 (애드센스 승인 필수 콘텐츠) ─── */
+.guide-article {
+  background: #ffffff;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  padding: 36px 30px;
+  margin-top: 10px;
+}
+
+@media (max-width: 640px) {
+  .guide-article {
+    padding: 24px 16px;
+  }
+}
+
+.guide-article h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.guide-article h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 26px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.guide-article p {
+  font-size: 15px;
+  color: #334155;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.guide-article ul, .guide-article ol {
+  margin: 12px 0 20px 24px;
+  color: #334155;
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+
+.guide-article li {
+  margin-bottom: 8px;
+}
+
+.formula-callout {
+  background: #f8fafc;
+  border-left: 4px solid #2563eb;
+  padding: 16px 20px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin: 18px 0;
+  font-family: 'Consolas', monospace;
+  font-size: 14.5px;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.tip-box {
+  background: var(--accent-emerald-bg);
+  border: 1px solid #a7f3d0;
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin: 20px 0;
+}
+
+.tip-box-title {
+  font-weight: 800;
+  color: #065f46;
+  font-size: 14.5px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tip-box-desc {
+  font-size: 13.5px;
+  color: #047857;
+  line-height: 1.6;
+}
+
+.warning-box {
+  background: var(--stock-red-bg);
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin: 20px 0;
+}
+
+.warning-box-title {
+  font-weight: 800;
+  color: #991b1b;
+  font-size: 14.5px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.warning-box-desc {
+  font-size: 13.5px;
+  color: #b91c1c;
+  line-height: 1.6;
+}
+
+/* ─── FAQ 아코디언 ─── */
+.faq-section {
+  margin-top: 36px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  transition: background 0.15s;
+}
+
+.faq-question:hover {
+  background: #f1f5f9;
+}
+
+.faq-answer {
+  display: none;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.75;
+  border-top: 1px solid var(--border-color);
+  background: #ffffff;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-icon {
+  font-size: 12px;
+  transition: transform 0.2s;
+  color: var(--text-muted);
+}
+
+/* ─── 접속 시 환영 모달 전면 광고창 (Welcome Interstitial Ad Modal) ─── */
+.welcome-ad-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.welcome-ad-box {
+  background: #ffffff;
+  border-radius: var(--radius-xl);
+  max-width: 480px;
+  width: 100%;
+  padding: 24px;
+  position: relative;
+  box-shadow: var(--shadow-xl);
+  text-align: center;
+  animation: modalPop 0.25s ease-out;
+}
+
+@keyframes modalPop {
+  0% { transform: scale(0.92); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.welcome-ad-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: var(--text-sub);
+  transition: all 0.15s;
+}
+
+.welcome-ad-close:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+.welcome-icon-ring {
+  width: 52px;
+  height: 52px;
+  background: #fef2f2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin: 0 auto 12px;
+}
+
+.welcome-ad-box h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 6px;
+}
+
+.welcome-ad-box p {
+  font-size: 13px;
+  color: var(--text-sub);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.welcome-ad-slot-frame {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 12px;
+  margin-bottom: 18px;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcome-modal-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  transition: background 0.15s;
+}
+
+.welcome-modal-btn:hover {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+}
+
+.welcome-modal-footer-opts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.welcome-modal-footer-opts label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* ─── 모바일 하단 플로팅 앵커 배너 ─── */
+.mobile-anchor-ad {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border-top: 1px solid #cbd5e1;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 99;
+  padding: 8px 12px;
+}
+
+@media (max-width: 768px) {
+  .mobile-anchor-ad {
+    display: block;
+  }
+}
+
+.anchor-ad-inner {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.anchor-ad-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.anchor-ad-badge {
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.anchor-ad-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e293b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.anchor-ad-close {
+  color: #94a3b8;
+  font-size: 14px;
+  padding: 4px;
+}
+
+/* ─── 정책 모달 (개인정보처리방침, 이용약관, 면책조항) ─── */
+.policy-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 1100;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.policy-modal-overlay.open {
+  display: flex;
+}
+
+.policy-modal-content {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 640px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 28px 24px;
+  position: relative;
+  box-shadow: var(--shadow-xl);
+}
+
+.policy-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--text-sub);
+}
+
+.policy-modal-content h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 16px;
+}
+
+.policy-modal-content p, .policy-modal-content li {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.policy-modal-content h4 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 16px 0 8px;
+}
+
+/* ─── 푸터 ─── */
+footer.site-footer {
+  background: #090d16;
+  border-top: 1px solid #1e293b;
+  color: #94a3b8;
+  padding: 40px 20px 70px;
+  margin-top: 60px;
+}
+
+@media (max-width: 640px) {
+  footer.site-footer {
+    padding: 30px 16px 90px;
+  }
+}
+
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.footer-brand h4 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.footer-brand p {
+  font-size: 12.5px;
+  color: #64748b;
+  line-height: 1.6;
+  max-width: 440px;
+}
+
+.footer-links-grid {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.footer-link-group h5 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.footer-link-group ul {
+  list-style: none;
+}
+
+.footer-link-group li {
+  margin-bottom: 6px;
+}
+
+.footer-link-group a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 12.5px;
+  transition: color 0.15s;
+}
+
+.footer-link-group a:hover {
+  color: #60a5fa;
+}
+
+.footer-legal-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.footer-policy-btns button {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-right: 14px;
+  text-decoration: underline;
+}
+
+.footer-policy-btns button:hover {
+  color: #ffffff;
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-finance">금융·투자</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">주식 물타기</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── 상단 네비게이션 바 ─── -->
+<nav class="top-navbar" aria-label="메인 메뉴">
+  <div class="top-navbar-inner">
+    <a href="/stock-water-calculator" class="brand-area">
+      <span class="brand-badge">PRO 퀀트</span>
+      <span class="brand-title">주식 <span>물타기 계산기</span></span>
+    </a>
+    <div class="nav-menu">
+      <a href="/overseas-stock-tax">해외주식 양도세</a>
+      <a href="/salary-calculator">연봉 실수령액</a>
+      <a href="/deposit-savings-calculator">예·적금 만기액</a>
+      <a href="/loan-calculator">대출이자 계산기</a>
+      <a href="#guide-section" class="nav-cta">물타기 실전 가이드</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── 데스크톱 양쪽 스카이스크래퍼 광고 (1480px 이상 전용 좌/우 윙 배너) ─── -->
+
+
+
+
+<!-- ─── 메인 히어로 섹션 ─── -->
+<header class="hero-section">
+  <div class="hero-inner">
+    <div class="hero-badge-wrap">
+      <span class="hero-badge-tag">NEW <span class="auto-year">2026</span></span>
+      <span>1초 완성 스마트 퀀트 시뮬레이터</span>
+    </div>
+    <h1 class="hero-title">
+      주식 <span class="highlight-red">물타기 평단가</span> & <span class="highlight-blue">목표 수익률</span> 계산기
+    </h1>
+    <p class="hero-desc">
+      현재 보유 중인 종목에 추가 매수할 때의 <strong>새로운 평단가와 하락률</strong>을 즉시 산출하고,<br>
+      원하는 평단가를 만들기 위한 <strong>필요 자금 역산</strong>과 <strong>본전 탈출 목표가</strong>를 무료로 시뮬레이션하세요.
+    </p>
+
+    <div class="hero-stats-bar">
+      <div class="hero-stat-item">
+        <span class="hero-stat-label">물타기 후 평단가</span>
+        <span class="hero-stat-value">실시간 정밀 산출</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="hero-stat-label">필요 수량 역산</span>
+        <span class="hero-stat-value">목표가 맞춤 계산</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="hero-stat-label">탈출 손익분기점</span>
+        <span class="hero-stat-value">수수료·세금 반영</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ─── 상단 리더보드 디스플레이 광고 배너 ─── -->
+<div class="top-ad-banner">
+  <div class="ad-slot-box">
+    <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
+    
+    <!-- 애드센스 승인 전 자체 안내 배너 -->
+    
+  </div>
+</div>
+
+<!-- ─── 메인 인터랙티브 계산기 영역 ─── -->
+<main class="main-wrapper">
+  
+  <section class="calc-card" aria-label="주식 물타기 및 평단가 계산 인터페이스">
+    
+    <!-- 모드 선택 탭 -->
+    <div class="mode-tabs-container" role="tablist">
+      <button type="button" class="mode-tab-btn active" id="tab-basic" onclick="switchCalcMode('basic')" role="tab" aria-selected="true">
+        💧 기본 물타기 계산
+      </button>
+      <button type="button" class="mode-tab-btn" id="tab-target" onclick="switchCalcMode('target')" role="tab" aria-selected="false">
+        🎯 목표 평단가 역산
+      </button>
+      <button type="button" class="mode-tab-btn" id="tab-multistep" onclick="switchCalcMode('multistep')" role="tab" aria-selected="false">
+        📊 N차 분할 매수
+      </button>
+    </div>
+
+    <!-- 카드 헤더 및 통화 토글 -->
+    <div class="card-header-flex">
+      <div class="card-header-title">
+        <span style="font-size:22px;">📊</span>
+        <h2 id="calc-mode-heading">보유 주식 및 추가 매수 입력</h2>
+      </div>
+      <div class="currency-toggle-wrap" aria-label="통화 선택">
+        <button type="button" class="currency-btn active" id="curr-krw" onclick="setCurrency('KRW')">원화(₩)</button>
+        <button type="button" class="currency-btn" id="curr-usd" onclick="setCurrency('USD')">달러($)</button>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- 모드 1: 기본 물타기 (추가 매수) 입력 폼 -->
+    <!-- ─────────────────────────────────────────── -->
+    <div id="mode-basic-view">
+      <div class="input-grid-2col">
+        
+        <!-- 왼쪽 패널: 현재 보유 주식 -->
+        <div class="input-group-panel">
+          <div class="panel-title">
+            <span>1. 현재 보유 주식</span>
+            <span class="badge badge-hold">기존 보유분</span>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="hold-price">
+              <span>보유 평단가</span>
+              <small>현재 나의 평균 매수가</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="hold-price" inputmode="numeric" placeholder="예: 75,000" oninput="formatNumberInput(this); calculateLive();">
+              <span class="input-unit-tag curr-symbol">원</span>
+            </div>
+            <div class="quick-chips-row">
+              <button type="button" class="chip-btn" onclick="addAmountToInput('hold-price', 10000)">+1만</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('hold-price', 50000)">+5만</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('hold-price', 100000)">+10만</button>
+            </div>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="hold-qty">
+              <span>보유 수량</span>
+              <small>현재 보유 주식 수</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="hold-qty" inputmode="numeric" placeholder="예: 100" oninput="formatNumberInput(this); calculateLive();">
+              <span class="input-unit-tag">주</span>
+            </div>
+            <div class="quick-chips-row">
+              <button type="button" class="chip-btn" onclick="addAmountToInput('hold-qty', 10)">+10주</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('hold-qty', 50)">+50주</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('hold-qty', 100)">+100주</button>
+            </div>
+          </div>
+
+          <div style="background:#ffffff;border-radius:var(--radius-sm);padding:10px 12px;border:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;color:var(--text-sub);">현재 총 매수금액</span>
+            <span style="font-size:14px;font-weight:800;color:var(--text-main);" id="hold-total-val" class="num-font">0원</span>
+          </div>
+        </div>
+
+        <!-- 오른쪽 패널: 추가 매수 (물타기/불타기) -->
+        <div class="input-group-panel">
+          <div class="panel-title">
+            <span>2. 추가 매수 정보</span>
+            <span class="badge badge-add" id="action-type-badge">물타기 매수</span>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="add-price">
+              <span>추가 매수 단가</span>
+              <small>현재 주가 또는 매수 희망가</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="add-price" inputmode="numeric" placeholder="예: 55,000" oninput="formatNumberInput(this); calculateLive();">
+              <span class="input-unit-tag curr-symbol">원</span>
+            </div>
+            <div class="quick-chips-row">
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-price', 10000)">+1만</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-price', 50000)">+5만</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-price', 100000)">+10만</button>
+            </div>
+          </div>
+
+          <!-- 추가 매수 방식 토글: 수량 기준 vs 총금액 기준 -->
+          <div style="display:flex;gap:10px;margin-top:2px;">
+            <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:4px;cursor:pointer;">
+              <input type="radio" name="add-mode-radio" value="qty" checked onchange="toggleAddInputType('qty')"> 수량으로 입력
+            </label>
+            <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:4px;cursor:pointer;">
+              <input type="radio" name="add-mode-radio" value="amount" onchange="toggleAddInputType('amount')"> 추가 투자금액으로 입력
+            </label>
+          </div>
+
+          <!-- 수량 입력 박스 -->
+          <div class="input-field-wrap" id="add-qty-container">
+            <label class="field-label" for="add-qty">
+              <span>추가 매수 수량</span>
+              <small>물타기할 주식 수</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="add-qty" inputmode="numeric" placeholder="예: 100" oninput="formatNumberInput(this); calculateLive();">
+              <span class="input-unit-tag">주</span>
+            </div>
+            <div class="quick-chips-row">
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-qty', 10)">+10주</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-qty', 50)">+50주</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-qty', 100)">+100주</button>
+              <button type="button" class="chip-btn" onclick="setSameQty()">보유수량과 동일</button>
+            </div>
+          </div>
+
+          <!-- 총금액 입력 박스 (숨김 기본) -->
+          <div class="input-field-wrap" id="add-amount-container" style="display:none;">
+            <label class="field-label" for="add-amount">
+              <span>추가 투입할 총 금액</span>
+              <small>예산 기준</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="add-amount" inputmode="numeric" placeholder="예: 5,500,000" oninput="formatNumberInput(this); syncAddQtyFromAmount();">
+              <span class="input-unit-tag curr-symbol">원</span>
+            </div>
+            <div class="quick-chips-row">
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-amount', 1000000)">+100만</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-amount', 5000000)">+500만</button>
+              <button type="button" class="chip-btn" onclick="addAmountToInput('add-amount', 10000000)">+1,000만</button>
+            </div>
+          </div>
+
+          <div style="background:#ffffff;border-radius:var(--radius-sm);padding:10px 12px;border:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;color:var(--text-sub);">추가 매수 총금액</span>
+            <span style="font-size:14px;font-weight:800;color:var(--primary-blue);" id="add-total-val" class="num-font">0원</span>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- 모드 2: 목표 평단가 역산 입력 폼 -->
+    <!-- ─────────────────────────────────────────── -->
+    <div id="mode-target-view" style="display:none;">
+      <div class="input-grid-2col">
+        
+        <!-- 왼쪽: 현재 상태 -->
+        <div class="input-group-panel">
+          <div class="panel-title">
+            <span>1. 현재 보유 현황</span>
+            <span class="badge badge-hold">현재 계좌</span>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="target-mode-hold-price">
+              <span>현재 보유 평단가</span>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="target-mode-hold-price" inputmode="numeric" placeholder="예: 80,000" oninput="formatNumberInput(this); calculateTargetReverse();">
+              <span class="input-unit-tag curr-symbol">원</span>
+            </div>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="target-mode-hold-qty">
+              <span>현재 보유 수량</span>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="target-mode-hold-qty" inputmode="numeric" placeholder="예: 100" oninput="formatNumberInput(this); calculateTargetReverse();">
+              <span class="input-unit-tag">주</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 오른쪽: 역산 조건 -->
+        <div class="input-group-panel">
+          <div class="panel-title">
+            <span>2. 목표 평단가 및 추가 매수가</span>
+            <span class="badge badge-add">역산 설정</span>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="target-mode-goal-price">
+              <span>만들고 싶은 목표 평단가</span>
+              <small>희망 평단가</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="target-mode-goal-price" inputmode="numeric" placeholder="예: 65,000" oninput="formatNumberInput(this); calculateTargetReverse();">
+              <span class="input-unit-tag curr-symbol">원</span>
+            </div>
+          </div>
+
+          <div class="input-field-wrap">
+            <label class="field-label" for="target-mode-current-price">
+              <span>추가 매수할 단가 (현재 주가)</span>
+              <small>매수 체결 예상가</small>
+            </label>
+            <div class="input-control-box">
+              <input type="text" id="target-mode-current-price" inputmode="numeric" placeholder="예: 50,000" oninput="formatNumberInput(this); calculateTargetReverse();">
+              <span class="input-unit-tag curr-symbol">원</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- 모드 3: N차 분할 매수 시뮬레이터 -->
+    <!-- ─────────────────────────────────────────── -->
+    <div id="mode-multistep-view" style="display:none;">
+      <div style="margin-bottom:16px;">
+        <p style="font-size:13.5px;color:var(--text-sub);">
+          차수별로 단가와 수량을 입력하여 단계별 평단가 희석 과정을 실시간으로 확인하세요.
+        </p>
+      </div>
+
+      <div class="multistep-wrap" id="multistep-rows-container">
+        <!-- 동적 행 생성 영역 -->
+      </div>
+
+      <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;">
+        <button type="button" class="btn-add-step" onclick="addMultistepRow()">+ 분할 매수 차수 추가</button>
+        <span style="font-size:12px;color:var(--text-muted);">최대 8회차까지 시뮬레이션 가능</span>
+      </div>
+    </div>
+
+    <!-- 세부 옵션: 증권사 수수료 및 거래세 설정 (아코디언) -->
+    <div class="options-details">
+      <button type="button" class="options-toggle-btn" onclick="toggleOptionsAccordion()">
+        <span>⚙️ 증권사 수수료 및 증권거래세 정밀 반영 설정 (선택사항)</span>
+        <span id="options-arrow">▼</span>
+      </button>
+      <div class="options-content" id="options-content">
+        <div class="input-field-wrap">
+          <label class="field-label" for="fee-buy-rate">
+            <span>매수/매도 증권사 수수료율</span>
+            <small>평균 0.015% (이벤트 시 0%)</small>
+          </label>
+          <div class="input-control-box">
+            <input type="number" id="fee-rate" step="0.001" value="0.015" oninput="calculateLive();">
+            <span class="input-unit-tag">%</span>
+          </div>
+        </div>
+        <div class="input-field-wrap">
+          <label class="field-label" for="tax-rate">
+            <span>매도 시 증권거래세율</span>
+            <small>국내주식 코스피/코스닥 기준</small>
+          </label>
+          <div class="input-control-box">
+            <input type="number" id="tax-rate" step="0.01" value="0.18" oninput="calculateLive();">
+            <span class="input-unit-tag">%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── 인콘텐츠 광고 슬롯 1 (입력폼 하단 배너) ─── -->
+    
+
+    <!-- 계산 실행 및 초기화 버튼 바 -->
+    <div class="calc-action-bar">
+      <button type="button" class="btn-primary-calc" onclick="calculateLive()">
+        물타기 평단가 & 목표가 정밀 계산
+      </button>
+      <button type="button" class="btn-reset" onclick="resetCalculator()">
+        초기화
+      </button>
+    </div>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- 계산 결과 출력 영역 (실시간 업데이트) -->
+    <!-- ─────────────────────────────────────────── -->
+    <div class="result-section" id="result-dashboard">
+      
+      <!-- 상단 하이라이트: 새 평단가 & 평단가 하락률 -->
+      <div class="result-main-highlight">
+        <div class="result-highlight-card">
+          <div class="res-card-label" id="res-label-1">물타기 후 새로운 평균 매수단가</div>
+          <div class="res-card-value val-down" id="res-new-price">0원</div>
+          <div class="res-card-sub" id="res-price-diff">기존 대비 -0원 (-0.00%) 절감</div>
+        </div>
+        <div class="result-highlight-card target-card">
+          <div class="res-card-label" id="res-label-2">손익분기점 (본전 탈출 매도가)</div>
+          <div class="res-card-value val-gold" id="res-breakeven-price">0원</div>
+          <div class="res-card-sub" id="res-breakeven-sub">수수료 및 거래세 포함 매도가</div>
+        </div>
+      </div>
+
+      <!-- 세부 요약 지표 그리드 -->
+      <div class="result-detail-grid">
+        <div class="detail-stat-box">
+          <div class="detail-stat-label">최종 총 보유 수량</div>
+          <div class="detail-stat-val num-font" id="res-total-qty">0주</div>
+        </div>
+        <div class="detail-stat-box">
+          <div class="detail-stat-label">최종 총 투자금액</div>
+          <div class="detail-stat-val num-font" id="res-total-invest">0원</div>
+        </div>
+        <div class="detail-stat-box">
+          <div class="detail-stat-label">기존 수익률(추가매수가 기준)</div>
+          <div class="detail-stat-val num-font" id="res-old-return" style="color:#f87171;">-0.00%</div>
+        </div>
+        <div class="detail-stat-box">
+          <div class="detail-stat-label">물타기 후 변경 손실률</div>
+          <div class="detail-stat-val num-font" id="res-new-return" style="color:#60a5fa;">-0.00%</div>
+        </div>
+      </div>
+
+      <!-- 역산 모드 전용 안내 박스 -->
+      <div id="target-reverse-result-box" style="display:none;background:#1e293b;border-radius:var(--radius-md);padding:16px;border:1px solid #3b82f6;margin-bottom:16px;">
+        <h4 style="font-size:15px;color:#38bdf8;margin-bottom:8px;">🎯 목표 평단가 달성을 위한 필요 추가 매수</h4>
+        <div style="font-size:14px;color:#ffffff;line-height:1.7;" id="target-reverse-text">
+          -
+        </div>
+      </div>
+
+      <!-- ─── 인콘텐츠 광고 슬롯 2 (결과 지표 하단 배너) ─── -->
+      <div style="background:#1e293b;border:1px dashed #475569;border-radius:var(--radius-md);padding:12px 14px;margin:16px 0;text-align:center;">
+        <span style="display:block;font-size:10px;font-weight:700;color:#94a3b8;letter-spacing:0.5px;margin-bottom:6px;">SPONSORED LINK</span>
+        
+        <div style="font-size:12px;color:#93c5fd;font-weight:600;">
+          📉 원금 회수율을 극대화하는 퀀트 분할 매도 타이밍 전략 가이드
+        </div>
+      </div>
+
+      <!-- 목표 수익률 시뮬레이션 인터랙티브 섹션 -->
+      <div class="target-profit-box" id="target-profit-box">
+        <div class="target-profit-title">
+          <span>🚀 목표 수익률 달성 시 예상 매도가 & 실현 손익</span>
+          <span style="font-size:12px;color:#94a3b8;">원클릭 빠른 설정</span>
+        </div>
+
+        <div class="target-preset-chips">
+          <button type="button" class="target-chip active" onclick="setTargetProfitPreset(0, this)">본전 탈출 (0%)</button>
+          <button type="button" class="target-chip" onclick="setTargetProfitPreset(3, this)">+3% 익절</button>
+          <button type="button" class="target-chip" onclick="setTargetProfitPreset(5, this)">+5% 익절</button>
+          <button type="button" class="target-chip" onclick="setTargetProfitPreset(10, this)">+10% 익절</button>
+          <button type="button" class="target-chip" onclick="setTargetProfitPreset(20, this)">+20% 익절</button>
+          <button type="button" class="target-chip" onclick="setTargetProfitPreset(30, this)">+30% 익절</button>
+        </div>
+
+        <div class="target-custom-input-wrap">
+          <span style="font-size:13px;color:#cbd5e1;">직접 입력:</span>
+          <input type="number" id="custom-target-profit" value="0" step="0.5" oninput="calculateCustomTargetProfit()">
+          <span style="font-size:13px;color:#cbd5e1;">%</span>
+        </div>
+
+        <div class="target-calc-outcome">
+          <div>
+            <div style="font-size:11px;color:#94a3b8;">목표 도달 매도가</div>
+            <div style="font-size:18px;font-weight:900;color:#38bdf8;" id="res-target-sell-price" class="num-font">0원</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#94a3b8;">예상 세후 순수익금</div>
+            <div style="font-size:18px;font-weight:900;color:#f87171;" id="res-target-net-profit" class="num-font">+0원</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 결과 텍스트 복사 및 공유 -->
+      <div class="result-share-bar">
+        <button type="button" class="btn-share" onclick="copyResultSummary()">
+          📋 계산 결과 요약 복사
+        </button>
+        <button type="button" class="btn-share" onclick="shareCurrentUrl()">
+          🔗 계산기 링크 공유
+        </button>
+      </div>
+
+    </div>
+
+    <!-- ─── 인콘텐츠 광고 슬롯 3 (민감도 시뮬레이션 표 상단 배너) ─── -->
+    
+
+    <!-- 주가 변동률별 시뮬레이션 표 (민감도 분석) -->
+    <div style="margin-top:16px;">
+      <h3 style="font-size:16px;font-weight:800;color:var(--primary-navy);margin-bottom:10px;">
+        📉 주가 변동률별 예상 평가손익 시뮬레이션
+      </h3>
+      <p style="font-size:12.5px;color:var(--text-sub);margin-bottom:12px;">
+        물타기 완료 후 주가가 다음과 같이 변동할 때의 실시간 평가금액 및 수익률입니다.
+      </p>
+
+      <div class="table-responsive">
+        <table class="sim-table" id="sensitivity-table">
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th>예상 주가</th>
+              <th>평가 금액</th>
+              <th>평가 손익</th>
+              <th>수익률</th>
+            </tr>
+          </thead>
+          <tbody id="sensitivity-table-body">
+            <!-- JS 동적 생성 -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ─── 계산 결과 직후 인피드 네이티브 광고 슬롯 ─── -->
+  
+
+  <!-- ─────────────────────────────────────────── -->
+  <!-- 고품질 금융 가이드 본문 콘텐츠 (구글 애드센스 승인 완벽 충족) -->
+  <!-- ─────────────────────────────────────────── -->
+  <article class="guide-article" id="guide-section">
+    <h2>주식 물타기(Averaging Down)의 정석과 성공적인 분할 매수 퀀트 가이드</h2>
+    <p>
+      주식 투자에서 보유 중인 종목의 주가가 하락했을 때 추가 매수를 통해 평균 매수가격을 낮추는 행위를 흔히 <strong>'물타기(Averaging Down)'</strong>라고 부릅니다. 
+      물타기는 성공할 경우 반등 시 매우 빠르게 원금을 회복하고 수익으로 전환할 수 있는 강력한 무기이지만, 
+      원칙 없는 무분별한 물타기는 한 종목에 과도한 자금이 묶여 계좌 전체의 회복 불능 상태를 초래하는 양날의 검입니다.
+    </p>
+
+    <h3>1. 물타기 평단가 계산 공식의 수학적 원리</h3>
+    <p>
+      물타기 후의 새로운 평균 매수단가는 기존에 매수한 총 투자금액과 추가로 매수한 금액을 합산한 뒤, 최종 보유 수량으로 나누어 산출합니다.
+    </p>
+    
+    <div class="formula-callout">
+      <strong>[물타기 평균 매수단가 공식]</strong><br>
+      새로운 평단가 = (기존 보유단가 × 기존 보유수량 + 추가 매수단가 × 추가 매수수량) ÷ (기존 보유수량 + 추가 매수수량)<br><br>
+      <strong>[목표 평단가 달성을 위한 추가 매수수량 역산 공식]</strong><br>
+      필요 추가 매수수량 = 기존 보유수량 × (기존 보유단가 - 목표 평단가) ÷ (목표 평단가 - 추가 매수단가)
+    </div>
+
+    <p>
+      예를 들어, 주당 100,000원에 100주(총 1,000만 원)를 매수한 종목이 60,000원으로 -40% 폭락한 상황을 가정해 보겠습니다.
+      이때 동일한 수량인 100주(600만 원)를 60,000원에 추가 매수하면 총 1,600만 원으로 200주를 보유하게 되며, 새 평단가는 80,000원이 됩니다.
+      주가가 80,000원까지 +33.3%만 반등해도 본전 탈출이 가능해지는 원리입니다.
+    </p>
+
+    <div class="tip-box">
+      <div class="tip-box-title">💡 퀀트 투자 팁: 평단가 희석의 한계(체감 법칙)</div>
+      <div class="tip-box-desc">
+        물타기는 초반 1~2회차에서 평단가 인하 효과가 가장 극대화되며, 이미 보유 수량이 커진 상태에서는 추가 매수를 진행해도 평단가가 거의 낮아지지 않는 '한계 효용 체감'이 발생합니다. 따라서 초기에 모든 현금을 소진하지 않고 분할 비율을 사전에 설계하는 것이 필수적입니다.
+      </div>
+    </div>
+
+    <!-- ─── 인아티클 광고 슬롯 1 (본문 섹션 1~2 사이) ─── -->
+    
+
+    <h3 id="section-strategy">2. 실패 없는 분할 매수 3대 핵심 전략</h3>
+    <ul>
+      <li>
+        <strong>1) 비중 관리 및 최대 한도(Cap) 설정:</strong> 
+        아무리 확신이 드는 종목이라도 한 종목이 전체 투자 포트폴리오의 25~30%를 초과하지 않도록 물타기 총 한도 자금을 미리 정해두어야 합니다.
+      </li>
+      <li>
+        <strong>2) 가격 분할이 아닌 '추세 지지선' 확인 후 매수:</strong> 
+        단순히 주가가 -5%, -10% 떨어졌다고 기계적으로 매수하는 '떨어지는 칼날 잡기'는 위험합니다. 60일/120일 이동평균선, 전저점 지지선, 거래량 실린 양봉 발생 등 하락 멈춤 신호를 확인한 후 진입해야 합니다.
+      </li>
+      <li>
+        <strong>3) 마틴게일(Martingale) vs 피라미딩(Pyramiding) 선택:</strong> 
+        하락할 때마다 매수 수량을 1배, 2배, 4배로 늘리는 마틴게일 기법은 평단가를 빠르게 낮추지만 자금 고갈 시 치명적입니다. 안정적인 계좌 관리를 위해서는 균등 분할(1:1:1) 매수나 주가 상승 시 비중을 싣는 피라미딩(불타기) 전략을 병행하는 것이 우수합니다.
+      </li>
+    </ul>
+
+    <h3 id="section-mistakes">3. 주식 투자자가 가장 많이 저지르는 치명적 실수</h3>
+    <div class="warning-box">
+      <div class="warning-box-title">⚠️ 반드시 피해야 할 물타기 금기 사항</div>
+      <div class="warning-box-desc">
+        1. <strong>부실 잡주 및 적자 지속 기업 물타기:</strong> 상장폐지나 감자 위험이 있는 종목에서 물타기는 원금 전액 손실로 이어집니다.<br>
+        2. <strong>신용·미수·대출을 이용한 레버리지 물타기:</strong> 추가 하락 시 반대매매(강제 청산)를 당해 회복 기회조차 잃게 됩니다.<br>
+        3. <strong>손절선 없는 무한 희망회로:</strong> 매수 전 설정한 마지노선(예: 전저점 이탈 시)을 깨고 내려갈 때는 과감히 손절매해야 합니다.
+      </div>
+    </div>
+
+    <!-- ─── 인아티클 광고 슬롯 2 (본문 섹션 3~4 사이) ─── -->
+    
+
+    <h3>4. 목표 수익률 설정과 본전 탈출(Exit Strategy)</h3>
+    <p>
+      물타기로 평단가를 낮춘 후 가장 중요한 것은 '매도 원칙'입니다. 
+      고통스러운 하락을 견디다 본전에 도달하면 보상 심리로 인해 "여기까지 버텼는데 20%는 먹고 나와야지" 하다가 다시 재차 하락에 갇히는 사례가 빈번합니다.
+    </p>
+    <ol>
+      <li><strong>물타기 물량 우선 청산:</strong> 본전 또는 +2~3% 도달 시 최근에 추가 매수한 물량만큼을 먼저 매도하여 현금을 확보합니다.</li>
+      <li><strong>리스크 제로화:</strong> 원금 회수 후 남은 초기 수량으로만 추가 상승을 도모하면 심리적 압박 없이 편안한 투자가 가능합니다.</li>
+      <li><strong>수수료 및 세금 고려:</strong> 국내 주식은 매도 시 증권거래세가 원천 징수되므로 반드시 세후 손익분기점을 확인하고 호가를 걸어두어야 합니다.</li>
+    </ol>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- 자주 묻는 질문 FAQ 아코디언 (상위노출 Schema 연계) -->
+    <!-- ─────────────────────────────────────────── -->
+    <!-- ─── FAQ 상단 인아티클 광고 슬롯 ─── -->
+    
+
+    <div class="faq-section">
+      <h3 style="margin-bottom:16px;">자주 묻는 질문 (FAQ)</h3>
+      
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 주식 물타기 평단가는 어떤 공식으로 계산되나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          물타기 후 새로운 평균 매수단가(평단가)는 '(기존 총 매수금액 + 추가 매수금액) ÷ (기존 보유수량 + 추가 매수수량)'으로 계산됩니다. 예를 들어 10만 원에 10주를 매수한 상태(총 100만 원)에서 주가가 6만 원으로 하락했을 때 10주를 추가 매수(총 60만 원)하면, 총 매수금액 160만 원을 총 20주로 나누어 새 평단가는 8만 원이 됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 목표 평단가를 만들기 위해 얼마를 더 사야 하는지 역산할 수 있나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          네, 가능합니다. 본 계산기의 '목표 평단가 역산' 모드를 이용하면 원하는 목표 평단가를 입력했을 때 현재 추가 매수 단가 기준으로 몇 주를 얼마의 자금으로 매수해야 하는지 자동으로 역산해 드립니다. 단, 목표 평단가는 추가 매수 단가보다 높아야 물리적으로 달성 가능합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 물타기와 불타기의 차이점은 무엇인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          물타기(Averaging Down)는 주가가 하락했을 때 추가 매수하여 평균 매수단가를 낮추고 반등 시 빠른 탈출을 노리는 전략입니다. 반면 불타기(Averaging Up)는 주가가 상승 추세에 있을 때 수익을 극대화하기 위해 추가 매수하는 피라미딩 전략입니다. 물타기는 하락 추세가 지속될 경우 손실이 급격히 커질 위험이 있으므로 철저한 분할 매수와 손절선 원칙이 필요합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 물타기 후 본전 탈출을 위한 손익분기점 매도가는 어떻게 계산하나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          단순 물타기 평단가에 증권사 매매 수수료(약 0.015%)와 유관기관 제비용, 그리고 주식 매도 시 발생하는 증권거래세(국내주식 기준)를 가산하여 계산합니다. 본 계산기에서는 거래 수수료 및 거래세 반영 옵션을 제공하여 1원의 오차도 없는 실질 손익분기 탈출 가격을 확인하실 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 미국 주식(소수점 매수)이나 달러 환율도 적용 가능한가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          네, 통화 단위를 달러($)로 변경하여 미국 주식 및 소수점 매수 단가를 손쉽게 계산하실 수 있습니다. 해외주식은 별도의 증권거래세가 없으며 미국 증권거래위원회(SEC Fee) 등 미세한 제비용만 차감되므로 수수료율 설정을 통해 정확한 산출이 가능합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 물타기를 할 때 가장 주의해야 할 리스크는 무엇인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          가장 큰 위험은 기업의 펀더멘털 훼손이나 상장폐지 위기 종목에서 무한정 물타기를 진행하여 계좌 비중이 과도하게 쏠리는 것입니다. 물타기는 반드시 기업 가치에 이상이 없고 시장 전체의 하락으로 일시적 조정을 겪는 우량주에 한해, 총 투자 자금의 한도를 정해두고 3~4회에 나누어 분할 매수하는 것이 안전합니다.
+        </div>
+      </div>
+
+    </div>
+
+  </article>
+
+</main>
+
+<!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Interstitial Ad Modal) ─── -->
+<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
+  <div class="welcome-ad-box">
+    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
+    <div class="welcome-icon-ring">💧</div>
+    <h3 id="welcome-modal-title"><span class="auto-year">2026</span> 스마트 주식 물타기 계산기</h3>
+    <p>평단가 낮추기부터 목표 평단가 필요 자금 역산, 본전 탈출 목표가까지 1초 만에 무료로 시뮬레이션하세요.</p>
+
+    <!-- 모달 내부 애드센스 배너 슬롯 -->
+    <div class="welcome-ad-slot-frame">
+      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
+      
+      <!-- 애드센스 승인 전 모달 안내 슬롯 -->
+      <div style="padding:16px;text-align:center;">
+        <div style="font-size:14px;font-weight:700;color:#ef4444;margin-bottom:6px;">📈 물타기 전 필수 체크리스트</div>
+        <div style="font-size:12px;color:var(--text-sub);line-height:1.5;">
+          기업 실적과 펀더멘털에 이상이 없는지 확인하셨나요? 무계획한 몰빵 매수보다 3차 분할 매수가 승률을 2배 높입니다.
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">
+      계산기 바로가기 (닫기)
+    </button>
+
+    <div class="welcome-modal-footer-opts">
+      <label>
+        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 보지 않기
+      </label>
+      <span style="font-size:11px;color:#94a3b8;">무료 퀀트 도구</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 모바일 하단 플로팅 앵커 배너 ─── -->
+<aside class="mobile-anchor-ad" id="mobile-anchor-ad" aria-label="모바일 하단 배너">
+  <div class="anchor-ad-inner">
+    <a href="/overseas-stock-tax" class="anchor-ad-content">
+      <span class="anchor-ad-badge">추천</span>
+      <span class="anchor-ad-text"><span class="auto-year">2026</span> 해외주식 양도소득세 250만원 공제 계산기 →</span>
+    </a>
+    <button type="button" class="anchor-ad-close" onclick="closeMobileAnchorAd()" aria-label="배너 닫기">✕</button>
+  </div>
+</aside>
+
+<!-- ─── 정책 모달 1: 개인정보처리방침 ─── -->
+<div class="policy-modal-overlay" id="privacy-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('privacy-modal')">✕</button>
+    <h3>개인정보처리방침</h3>
+    <p>본 사이트(이하 "서비스")는 이용자의 개인정보를 매우 소중하게 생각하며 관련 법령을 준수합니다.</p>
+    <h4>1. 수집하는 개인정보 항목 및 이용 목적</h4>
+    <p>본 서비스는 별도의 회원가입 없이 모든 계산 기능을 무료로 이용할 수 있는 비로그인 서비스입니다. 이용자가 입력한 주식 단가, 수량 등의 계산 데이터는 이용자의 웹 브라우저 내에서만 연산 처리되며 서버로 전송되거나 보관되지 않습니다.</p>
+    <h4>2. 쿠키 및 구글 애드센스 광고 식별자 사용</h4>
+    <p>본 사이트는 구글 애드센스(Google AdSense) 광고 게재를 위해 제3자 공급업체 및 광고 네트워크의 쿠키를 사용할 수 있습니다. 이용자는 웹 브라우저 설정을 통해 쿠키 저장을 거부하거나 삭제할 수 있습니다.</p>
+    <h4>3. 개인정보 보호책임자</h4>
+    <p>서비스 이용 중 개인정보 관련 문의사항은 사이트 하단 문의 링크를 통해 접수해 주시면 신속하게 조치하겠습니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 2: 이용약관 ─── -->
+<div class="policy-modal-overlay" id="terms-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('terms-modal')">✕</button>
+    <h3>이용약관</h3>
+    <p>본 약관은 이용자가 본 계산기 서비스를 이용함에 있어 서비스와 이용자 간의 권리, 의무 및 책임사항을 규정함을 목적으로 합니다.</p>
+    <h4>1. 서비스의 제공 및 변경</h4>
+    <p>본 서비스는 주식 물타기 평단가 계산, 목표 평단가 역산, 분할 매수 시뮬레이션 등의 금융 보조 계산 도구를 무료로 제공합니다. 서비스는 운영상, 기술상의 필요에 따라 변경될 수 있습니다.</p>
+    <h4>2. 저작권의 귀속</h4>
+    <p>본 사이트가 작성한 모든 텍스트 가이드, 디자인, 알고리즘 소스코드의 저작권은 서비스 운영자에게 있으며, 무단 복제 및 전재를 금합니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 3: 사이트 소개 및 투자 면책조항 ─── -->
+<div class="policy-modal-overlay" id="about-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('about-modal')">✕</button>
+    <h3>사이트 소개 및 투자 유의사항 (면책조항)</h3>
+    <h4>사이트 소개</h4>
+    <p>본 사이트는 개인 주식 투자자분들이 변동성이 큰 주식 시장에서 수학적이고 객관적인 평단가 희석 시뮬레이션을 통해 합리적인 자금 배분과 성공적인 매매 전략을 수립할 수 있도록 돕는 전문 핀테크 금융 리서치 도구입니다.</p>
+    <h4>투자 유의사항 및 법적 면책고지</h4>
+    <p>
+      본 사이트에서 제공하는 모든 계산 결과 및 시뮬레이션 데이터는 이용자가 입력한 수치에 기반한 수학적 추정치이며, 실제 증권사 체결 시 발생하는 미세한 호가 슬리피지, 유관기관 제비용, 소수점 절사 방식에 따라 실제 계좌와 오차가 발생할 수 있습니다.
+    </p>
+    <p>
+      본 사이트의 정보는 투자 권유나 종목 추천이 아니며, 모든 주식 투자의 최종 판단과 결과에 따른 책임은 투자자 본인에게 있습니다.
+    </p>
+  </div>
+</div>
+
+<!-- ─── 하단 와이드 디스플레이 광고 배너 (Footer Leaderboard) ─── -->
+
+
+<!-- ─── 사이트 푸터 ─── -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h4>주식 물타기 평단가 & 목표 수익률 계산 포털</h4>
+        <p>
+          주식 투자자의 합리적인 분할 매수와 리스크 관리를 위한 온라인 정밀 퀀트 시뮬레이션 도구입니다. 
+          증권사 수수료 및 증권거래세를 정밀 반영하여 손익분기 탈출 가격을 무료로 확인하세요.
+        </p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-link-group">
+          <h5>주요 금융 계산기</h5>
+          <ul>
+            <li><a href="/overseas-stock-tax">해외주식 양도소득세 계산기</a></li>
+            <li><a href="/salary-calculator">연봉 실수령액 계산기</a></li>
+            <li><a href="/deposit-savings-calculator">예·적금 만기 이자 계산기</a></li>
+            <li><a href="/loan-calculator">대출 원리금 계산기</a></li>
+          </ul>
+        </div>
+        <div class="footer-link-group">
+          <h5>부동산 & 세무 계산기</h5>
+          <ul>
+            <li><a href="/real-estate-tax">부동산 취득세·양도세</a></li>
+            <li><a href="/rent-conversion-calculator">전월세 전환율 계산기</a></li>
+            <li><a href="/real-estate-calculator">부동산 복비 중개수수료</a></li>
+            <li><a href="/severance-pay-tax">퇴직금 세금 계산기</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal-bar">
+      <div class="footer-policy-btns">
+        <button type="button" onclick="openPolicyModal('privacy-modal')">개인정보처리방침</button>
+        <button type="button" onclick="openPolicyModal('terms-modal')">이용약관</button>
+        <button type="button" onclick="openPolicyModal('about-modal')">사이트 소개 및 면책고지</button>
+      </div>
+      <div>
+        © <span class="auto-year">2026</span> 주식 퀀트 금융 리서치 포털. All rights reserved.
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ─────────────────────────────────────────── -->
+<!-- 핵심 자바스크립트 로직 (정밀 계산, 모드 전환, 모달 제어) -->
+<!-- ─────────────────────────────────────────── -->
+<script>
+/* ─── 전역 상태 관리 ─── */
+let currentMode = 'basic'; // 'basic', 'target', 'multistep'
+let currentCurrency = 'KRW'; // 'KRW', 'USD'
+let addInputType = 'qty'; // 'qty', 'amount'
+let currentTargetProfit = 0; // %
+
+// N차 분할 매수 행 데이터
+let multistepRows = [
+  { id: 1, name: '1차 매수(보유분)', price: 75000, qty: 100 },
+  { id: 2, name: '2차 매수(물타기)', price: 55000, qty: 100 }
+];
+
+/* ─── 초기화 ─── */
+document.addEventListener('DOMContentLoaded', function() {
+  // 1. 연도 자동 업데이트 (new Date().getFullYear())
+  const currentYear = new Date().getFullYear();
+  document.querySelectorAll('.auto-year').forEach(el => {
+    el.textContent = currentYear;
+  });
+  document.title = document.title.replace(/\b20\d\d\b/, currentYear);
+
+  // 2. 환영 모달 전면 광고창 체크 (오늘 하루 보지 않기 확인)
+  /* disabled for clean UX: checkWelcomeModal(); */
+
+  // 3. N차 분할 매수 초기 렌더링
+  renderMultistepRows();
+
+  // 4. 초기 샘플 계산 수행
+  initSampleData();
+  calculateLive();
+
+  // 5. 애드센스 광고 초기화 안전 호출
+  try {
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  } catch (e) {}
+});
+
+/* ─── 샘플 데이터 초기화 ─── */
+function initSampleData() {
+  document.getElementById('hold-price').value = '75,000';
+  document.getElementById('hold-qty').value = '100';
+  document.getElementById('add-price').value = '55,000';
+  document.getElementById('add-qty').value = '100';
+
+  document.getElementById('target-mode-hold-price').value = '75,000';
+  document.getElementById('target-mode-hold-qty').value = '100';
+  document.getElementById('target-mode-goal-price').value = '65,000';
+  document.getElementById('target-mode-current-price').value = '55,000';
+}
+
+/* ─── 통화 설정 (KRW / USD) ─── */
+function setCurrency(curr) {
+  currentCurrency = curr;
+  document.getElementById('curr-krw').classList.toggle('active', curr === 'KRW');
+  document.getElementById('curr-usd').classList.toggle('active', curr === 'USD');
+
+  const symbol = curr === 'KRW' ? '원' : '$';
+  document.querySelectorAll('.curr-symbol').forEach(el => {
+    el.textContent = symbol;
+  });
+
+  // 거래세 기본값 조정 (해외주식은 거래세 0%)
+  if (curr === 'USD') {
+    document.getElementById('tax-rate').value = '0';
+  } else {
+    document.getElementById('tax-rate').value = '0.18';
+  }
+
+  calculateLive();
+}
+
+/* ─── 숫자 포맷 유틸리티 ─── */
+function parseRawNum(val) {
+  if (!val) return 0;
+  const cleaned = String(val).replace(/,/g, '').trim();
+  const num = parseFloat(cleaned);
+  return isNaN(num) ? 0 : num;
+}
+
+function formatNum(num, decimals = 0) {
+  if (isNaN(num) || !isFinite(num)) return '0';
+  if (decimals === 0) {
+    return Math.round(num).toLocaleString('ko-KR');
+  }
+  return Number(num.toFixed(decimals)).toLocaleString('ko-KR', {
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals
+  });
+}
+
+function formatCurrency(num) {
+  const symbol = currentCurrency === 'KRW' ? '원' : '$';
+  if (currentCurrency === 'KRW') {
+    return formatNum(num, 0) + symbol;
+  } else {
+    return '$' + formatNum(num, 2);
+  }
+}
+
+function formatNumberInput(input) {
+  const cursorPosition = input.selectionStart;
+  const prevLen = input.value.length;
+  const raw = input.value.replace(/[^0-9.]/g, '');
+  
+  if (!raw) {
+    input.value = '';
+    return;
+  }
+
+  const parts = raw.split('.');
+  parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  
+  if (parts.length > 2) {
+    parts.pop();
+  }
+  
+  input.value = parts.join('.');
+  
+  // 커서 위치 보정
+  const newLen = input.value.length;
+  input.setSelectionRange(cursorPosition + (newLen - prevLen), cursorPosition + (newLen - prevLen));
+}
+
+function addAmountToInput(inputId, amount) {
+  const input = document.getElementById(inputId);
+  const currentVal = parseRawNum(input.value);
+  const newVal = currentVal + amount;
+  input.value = formatNum(newVal, currentCurrency === 'USD' ? 2 : 0);
+  formatNumberInput(input);
+  calculateLive();
+}
+
+function setSameQty() {
+  const holdQty = document.getElementById('hold-qty').value;
+  document.getElementById('add-qty').value = holdQty;
+  calculateLive();
+}
+
+/* ─── 모드 전환 탭 ─── */
+function switchCalcMode(mode) {
+  currentMode = mode;
+  document.querySelectorAll('.mode-tab-btn').forEach(btn => btn.classList.remove('active'));
+  document.getElementById('tab-' + mode).classList.add('active');
+
+  document.getElementById('mode-basic-view').style.display = (mode === 'basic') ? 'block' : 'none';
+  document.getElementById('mode-target-view').style.display = (mode === 'target') ? 'block' : 'none';
+  document.getElementById('mode-multistep-view').style.display = (mode === 'multistep') ? 'block' : 'none';
+
+  const heading = document.getElementById('calc-mode-heading');
+  const targetRevBox = document.getElementById('target-reverse-result-box');
+
+  if (mode === 'basic') {
+    heading.textContent = '보유 주식 및 추가 매수 입력';
+    targetRevBox.style.display = 'none';
+  } else if (mode === 'target') {
+    heading.textContent = '목표 평단가 만들기 필요 자금 역산';
+    targetRevBox.style.display = 'block';
+  } else if (mode === 'multistep') {
+    heading.textContent = 'N차 분할 매수 단계별 시뮬레이션';
+    targetRevBox.style.display = 'none';
+  }
+
+  calculateLive();
+}
+
+/* ─── 추가 매수 방식 토글 (수량 vs 금액) ─── */
+function toggleAddInputType(type) {
+  addInputType = type;
+  document.getElementById('add-qty-container').style.display = (type === 'qty') ? 'flex' : 'none';
+  document.getElementById('add-amount-container').style.display = (type === 'amount') ? 'flex' : 'none';
+
+  if (type === 'amount') {
+    syncAddQtyFromAmount();
+  } else {
+    calculateLive();
+  }
+}
+
+function syncAddQtyFromAmount() {
+  const addPrice = parseRawNum(document.getElementById('add-price').value);
+  const addAmount = parseRawNum(document.getElementById('add-amount').value);
+  if (addPrice > 0 && addAmount > 0) {
+    const calculatedQty = currentCurrency === 'USD' ? (addAmount / addPrice) : Math.floor(addAmount / addPrice);
+    document.getElementById('add-qty').value = formatNum(calculatedQty, currentCurrency === 'USD' ? 2 : 0);
+  }
+  calculateLive();
+}
+
+/* ─── 세부 옵션 아코디언 토글 ─── */
+function toggleOptionsAccordion() {
+  const content = document.getElementById('options-content');
+  const arrow = document.getElementById('options-arrow');
+  const isOpen = content.classList.contains('open');
+  if (isOpen) {
+    content.classList.remove('open');
+    arrow.textContent = '▼';
+  } else {
+    content.classList.add('open');
+    arrow.textContent = '▲';
+  }
+}
+
+/* ─── 메인 정밀 계산 로직 ─── */
+function calculateLive() {
+  if (currentMode === 'basic') {
+    calculateBasicMode();
+  } else if (currentMode === 'target') {
+    calculateTargetReverse();
+  } else if (currentMode === 'multistep') {
+    calculateMultistepMode();
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   1. 기본 물타기 계산
+   ───────────────────────────────────────────────────────────── */
+function calculateBasicMode() {
+  const holdPrice = parseRawNum(document.getElementById('hold-price').value);
+  const holdQty = parseRawNum(document.getElementById('hold-qty').value);
+  const addPrice = parseRawNum(document.getElementById('add-price').value);
+  let addQty = parseRawNum(document.getElementById('add-qty').value);
+
+  const feeRate = (parseFloat(document.getElementById('fee-rate').value) || 0) / 100;
+  const taxRate = (parseFloat(document.getElementById('tax-rate').value) || 0) / 100;
+
+  // 물타기 vs 불타기 판별
+  const actionBadge = document.getElementById('action-type-badge');
+  if (addPrice < holdPrice) {
+    actionBadge.textContent = '물타기 매수';
+    actionBadge.className = 'badge badge-add';
+  } else if (addPrice > holdPrice) {
+    actionBadge.textContent = '불타기(피라미딩)';
+    actionBadge.className = 'badge badge-hold';
+  } else {
+    actionBadge.textContent = '동일 단가 매수';
+    actionBadge.className = 'badge badge-add';
+  }
+
+  // 총액 계산
+  const holdTotal = holdPrice * holdQty;
+  let addTotal = addPrice * addQty;
+
+  if (addInputType === 'amount') {
+    const inputAmount = parseRawNum(document.getElementById('add-amount').value);
+    if (inputAmount > 0 && addPrice > 0) {
+      addQty = currentCurrency === 'USD' ? (inputAmount / addPrice) : Math.floor(inputAmount / addPrice);
+      addTotal = addPrice * addQty;
+    }
+  }
+
+  document.getElementById('hold-total-val').textContent = formatCurrency(holdTotal);
+  document.getElementById('add-total-val').textContent = formatCurrency(addTotal);
+
+  const totalQty = holdQty + addQty;
+  const totalInvest = holdTotal + addTotal;
+
+  if (totalQty <= 0) {
+    renderEmptyResult();
+    return;
+  }
+
+  // 새로운 평단가
+  const newAvgPrice = totalInvest / totalQty;
+  const priceDiff = newAvgPrice - holdPrice;
+  const priceDiffPct = holdPrice > 0 ? (priceDiff / holdPrice) * 100 : 0;
+
+  // 손익분기점 매도가 (수수료 및 증권거래세 반영)
+  // 매도금액 S, 실수령액 = S * (1 - feeRate - taxRate) >= totalInvest / totalQty
+  // 따라서 손익분기 매도가 P_breakeven = newAvgPrice / (1 - feeRate - taxRate)
+  const netDivisor = (1 - feeRate - taxRate);
+  const breakevenPrice = netDivisor > 0 ? (newAvgPrice / netDivisor) : newAvgPrice;
+
+  // 추가 매수가 기준 손실률 변화
+  const oldReturn = holdPrice > 0 ? ((addPrice - holdPrice) / holdPrice) * 100 : 0;
+  const newReturn = newAvgPrice > 0 ? ((addPrice - newAvgPrice) / newAvgPrice) * 100 : 0;
+
+  // UI 렌더링
+  document.getElementById('res-label-1').textContent = '물타기 후 새로운 평균 매수단가';
+  document.getElementById('res-new-price').textContent = formatCurrency(newAvgPrice);
+
+  const diffEl = document.getElementById('res-price-diff');
+  if (priceDiff < 0) {
+    diffEl.textContent = `기존 대비 -${formatCurrency(Math.abs(priceDiff))} (${priceDiffPct.toFixed(2)}%) 평단가 인하`;
+    diffEl.style.color = '#60a5fa';
+  } else if (priceDiff > 0) {
+    diffEl.textContent = `기존 대비 +${formatCurrency(priceDiff)} (+${priceDiffPct.toFixed(2)}%) 평단가 상승`;
+    diffEl.style.color = '#f87171';
+  } else {
+    diffEl.textContent = '평단가 변동 없음';
+    diffEl.style.color = '#cbd5e1';
+  }
+
+  document.getElementById('res-breakeven-price').textContent = formatCurrency(breakevenPrice);
+  document.getElementById('res-total-qty').textContent = formatNum(totalQty, currentCurrency === 'USD' ? 2 : 0) + '주';
+  document.getElementById('res-total-invest').textContent = formatCurrency(totalInvest);
+
+  document.getElementById('res-old-return').textContent = (oldReturn >= 0 ? '+' : '') + oldReturn.toFixed(2) + '%';
+  document.getElementById('res-old-return').style.color = oldReturn >= 0 ? '#f87171' : '#60a5fa';
+
+  document.getElementById('res-new-return').textContent = (newReturn >= 0 ? '+' : '') + newReturn.toFixed(2) + '%';
+  document.getElementById('res-new-return').style.color = newReturn >= 0 ? '#f87171' : '#60a5fa';
+
+  // 목표 수익률 계산 갱신
+  updateTargetProfitOutcome(newAvgPrice, totalQty, totalInvest, feeRate, taxRate);
+
+  // 민감도 분석 표 갱신
+  renderSensitivityTable(newAvgPrice, totalQty, totalInvest, feeRate, taxRate);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   2. 목표 평단가 역산 계산
+   ───────────────────────────────────────────────────────────── */
+function calculateTargetReverse() {
+  const holdPrice = parseRawNum(document.getElementById('target-mode-hold-price').value);
+  const holdQty = parseRawNum(document.getElementById('target-mode-hold-qty').value);
+  const goalPrice = parseRawNum(document.getElementById('target-mode-goal-price').value);
+  const currentPrice = parseRawNum(document.getElementById('target-mode-current-price').value);
+
+  const feeRate = (parseFloat(document.getElementById('fee-rate').value) || 0) / 100;
+  const taxRate = (parseFloat(document.getElementById('tax-rate').value) || 0) / 100;
+
+  const revTextEl = document.getElementById('target-reverse-text');
+
+  if (holdPrice <= 0 || holdQty <= 0 || goalPrice <= 0 || currentPrice <= 0) {
+    revTextEl.innerHTML = '<span style="color:#94a3b8;">모든 입력 필드에 0보다 큰 숫자를 입력해 주세요.</span>';
+    return;
+  }
+
+  // 수학적 불가능 조건 검증
+  // 1) 물타기(currentPrice < holdPrice)인데 목표 평단가가 currentPrice 이하인 경우
+  if (currentPrice < holdPrice && goalPrice <= currentPrice) {
+    revTextEl.innerHTML = `<span style="color:#f87171;">⚠️ 불가능: 목표 평단가(${formatCurrency(goalPrice)})는 추가 매수 단가(${formatCurrency(currentPrice)})보다 커야 합니다. 현재 단가 이하로는 아무리 많은 수량을 물타도 평단가를 낮출 수 없습니다.</span>`;
+    return;
+  }
+  // 2) 물타기인데 목표 평단가가 holdPrice보다 높은 경우
+  if (currentPrice < holdPrice && goalPrice >= holdPrice) {
+    revTextEl.innerHTML = `<span style="color:#fbbf24;">ℹ️ 목표 평단가(${formatCurrency(goalPrice)})가 이미 현재 평단가(${formatCurrency(holdPrice)}) 이상입니다. 추가 매수 없이도 달성된 상태입니다.</span>`;
+    return;
+  }
+  // 3) 불타기(currentPrice > holdPrice)인데 목표 평단가가 currentPrice 이상인 경우
+  if (currentPrice > holdPrice && goalPrice >= currentPrice) {
+    revTextEl.innerHTML = `<span style="color:#f87171;">⚠️ 불가능: 목표 평단가는 추가 매수 단가(${formatCurrency(currentPrice)})보다 작아야 합니다.</span>`;
+    return;
+  }
+
+  // 역산 공식: Q2 = Q1 * (P1 - P_target) / (P_target - P2)
+  const numerator = holdQty * (holdPrice - goalPrice);
+  const denominator = goalPrice - currentPrice;
+  const requiredQty = numerator / denominator;
+  const requiredAmount = requiredQty * currentPrice;
+
+  const totalQty = holdQty + requiredQty;
+  const totalInvest = (holdPrice * holdQty) + requiredAmount;
+
+  revTextEl.innerHTML = `
+    목표 평단가 <strong style="color:#38bdf8;">${formatCurrency(goalPrice)}</strong>를 달성하려면:<br>
+    현재 단가(${formatCurrency(currentPrice)})에서 약 <strong style="color:#f87171;font-size:16px;">${formatNum(requiredQty, currentCurrency === 'USD' ? 2 : 0)}주</strong> 
+    (필요 자금: <strong style="color:#f87171;font-size:16px;">${formatCurrency(requiredAmount)}</strong>)를 추가 매수해야 합니다.<br>
+    <span style="font-size:12px;color:#94a3b8;">매수 후 최종 보유: 총 ${formatNum(totalQty, currentCurrency === 'USD' ? 2 : 0)}주 / 총 투자금 ${formatCurrency(totalInvest)}</span>
+  `;
+
+  // 결과 카드에도 해당 값 반영
+  document.getElementById('res-label-1').textContent = '설정된 목표 평단가';
+  document.getElementById('res-new-price').textContent = formatCurrency(goalPrice);
+
+  const priceDiff = goalPrice - holdPrice;
+  const priceDiffPct = (priceDiff / holdPrice) * 100;
+  document.getElementById('res-price-diff').textContent = `기존 대비 ${formatCurrency(Math.abs(priceDiff))} (${priceDiffPct.toFixed(2)}%) 인하 목표`;
+
+  const netDivisor = (1 - feeRate - taxRate);
+  const breakevenPrice = netDivisor > 0 ? (goalPrice / netDivisor) : goalPrice;
+  document.getElementById('res-breakeven-price').textContent = formatCurrency(breakevenPrice);
+
+  document.getElementById('res-total-qty').textContent = formatNum(totalQty, currentCurrency === 'USD' ? 2 : 0) + '주';
+  document.getElementById('res-total-invest').textContent = formatCurrency(totalInvest);
+
+  const oldReturn = ((currentPrice - holdPrice) / holdPrice) * 100;
+  const newReturn = ((currentPrice - goalPrice) / goalPrice) * 100;
+  document.getElementById('res-old-return').textContent = oldReturn.toFixed(2) + '%';
+  document.getElementById('res-new-return').textContent = newReturn.toFixed(2) + '%';
+
+  updateTargetProfitOutcome(goalPrice, totalQty, totalInvest, feeRate, taxRate);
+  renderSensitivityTable(goalPrice, totalQty, totalInvest, feeRate, taxRate);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   3. N차 분할 매수 모드
+   ───────────────────────────────────────────────────────────── */
+function renderMultistepRows() {
+  const container = document.getElementById('multistep-rows-container');
+  container.innerHTML = '';
+
+  multistepRows.forEach((row, index) => {
+    const rowEl = document.createElement('div');
+    rowEl.className = 'multistep-row';
+    rowEl.innerHTML = `
+      <div style="font-size:12px;font-weight:700;color:var(--text-sub);">${row.name}</div>
+      <div class="input-control-box">
+        <input type="text" value="${formatNum(row.price, currentCurrency === 'USD' ? 2 : 0)}" placeholder="단가" 
+               oninput="formatNumberInput(this); updateMultistepRow(${index}, 'price', this.value);">
+        <span class="input-unit-tag curr-symbol">${currentCurrency === 'KRW' ? '원' : '$'}</span>
+      </div>
+      <div class="input-control-box">
+        <input type="text" value="${formatNum(row.qty, currentCurrency === 'USD' ? 2 : 0)}" placeholder="수량" 
+               oninput="formatNumberInput(this); updateMultistepRow(${index}, 'qty', this.value);">
+        <span class="input-unit-tag">주</span>
+      </div>
+      <div style="font-size:12.5px;font-weight:700;text-align:right;color:var(--text-main);" class="num-font">
+        ${formatCurrency(row.price * row.qty)}
+      </div>
+      <div>
+        ${index >= 2 ? `<button type="button" class="btn-row-del" onclick="delMultistepRow(${index})" title="삭제">✕</button>` : ''}
+      </div>
+    `;
+    container.appendChild(rowEl);
+  });
+}
+
+function updateMultistepRow(index, field, value) {
+  multistepRows[index][field] = parseRawNum(value);
+  calculateMultistepMode();
+  // 부분 업데이트를 위해 금액 텍스트 갱신
+  const rowEls = document.querySelectorAll('.multistep-row');
+  if (rowEls[index]) {
+    const subtotal = multistepRows[index].price * multistepRows[index].qty;
+    rowEls[index].children[3].textContent = formatCurrency(subtotal);
+  }
+}
+
+function addMultistepRow() {
+  if (multistepRows.length >= 8) {
+    alert('분할 매수는 최대 8차수까지 추가 가능합니다.');
+    return;
+  }
+  const nextId = multistepRows.length + 1;
+  const lastRow = multistepRows[multistepRows.length - 1];
+  const newPrice = lastRow ? Math.max(1, Math.round(lastRow.price * 0.9)) : 50000;
+  const newQty = lastRow ? lastRow.qty : 100;
+
+  multistepRows.push({
+    id: nextId,
+    name: `${nextId}차 매수`,
+    price: newPrice,
+    qty: newQty
+  });
+  renderMultistepRows();
+  calculateMultistepMode();
+}
+
+function delMultistepRow(index) {
+  if (multistepRows.length <= 2) return;
+  multistepRows.splice(index, 1);
+  renderMultistepRows();
+  calculateMultistepMode();
+}
+
+function calculateMultistepMode() {
+  let totalInvest = 0;
+  let totalQty = 0;
+
+  multistepRows.forEach(row => {
+    totalInvest += row.price * row.qty;
+    totalQty += row.qty;
+  });
+
+  const feeRate = (parseFloat(document.getElementById('fee-rate').value) || 0) / 100;
+  const taxRate = (parseFloat(document.getElementById('tax-rate').value) || 0) / 100;
+
+  if (totalQty <= 0) {
+    renderEmptyResult();
+    return;
+  }
+
+  const finalAvgPrice = totalInvest / totalQty;
+  const firstPrice = multistepRows[0].price;
+  const priceDiff = finalAvgPrice - firstPrice;
+  const priceDiffPct = firstPrice > 0 ? (priceDiff / firstPrice) * 100 : 0;
+
+  const netDivisor = (1 - feeRate - taxRate);
+  const breakevenPrice = netDivisor > 0 ? (finalAvgPrice / netDivisor) : finalAvgPrice;
+
+  document.getElementById('res-label-1').textContent = `최종 누적 평단가 (${multistepRows.length}차 합산)`;
+  document.getElementById('res-new-price').textContent = formatCurrency(finalAvgPrice);
+
+  const diffEl = document.getElementById('res-price-diff');
+  if (priceDiff < 0) {
+    diffEl.textContent = `1차 대비 -${formatCurrency(Math.abs(priceDiff))} (${priceDiffPct.toFixed(2)}%) 평단가 인하`;
+    diffEl.style.color = '#60a5fa';
+  } else {
+    diffEl.textContent = `1차 대비 +${formatCurrency(priceDiff)} (+${priceDiffPct.toFixed(2)}%)`;
+    diffEl.style.color = '#f87171';
+  }
+
+  document.getElementById('res-breakeven-price').textContent = formatCurrency(breakevenPrice);
+  document.getElementById('res-total-qty').textContent = formatNum(totalQty, currentCurrency === 'USD' ? 2 : 0) + '주';
+  document.getElementById('res-total-invest').textContent = formatCurrency(totalInvest);
+
+  const lastPrice = multistepRows[multistepRows.length - 1].price;
+  const oldReturn = firstPrice > 0 ? ((lastPrice - firstPrice) / firstPrice) * 100 : 0;
+  const newReturn = finalAvgPrice > 0 ? ((lastPrice - finalAvgPrice) / finalAvgPrice) * 100 : 0;
+
+  document.getElementById('res-old-return').textContent = oldReturn.toFixed(2) + '%';
+  document.getElementById('res-new-return').textContent = newReturn.toFixed(2) + '%';
+
+  updateTargetProfitOutcome(finalAvgPrice, totalQty, totalInvest, feeRate, taxRate);
+  renderSensitivityTable(finalAvgPrice, totalQty, totalInvest, feeRate, taxRate);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   4. 목표 수익률 시뮬레이션 계산
+   ───────────────────────────────────────────────────────────── */
+function setTargetProfitPreset(profitPct, btn) {
+  currentTargetProfit = profitPct;
+  document.querySelectorAll('.target-chip').forEach(c => c.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.getElementById('custom-target-profit').value = profitPct;
+  calculateLive();
+}
+
+function calculateCustomTargetProfit() {
+  const val = parseFloat(document.getElementById('custom-target-profit').value);
+  currentTargetProfit = isNaN(val) ? 0 : val;
+  document.querySelectorAll('.target-chip').forEach(c => c.classList.remove('active'));
+  calculateLive();
+}
+
+function updateTargetProfitOutcome(avgPrice, totalQty, totalInvest, feeRate, taxRate) {
+  if (avgPrice <= 0 || totalQty <= 0) return;
+
+  // 순수익률 R% 도달을 위한 매도가 계산
+  // 매도총액 S = P_sell * totalQty
+  // 매도수수료 = S * feeRate, 거래세 = S * taxRate
+  // 순실수령액 Net = S * (1 - feeRate - taxRate)
+  // 목표: Net = totalInvest * (1 + currentTargetProfit / 100)
+  // 따라서 S = [totalInvest * (1 + currentTargetProfit / 100)] / (1 - feeRate - taxRate)
+  // 목표 주당 매도가 P_sell = S / totalQty
+  const targetProfitMultiplier = 1 + (currentTargetProfit / 100);
+  const netDivisor = 1 - feeRate - taxRate;
+
+  let targetSellPrice = 0;
+  let targetTotalSales = 0;
+
+  if (netDivisor > 0) {
+    targetTotalSales = (totalInvest * targetProfitMultiplier) / netDivisor;
+    targetSellPrice = targetTotalSales / totalQty;
+  } else {
+    targetSellPrice = avgPrice * targetProfitMultiplier;
+    targetTotalSales = targetSellPrice * totalQty;
+  }
+
+  const netProfit = (targetTotalSales * (1 - feeRate - taxRate)) - totalInvest;
+
+  document.getElementById('res-target-sell-price').textContent = formatCurrency(targetSellPrice);
+  const netProfitEl = document.getElementById('res-target-net-profit');
+  netProfitEl.textContent = (netProfit >= 0 ? '+' : '') + formatCurrency(netProfit);
+  netProfitEl.style.color = netProfit >= 0 ? '#f87171' : '#60a5fa';
+}
+
+/* ─────────────────────────────────────────────────────────────
+   5. 민감도 분석 시뮬레이션 테이블 렌더링
+   ───────────────────────────────────────────────────────────── */
+function renderSensitivityTable(avgPrice, totalQty, totalInvest, feeRate, taxRate) {
+  const tbody = document.getElementById('sensitivity-table-body');
+  tbody.innerHTML = '';
+
+  if (avgPrice <= 0 || totalQty <= 0) return;
+
+  const percentageSteps = [-30, -20, -10, -5, 0, 5, 10, 20, 30, 50];
+
+  percentageSteps.forEach(step => {
+    const simPrice = avgPrice * (1 + step / 100);
+    const grossVal = simPrice * totalQty;
+    const netVal = grossVal * (1 - feeRate - taxRate);
+    const netProfit = netVal - totalInvest;
+    const returnPct = totalInvest > 0 ? (netProfit / totalInvest) * 100 : 0;
+
+    const tr = document.createElement('tr');
+    if (step === 0) tr.className = 'highlight-zero';
+
+    tr.innerHTML = `
+      <td>${step === 0 ? '📌 평단가(0%)' : (step > 0 ? `+${step}%` : `${step}%`)}</td>
+      <td class="num-font">${formatCurrency(simPrice)}</td>
+      <td class="num-font">${formatCurrency(netVal)}</td>
+      <td class="num-font" style="color:${netProfit >= 0 ? '#ef4444' : '#3b82f6'};font-weight:700;">
+        ${netProfit >= 0 ? '+' : ''}${formatCurrency(netProfit)}
+      </td>
+      <td class="num-font" style="color:${returnPct >= 0 ? '#ef4444' : '#3b82f6'};font-weight:700;">
+        ${returnPct >= 0 ? '+' : ''}${returnPct.toFixed(2)}%
+      </td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+function renderEmptyResult() {
+  document.getElementById('res-new-price').textContent = '0원';
+  document.getElementById('res-price-diff').textContent = '-';
+  document.getElementById('res-breakeven-price').textContent = '0원';
+  document.getElementById('res-total-qty').textContent = '0주';
+  document.getElementById('res-total-invest').textContent = '0원';
+  document.getElementById('res-old-return').textContent = '0.00%';
+  document.getElementById('res-new-return').textContent = '0.00%';
+  document.getElementById('res-target-sell-price').textContent = '0원';
+  document.getElementById('res-target-net-profit').textContent = '0원';
+  document.getElementById('sensitivity-table-body').innerHTML = '';
+}
+
+/* ─── 초기화 버튼 ─── */
+function resetCalculator() {
+  document.getElementById('hold-price').value = '';
+  document.getElementById('hold-qty').value = '';
+  document.getElementById('add-price').value = '';
+  document.getElementById('add-qty').value = '';
+  document.getElementById('add-amount').value = '';
+  document.getElementById('target-mode-hold-price').value = '';
+  document.getElementById('target-mode-hold-qty').value = '';
+  document.getElementById('target-mode-goal-price').value = '';
+  document.getElementById('target-mode-current-price').value = '';
+  renderEmptyResult();
+}
+
+/* ─── 결과 복사 & 링크 공유 ─── */
+function copyResultSummary() {
+  const newPrice = document.getElementById('res-new-price').textContent;
+  const breakeven = document.getElementById('res-breakeven-price').textContent;
+  const totalQty = document.getElementById('res-total-qty').textContent;
+  const totalInvest = document.getElementById('res-total-invest').textContent;
+  const targetProfit = document.getElementById('res-target-net-profit').textContent;
+
+  const text = `[주식 물타기 계산 결과 요약]\n` +
+               `• 물타기 후 평단가: ${newPrice}\n` +
+               `• 손익분기 탈출가: ${breakeven}\n` +
+               `• 총 보유 수량: ${totalQty}\n` +
+               `• 총 투자 금액: ${totalInvest}\n` +
+               `• 목표 수익금(${currentTargetProfit}%): ${targetProfit}\n` +
+               `무료 계산기: ${window.location.href}`;
+
+  navigator.clipboard.writeText(text).then(() => {
+    alert('계산 결과가 클립보드에 복사되었습니다. 카카오톡이나 메모장에 붙여넣기 하세요!');
+  }).catch(() => {
+    alert('클립보드 복사 권한이 제한되어 있습니다.');
+  });
+}
+
+function shareCurrentUrl() {
+  if (navigator.share) {
+    navigator.share({
+      title: '주식 물타기 평단가 & 목표 수익률 계산기',
+      text: '주식 추가 매수 시 변경 평단가와 본전 탈출 목표가를 계산해보세요.',
+      url: window.location.href
+    }).catch(() => {});
+  } else {
+    navigator.clipboard.writeText(window.location.href).then(() => {
+      alert('사이트 링크가 클립보드에 복사되었습니다.');
+    });
+  }
+}
+
+/* ─── FAQ 아코디언 토글 ─── */
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  item.classList.toggle('open');
+}
+
+/* ─── 환영 모달 전면 광고창 제어 ─── */
+function checkWelcomeModal() {
+  const hideUntil = localStorage.getItem('hide_welcome_modal_stock');
+  if (hideUntil && new Date().getTime() < parseInt(hideUntil, 10)) {
+    return; // 오늘 하루 보지 않기 유효
+  }
+  // 300ms 후 부드럽게 팝업 오픈
+  setTimeout(() => {
+    const modal = document.getElementById('welcome-ad-modal');
+    if (modal) modal.style.display = 'flex';
+  }, 400);
+}
+
+function closeWelcomeModal() {
+  const modal = document.getElementById('welcome-ad-modal');
+  if (modal) modal.style.display = 'none';
+
+  const checkbox = document.getElementById('welcome-today-hide');
+  if (checkbox && checkbox.checked) {
+    const expireTime = new Date().getTime() + (24 * 60 * 60 * 1000);
+    localStorage.setItem('hide_welcome_modal_stock', expireTime.toString());
+  }
+}
+
+/* ─── 모바일 하단 플로팅 앵커 배너 닫기 ─── */
+function closeMobileAnchorAd() {
+  const ad = document.getElementById('mobile-anchor-ad');
+  if (ad) ad.style.display = 'none';
+}
+
+/* ─── 정책 모달 열기/닫기 ─── */
+function openPolicyModal(modalId) {
+  const modal = document.getElementById(modalId);
+  if (modal) modal.classList.add('open');
+}
+
+function closePolicyModal(modalId) {
+  const modal = document.getElementById(modalId);
+  if (modal) modal.classList.remove('open');
+}
+
+// ESC 키로 모든 모달 닫기 지원
+window.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    closeWelcomeModal();
+    document.querySelectorAll('.policy-modal-overlay').forEach(m => m.classList.remove('open'));
+  }
+});
+</script>
+
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

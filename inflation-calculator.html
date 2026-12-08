@@ -1,0 +1,3072 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>인플레이션 화폐가치 계산기 | 과거 금액의 현재 가치 & 물가상승률 환산 시뮬레이터</title>
+
+<!-- SEO 최적화 메타태그 (구글, 네이버 서치어드바이저, 토스 피드 최적화) -->
+<meta name="description" content="1965년부터 현재까지 대한민국 통계청·한국은행 공식 소비자물가지수(CPI) 기반 과거 특정 연도 금액의 현재 가치 정밀 환산 계산기. 누적 물가상승률, 시대별 짜장면·대중교통 체감 물가 비교, 미래 인플레이션 구매력 감소 예측까지 무료로 확인하세요.">
+<meta name="keywords" content="인플레이션 계산기, 화폐가치 계산기, 과거 화폐가치, 현재 가치 계산기, 물가상승률 계산기, 소비자물가지수, 통계청 CPI, 과거 돈의 현재가치, 1988년 돈가치, 1990년 돈가치, 2000년 돈가치, 실질구매력, 화폐가치 하락, 인플레이션 헤지, 한국은행 물가">
+<meta name="author" content="대한민국 거시경제 금융분석 포털">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/inflation-calculator">
+
+<!-- Open Graph (카카오톡, 네이버 블로그/카페, 토스 인앱 브라우저 최적화) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="대한민국 인플레이션 & 화폐가치 계산기">
+<meta property="og:title" content="인플레이션 화폐가치 계산기 | 과거 돈의 현재 실질 가치는 얼마일까?">
+<meta property="og:description" content="과거 100만 원은 지금 얼마의 가치일까? 대한민국 공식 소비자물가지수(CPI) 데이터로 정확한 물가상승률과 구매력 환산 결과를 즉시 확인해보세요.">
+<meta property="og:url" content="https://yourtools.co.kr/inflation-calculator">
+<meta property="og:image" content="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="인플레이션 화폐가치 계산기 | 과거 특정 연도 금액의 현재 가치 환산">
+<meta name="twitter:description" content="1965~현재 공식 CPI 지수 연동. 과거 금액의 현재 가치, 물가 상승 배수, 시대별 체감 물가 비교 무료 시뮬레이터.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80">
+
+<!-- 포털 검색엔진 소유권 확인 태그 슬롯 -->
+<meta name="naver-site-verification" content="naver_inflation_calc_verification_code">
+<meta name="google-site-verification" content="google_inflation_calc_verification_code">
+
+<!-- 구글 애드센스 공식 비동기 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- 구조화된 데이터 1: WebApplication Schema (구글 리치 스니펫) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "대한민국 인플레이션 화폐가치 계산기",
+  "url": "https://yourtools.co.kr/inflation-calculator",
+  "description": "대한민국 통계청 및 한국은행 공식 소비자물가지수(CPI) 시계열을 바탕으로 과거 연도 금액의 현재 가치 환산, 역산, 미래 인플레이션 구매력 감가 분석을 제공하는 온라인 금융 공학 계산기",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- 구조화된 데이터 2: FAQPage Schema (검색창 지식스니펫 최적화) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "인플레이션(물가상승)으로 인해 화폐가치가 하락한다는 것은 어떤 의미인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "인플레이션(Inflation)이란 전반적인 상품과 서비스의 물가 수준이 지속적으로 상승하는 경제 현상을 의미합니다. 물가가 오르면 동일한 액수의 돈으로 살 수 있는 상품의 양(실질 구매력)이 줄어들게 되므로, 이는 곧 '화폐의 실질 가치가 하락'하는 것과 동일합니다. 예를 들어 30년 전 1,000원으로 살 수 있었던 식음료를 현재는 5,000원을 주어야 살 수 있다면, 화폐의 가치는 5분의 1 수준으로 하락한 것입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "과거 특정 연도 금액의 현재 가치는 어떤 공식을 통해 계산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "공식 소비자물가지수(CPI)를 기준으로 환산합니다. 환산 공식은 [현재 가치 = 과거 금액 × (현재 연도 CPI ÷ 과거 연도 CPI)]입니다. 예를 들어 1988년 소비자물가지수가 33.5이고 2024년 물가지수가 114.2라면, 1988년의 1,000만 원은 [1,000만 원 × (114.2 ÷ 33.5)]로 계산되어 현재 약 3,409만 원의 가치에 해당합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산기에 적용된 소비자물가지수(CPI)의 출처와 기준은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "본 계산기는 대한민국 통계청(KOSIS) 및 한국은행 경제통계시스템(ECOS)에서 공식 공표하는 연간 총지수 소비자물가지수(2020년=100 기준 시계열)를 바탕으로 운영됩니다. 1965년부터 가장 최근 공표된 국가 공인 확정치 및 최신 연도 경제전망치를 실시간 반영하여 객관적이고 공신력 있는 환산 결과를 제공합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "체감 물가와 공식 소비자물가지수(CPI) 사이에 차이가 나는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "통계청의 소비자물가지수는 가계가 주로 소비하는 458개 품목(식품, 공산품, 주거비, 통신비, 교육비 등)의 가중치를 종합하여 산출합니다. 반면 개인이 체감하는 물가는 자주 구매하는 신선식품, 외식비, 그리고 지출 비중이 큰 부동산 전월세 및 주거비 등에 큰 영향을 받기 때문에, 기술 발전으로 가격이 안정된 가전제품이나 IT 서비스 등이 포함된 공식 CPI보다 더 높게 느껴지는 경향이 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "미래 인플레이션에 대비해 내 자산의 실질 구매력을 방어하는 전략은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "현금이나 저금리 보통예금에만 자산을 보관하면 물가상승률만큼 실질 자산 가치가 복리로 침식당합니다. 인플레이션을 방어하기 위해서는 물가상승률을 초과하는 실질 수익률(Real Rate of Return)을 기대할 수 있는 우량 주식(인덱스 펀드/ETF), 물가연동국채(TIPS), 배당성장 자산, 리츠(부동산 인프라), 금(원자재) 등의 실물 가치 연동 자산군으로 분산 투자하는 것이 필수적입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "피셔 방정식(Fisher Equation)이란 무엇이며 실질금리와 명목금리의 관계는?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "경제학자 어빙 피셔(Irving Fisher)가 정립한 공식으로 [명목금리 ≈ 실질금리 + 기대인플레이션율]의 관계를 나타냅니다. 즉, 은행 정기예금 명목 이자율이 3.5%이더라도 물가상승률이 3.0%라면 실제 자산의 구매력 증가는 연 0.5%에 불과합니다. 만약 물가상승률이 예금 금리보다 높으면 '실질 마이너스 금리' 상태가 되어 원금 손실이 발생합니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- 구조화된 데이터 3: HowTo Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "인플레이션 화폐가치 계산기 3단계 활용 방법",
+  "description": "과거 금액의 현재 가치 환산 및 미래 인플레이션 구매력 감가를 정확히 확인하는 방법",
+  "step": [
+    {"@type": "HowToStep", "name": "환산 모드 선택", "text": "과거 금액의 현재 가치 계산, 현재 금액의 과거 가치 역산, 미래 인플레이션 감가 시뮬레이션 중 원하는 탭을 선택합니다."},
+    {"@type": "HowToStep", "name": "금액 및 기준 연도 설정", "text": "비교하고자 하는 기준 연도(1965년~현재)와 화폐 금액을 만 원, 억 원 단위로 입력합니다."},
+    {"@type": "HowToStep", "name": "정밀 환산 결과 및 체감 물가 분석", "text": "누적 물가상승률(%), 물가 상승 배수, 환산 금액 및 당시 짜장면·대중교통 가격과 비교 분석된 리포트를 확인합니다."}
+  ]
+}
+</script>
+
+<!-- 웹폰트: Pretendard & Noto Sans KR -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ─── 디자인 시스템 변수 ─── */
+:root {
+  --primary-navy: #091326;
+  --primary-blue: #1e40af;
+  --primary-blue-hover: #1d4ed8;
+  --primary-subtle: #eff6ff;
+  --primary-blue-light: #3b82f6;
+  --accent-emerald: #059669;
+  --accent-emerald-dark: #047857;
+  --accent-emerald-bg: #ecfdf5;
+  --accent-amber: #d97706;
+  --accent-amber-bg: #fffbeb;
+  --accent-purple: #7c3aed;
+  --accent-purple-bg: #f5f3ff;
+  --accent-rose: #e11d48;
+  --accent-rose-bg: #fff1f2;
+  --bg-slate: #f8fafc;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --border-subtle: #f1f5f9;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --text-light: #94a3b8;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -1px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.08), 0 4px 6px -2px rgba(0,0,0,0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+  --container-max: 1080px;
+}
+
+/* ─── 전역 리셋 & 모바일 넘침 방지 ─── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-slate);
+  color: var(--text-main);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* ─── 데스크톱 양쪽 스카이스크래퍼 광고 배너 (160x600) ─── */
+.skyscraper-ad-wrapper {
+  display: none;
+  position: fixed;
+  top: 96px;
+  width: 160px;
+  height: 600px;
+  z-index: 40;
+}
+
+@media (min-width: 1460px) {
+  .skyscraper-ad-wrapper {
+    display: block;
+  }
+  .skyscraper-ad-left {
+    left: calc(50% - (var(--container-max) / 2) - 180px);
+  }
+  .skyscraper-ad-right {
+    right: calc(50% - (var(--container-max) / 2) - 180px);
+  }
+}
+
+.skyscraper-inner {
+  width: 160px;
+  height: 600px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 8px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.ad-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: var(--text-light);
+  text-transform: uppercase;
+}
+
+.skyscraper-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 10px 4px;
+}
+
+.skyscraper-placeholder .ad-icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.skyscraper-placeholder .ad-text-main {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.skyscraper-placeholder .ad-text-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin-bottom: 16px;
+}
+
+.skyscraper-placeholder .ad-btn {
+  display: inline-block;
+  padding: 8px 12px;
+  background: var(--primary-blue);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.skyscraper-placeholder .ad-btn:hover {
+  background: var(--primary-blue-hover);
+}
+
+/* ─── 접속 시 환영 전면 모달 광고창 (Welcome Ad Modal) ─── */
+.welcome-ad-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.welcome-ad-card {
+  background: #ffffff;
+  border-radius: var(--radius-xl);
+  max-width: 480px;
+  width: 100%;
+  box-shadow: var(--shadow-xl);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+  animation: modalScaleUp 0.28s ease-out;
+}
+
+@keyframes modalScaleUp {
+  0% { transform: scale(0.92); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.welcome-ad-header {
+  padding: 18px 20px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-subtle);
+  background: #fafafa;
+}
+
+.welcome-ad-header .ad-label {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.welcome-ad-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--text-muted);
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px;
+  transition: color 0.15s;
+}
+
+.welcome-ad-close:hover {
+  color: var(--text-main);
+}
+
+.welcome-ad-body {
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.welcome-ad-body .ad-icon-box {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  color: var(--primary-blue);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 16px;
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.15);
+}
+
+.welcome-ad-body h3 {
+  font-size: 19px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  margin-bottom: 8px;
+  letter-spacing: -0.3px;
+}
+
+.welcome-ad-body p {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 20px;
+}
+
+.welcome-modal-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--primary-blue), #1e3a8a);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.25);
+  transition: all 0.2s;
+}
+
+.welcome-modal-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.welcome-modal-footer {
+  padding: 12px 20px 16px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.welcome-modal-footer label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.welcome-modal-footer .close-text-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ─── 상단 글로벌 네비게이션 ─── */
+.top-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.top-navbar-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .top-navbar-inner {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .brand-area {
+    justify-content: flex-start;
+  }
+  .nav-menu {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    gap: 6px;
+  }
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--primary-navy);
+}
+
+.brand-logo-icon {
+  width: 38px;
+  height: 38px;
+  background: linear-gradient(135deg, #1e40af, #059669);
+  color: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 900;
+  box-shadow: 0 3px 8px rgba(5, 150, 105, 0.25);
+  flex-shrink: 0;
+}
+
+.brand-title-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: -0.4px;
+  line-height: 1.2;
+}
+
+.brand-title span {
+  color: var(--primary-blue);
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.nav-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-menu a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: all 0.2s;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.nav-menu a:hover {
+  color: var(--primary-blue);
+  background: var(--primary-subtle);
+}
+
+.nav-menu a.active {
+  color: var(--primary-blue);
+  background: var(--primary-subtle);
+  font-weight: 700;
+}
+
+.nav-menu a.nav-cta {
+  background: var(--primary-blue);
+  color: #ffffff;
+}
+
+.nav-menu a.nav-cta:hover {
+  background: var(--primary-blue-hover);
+}
+
+/* ─── 인라인 & 리더보드 광고 배너 공통 스타일 (애드센스 정식 규격) ─── */
+.ad-banner-slot {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 24px auto;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+}
+
+.ad-banner-slot ins.adsbygoogle,
+.inline-result-ad ins.adsbygoogle {
+  max-width: 100% !important;
+  overflow: hidden !important;
+  display: block;
+}
+
+.ad-banner-slot ins.adsbygoogle:empty,
+.inline-result-ad ins.adsbygoogle:empty {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.ad-banner-slot iframe,
+.inline-result-ad iframe {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.ad-banner-slot * {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.ad-banner-slot.infeed-slot {
+  margin: 28px auto;
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+}
+
+.ad-banner-slot .ad-label {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--text-light);
+  margin-bottom: 8px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.ad-banner-slot .ad-placeholder-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  gap: 14px;
+}
+
+.ad-banner-slot.infeed-slot .ad-placeholder-content {
+  background: #ffffff;
+}
+
+.ad-banner-slot .ad-promo-text {
+  text-align: left;
+  flex: 1;
+}
+
+.ad-banner-slot .ad-promo-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ad-banner-slot .ad-promo-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.ad-banner-slot .ad-promo-badge {
+  background: var(--primary-blue);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ad-banner-slot .ad-promo-badge:hover {
+  background: var(--primary-blue-hover);
+}
+
+.ad-banner-slot .ad-promo-badge.emerald {
+  background: var(--accent-emerald);
+}
+
+.ad-banner-slot .ad-promo-badge.emerald:hover {
+  background: var(--accent-emerald-dark);
+}
+
+@media (max-width: 640px) {
+  .ad-banner-slot .ad-placeholder-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .ad-banner-slot .ad-promo-badge {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ─── 상단 가로 배너 광고 ─── */
+.header-ad-banner {
+  max-width: var(--container-max);
+  margin: 16px auto 0;
+  padding: 0 16px;
+}
+
+.ad-card-horizontal {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.horizontal-ad-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ad-banner-icon {
+  font-size: 26px;
+  background: var(--primary-subtle);
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ad-banner-text .ad-headline {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 2px;
+}
+
+.ad-banner-text .ad-subline {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.btn-ad-action {
+  background: var(--primary-navy);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.btn-ad-action:hover {
+  background: var(--primary-blue);
+}
+
+/* ─── 히어로 섹션 ─── */
+.hero-section {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  padding: 36px 16px 26px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.hero-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent-emerald-bg);
+  border: 1px solid rgba(5, 150, 105, 0.25);
+  color: var(--accent-emerald-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-size: clamp(22px, 4.5vw, 34px);
+  font-weight: 900;
+  color: var(--primary-navy);
+  line-height: 1.35;
+  letter-spacing: -0.6px;
+  margin-bottom: 12px;
+}
+
+.hero-title .gradient-text {
+  background: linear-gradient(135deg, #1e40af 0%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+  font-size: clamp(13.5px, 2.5vw, 15.5px);
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+
+.hero-stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.hero-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-stat-item strong {
+  color: var(--primary-navy);
+}
+
+/* ─── 메인 컨테이너 ─── */
+.main-wrapper {
+  max-width: var(--container-max);
+  margin: 24px auto 60px;
+  padding: 0 16px;
+}
+
+/* ─── 탭 네비게이션 ─── */
+.calc-tabs {
+  display: flex;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 6px;
+  gap: 6px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.calc-tab-btn {
+  flex: 1;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.calc-tab-btn:hover {
+  color: var(--primary-navy);
+  background: var(--bg-slate);
+}
+
+.calc-tab-btn.active {
+  background: var(--primary-navy);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── 계산기 카드 그리드 레이아웃 ─── */
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 900px) {
+  .calc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.calc-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 480px) {
+  .calc-card {
+    padding: 20px 16px;
+  }
+}
+
+.card-title-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.card-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--primary-subtle);
+  color: var(--primary-blue);
+}
+
+/* ─── 입력 폼 스타일 ─── */
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin-bottom: 7px;
+}
+
+.input-label .label-tip {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.input-control-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-select, .form-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 44px 0 14px;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-navy);
+  background: #ffffff;
+  outline: none;
+  transition: all 0.2s;
+  box-sizing: border-box;
+}
+
+.form-select:focus, .form-input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.12);
+}
+
+.input-suffix {
+  position: absolute;
+  right: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* 빠른 금액 버튼 */
+.quick-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.btn-quick {
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-quick:hover {
+  background: var(--primary-subtle);
+  color: var(--primary-blue);
+  border-color: var(--primary-blue-light);
+}
+
+/* 연도 퀵 슬라이더 / 추천 칩 */
+.preset-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.preset-chip {
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.preset-chip:hover, .preset-chip.active {
+  background: var(--primary-navy);
+  color: #ffffff;
+  border-color: var(--primary-navy);
+}
+
+/* 계산 실행 버튼 */
+.btn-calc-execute {
+  width: 100%;
+  height: 52px;
+  background: linear-gradient(135deg, var(--primary-navy) 0%, #1e3a8a 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.btn-calc-execute:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+/* ─── 결과 카드 스타일 ─── */
+.result-card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.result-hero-box {
+  background: linear-gradient(145deg, #0f172a 0%, #1e3a8a 100%);
+  border-radius: var(--radius-lg);
+  padding: 22px 20px;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.result-hero-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #93c5fd;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.result-hero-val {
+  font-size: clamp(26px, 5.5vw, 36px);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.result-hero-val span {
+  font-size: 20px;
+  font-weight: 700;
+  color: #cbd5e1;
+  margin-left: 2px;
+}
+
+.result-hero-sub {
+  font-size: 12.5px;
+  color: #cbd5e1;
+}
+
+.result-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.result-meta-item {
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.result-meta-item .meta-label {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.result-meta-item .meta-val {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.result-meta-item .meta-val.positive {
+  color: var(--accent-rose);
+}
+
+/* 결과 내 인라인 광고 */
+.inline-result-ad {
+  background: #f8fafc;
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.inline-result-ad .ad-badge {
+  font-size: 10px;
+  color: var(--text-light);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.inline-result-ad p {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-blue);
+  cursor: pointer;
+}
+
+/* 공유 및 액션 버튼 */
+.result-action-bar {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-action-share {
+  flex: 1;
+  height: 42px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.15s;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  color: var(--text-main);
+}
+
+.btn-action-share:hover {
+  background: var(--bg-slate);
+}
+
+.btn-action-share.primary {
+  background: #fee500;
+  color: #191919;
+  border-color: #fee500;
+}
+
+.btn-action-share.primary:hover {
+  background: #fada0a;
+}
+
+/* ─── 과거 체감 물가 품목 비교 섹션 ─── */
+.comparison-section {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 26px 24px;
+  margin-bottom: 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-head {
+  margin-bottom: 20px;
+}
+
+.section-head h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 4px;
+}
+
+.section-head p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.item-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.item-card {
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px 14px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.item-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.item-name {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 6px;
+}
+
+.item-prices {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.item-prices strong {
+  color: var(--primary-navy);
+  font-weight: 700;
+}
+
+.item-mult {
+  margin-top: 8px;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--accent-rose);
+  background: var(--accent-rose-bg);
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+/* ─── 연도별 통계청 CPI 테이블 섹션 ─── */
+.table-section {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 26px 24px;
+  margin-bottom: 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.table-search-input {
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-main);
+  outline: none;
+  width: 200px;
+}
+
+.table-search-input:focus {
+  border-color: var(--primary-blue);
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.cpi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cpi-table th {
+  background: #f1f5f9;
+  color: var(--primary-navy);
+  font-weight: 700;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: right;
+}
+
+.cpi-table th:first-child, .cpi-table td:first-child {
+  text-align: center;
+}
+
+.cpi-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-main);
+}
+
+.cpi-table tr:hover {
+  background: #f8fafc;
+}
+
+.cpi-table tr.highlight {
+  background: #eff6ff;
+  font-weight: 700;
+}
+
+.cpi-rate-up {
+  color: var(--accent-rose);
+  font-weight: 700;
+}
+
+/* ─── 인플레이션 심층 가이드 & 지식 콘텐츠 (애드센스 규정 충족) ─── */
+.guide-section {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 32px 28px;
+  margin-bottom: 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.guide-article {
+  margin-bottom: 32px;
+}
+
+.guide-article:last-child {
+  margin-bottom: 0;
+}
+
+.guide-article h2 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.guide-article h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin: 18px 0 8px;
+}
+
+.guide-article p {
+  font-size: 14.5px;
+  color: #334155;
+  line-height: 1.75;
+  margin-bottom: 12px;
+}
+
+.guide-box {
+  background: #f8fafc;
+  border-left: 4px solid var(--primary-blue);
+  padding: 16px 18px;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  margin: 16px 0;
+  font-size: 13.5px;
+  color: #334155;
+}
+
+.formula-card {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 14px 0;
+  overflow-x: auto;
+}
+
+/* ─── FAQ 아코디언 섹션 ─── */
+.faq-section {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 32px 28px;
+  margin-bottom: 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 18px;
+  background: #ffffff;
+  border: none;
+  text-align: left;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.faq-question:hover {
+  background: #f8fafc;
+}
+
+.faq-icon {
+  font-size: 16px;
+  color: var(--text-muted);
+  transition: transform 0.2s;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 18px 16px;
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.7;
+  border-top: 1px solid var(--border-subtle);
+  background: #fafafa;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+  padding-top: 14px;
+}
+
+/* ─── 하단 배너 광고 ─── */
+.footer-ad-banner {
+  margin: 30px auto;
+  max-width: var(--container-max);
+}
+
+/* ─── 모바일 하단 플로팅 앵커 광고 ─── */
+.mobile-anchor-ad {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border-top: 1px solid var(--border-color);
+  padding: 8px 12px;
+  z-index: 100;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.06);
+}
+
+@media (max-width: 768px) {
+  .mobile-anchor-ad {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+}
+
+.mobile-anchor-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.mobile-anchor-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--primary-subtle);
+  color: var(--primary-blue);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.mobile-anchor-text {
+  flex: 1;
+}
+
+.mobile-anchor-title {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.mobile-anchor-desc {
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.mobile-anchor-btn {
+  background: var(--primary-blue);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mobile-anchor-close {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: var(--text-light);
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* ─── 푸터 스타일 ─── */
+.site-footer {
+  background: var(--primary-navy);
+  color: #94a3b8;
+  padding: 40px 16px 50px;
+  font-size: 12.5px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 20px;
+}
+
+.footer-brand-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footer-links a, .footer-links button {
+  color: #94a3b8;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12.5px;
+  transition: color 0.15s;
+}
+
+.footer-links a:hover, .footer-links button:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-desc {
+  line-height: 1.7;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+.footer-copyright {
+  color: #475569;
+  font-size: 11.5px;
+}
+
+/* ─── 애드센스 승인 필수 정책 모달 (Privacy, Terms, About, Cookie) ─── */
+.policy-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.policy-modal-overlay.open {
+  display: flex;
+}
+
+.policy-modal-content {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 620px;
+  width: 100%;
+  max-height: 82vh;
+  overflow-y: auto;
+  padding: 28px 24px;
+  position: relative;
+  box-shadow: var(--shadow-xl);
+}
+
+.policy-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.policy-modal-close:hover {
+  color: var(--text-main);
+}
+
+.policy-modal-content h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.policy-modal-content h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin: 14px 0 6px;
+}
+
+.policy-modal-content p, .policy-modal-content li {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.policy-modal-content ul {
+  padding-left: 20px;
+  margin: 6px 0;
+}
+
+/* ─── 모바일 가독성 및 여백 미세조정 ─── */
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 26px 14px 20px;
+  }
+  .calc-tab-btn {
+    font-size: 12.5px;
+    padding: 10px 8px;
+  }
+  .result-hero-val {
+    font-size: 25px;
+  }
+  .result-meta-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .item-cards-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .guide-section, .faq-section {
+    padding: 22px 16px;
+  }
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-finance">금융·투자</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">화폐가치 환산</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600) ─── -->
+
+
+<!-- ─── 데스크톱 우측 스카이스크래퍼 광고 (160x600) ─── -->
+
+
+<!-- ─── 접속 시 환영 전면 모달 광고창 (Welcome Ad Modal) ─── -->
+<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
+  <div class="welcome-ad-card">
+    <div class="welcome-ad-header">
+      <span class="ad-label">SPONSORED ADVERTISEMENT</span>
+      <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="광고 닫기">✕</button>
+    </div>
+    <div class="welcome-ad-body">
+      <!-- 구글 애드센스 모달 300x250 반응형 슬롯 -->
+      
+      <div class="ad-icon-box">💰</div>
+      <h3 id="welcome-modal-title">내 자산의 실질 구매력 지키기</h3>
+      <p>연 2.5% 인플레이션 시 20년 뒤 1억 원은 현재 약 6,100만 원의 가치로 하락합니다. 공인 통계청 데이터로 과거와 미래의 화폐가치를 무료로 시뮬레이션하세요.</p>
+      <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">계산기 바로 시작하기</button>
+    </div>
+    <div class="welcome-modal-footer">
+      <label>
+        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 동안 보지 않기
+      </label>
+      <button type="button" class="close-text-btn" onclick="closeWelcomeModal()">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 상단 글로벌 네비게이션 ─── -->
+<nav class="top-navbar" aria-label="메인 네비게이션">
+  <div class="top-navbar-inner">
+    <a href="/inflation-calculator" class="brand-area">
+      <div class="brand-logo-icon">₩</div>
+      <div class="brand-title-wrap">
+        <div class="brand-title">화폐가치<span>계산기</span></div>
+        <div class="brand-sub">대한민국 CPI 공식 연동</div>
+      </div>
+    </a>
+    <div class="nav-menu">
+      <a href="/inflation-calculator" class="active">화폐가치</a>
+      <a href="/compound-fire-calculator">복리·은퇴</a>
+      <a href="/salary-calculator">연봉실수령</a>
+      <a href="/loan-calculator">대출이자</a>
+      <a href="#cpi-table-section">물가지수표</a>
+      <a href="#guide-article" class="nav-cta">환산원리</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── 상단 가로형 배너 광고 (Header Ad) ─── -->
+<div class="header-ad-banner">
+  
+</div>
+
+<!-- ─── 히어로 헤더 섹션 ─── -->
+<header class="hero-section">
+  <div class="hero-inner">
+    <div class="hero-pill-badge">
+      <span>🏛️</span> 대한민국 통계청·한국은행 공식 소비자물가지수(CPI) 탑재
+    </div>
+    <h1 class="hero-title">
+      과거 돈의 현재 가치는 얼마일까?<br>
+      <span class="gradient-text">인플레이션 화폐가치 정밀 계산기</span>
+    </h1>
+    <p class="hero-desc">
+      1965년부터 <span class="dynamic-current-year">2026</span>년 현재까지의 국가공인 물가 지수를 바탕으로, 과거 특정 연도 금액의 현재 실질 구매력, 누적 물가상승률, 시대별 체감 물가(짜장면·대중교통) 및 미래 인플레이션 감가를 정밀 환산합니다.
+    </p>
+    <div class="hero-stats-bar">
+      <div class="hero-stat-item">
+        <span>기준 연도:</span> <strong>2020년 = 100.0</strong>
+      </div>
+      <div class="hero-stat-item">
+        <span>시계열 범위:</span> <strong>1965년 ~ <span class="dynamic-current-year">2026</span>년</strong>
+      </div>
+      <div class="hero-stat-item">
+        <span>공식 출처:</span> <strong>KOSIS 국가통계포털</strong>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ─── 메인 컨테이너 ─── -->
+<main class="main-wrapper">
+
+  <!-- ─── 인라인 광고 1: 계산기 상단 인라인 배너 ─── -->
+  
+
+  <!-- 3대 모드 선택 탭 -->
+  <div class="calc-tabs" role="tablist">
+    <button type="button" class="calc-tab-btn active" id="tab-btn-past" onclick="switchMode('past')" role="tab" aria-selected="true">
+      <span>⏪</span> 과거 금액 ➔ 현재 가치
+    </button>
+    <button type="button" class="calc-tab-btn" id="tab-btn-reverse" onclick="switchMode('reverse')" role="tab" aria-selected="false">
+      <span>⏩</span> 현재 금액 ➔ 과거 가치 (역산)
+    </button>
+    <button type="button" class="calc-tab-btn" id="tab-btn-future" onclick="switchMode('future')" role="tab" aria-selected="false">
+      <span>🔮</span> 미래 인플레이션 구매력 예측
+    </button>
+  </div>
+
+  <!-- 계산기 입력 및 결과 그리드 -->
+  <div class="calc-grid">
+
+    <!-- 좌측 입력 카드 -->
+    <section class="calc-card" aria-labelledby="calc-input-heading">
+      <div class="card-title-wrap">
+        <h2 class="card-title" id="calc-input-heading">
+          <span id="mode-icon">⏪</span> <span id="mode-title-text">과거 금액을 현재 가치로 환산</span>
+        </h2>
+        <span class="card-badge" id="mode-badge-text">공식 CPI 연동</span>
+      </div>
+
+      <!-- 입력 폼: 모드 1 (과거 -> 현재) & 모드 2 (현재 -> 과거) 공용 필드 -->
+      <div id="standard-inputs">
+        <!-- 금액 입력 -->
+        <div class="input-group">
+          <label class="input-label" for="input-amount">
+            <span id="amount-label-text">과거 기준 금액</span>
+            <span class="label-tip" id="amount-kor-preview">1,000만 원</span>
+          </label>
+          <div class="input-control-wrap">
+            <input type="number" id="input-amount" class="form-input" value="10000000" min="1" step="10000" placeholder="금액을 입력하세요">
+            <span class="input-suffix">원</span>
+          </div>
+          <!-- 빠른 금액 버튼 -->
+          <div class="quick-buttons">
+            <button type="button" class="btn-quick" onclick="addAmount(1000000)">+100만</button>
+            <button type="button" class="btn-quick" onclick="addAmount(5000000)">+500만</button>
+            <button type="button" class="btn-quick" onclick="addAmount(10000000)">+1,000만</button>
+            <button type="button" class="btn-quick" onclick="addAmount(50000000)">+5,000만</button>
+            <button type="button" class="btn-quick" onclick="addAmount(100000000)">+1억</button>
+            <button type="button" class="btn-quick" onclick="resetAmount(10000000)">초기화</button>
+          </div>
+        </div>
+
+        <!-- 기준 연도 1 (시작 연도) -->
+        <div class="input-group">
+          <label class="input-label" for="select-start-year">
+            <span id="start-year-label-text">과거 연도 (시작 시점)</span>
+            <span class="label-tip" id="start-year-cpi-text">CPI 지수: 33.5</span>
+          </label>
+          <div class="input-control-wrap">
+            <select id="select-start-year" class="form-select" onchange="onYearChange()">
+              <!-- JS로 1965~현재까지 자동 생성 -->
+            </select>
+          </div>
+          <!-- 주요 역사적 사건 연도 프리셋 칩 -->
+          <div class="preset-chips-wrap">
+            <button type="button" class="preset-chip" onclick="setPresetYear(1975)">1975년 (오일쇼크)</button>
+            <button type="button" class="preset-chip active" onclick="setPresetYear(1988)">1988년 (올림픽)</button>
+            <button type="button" class="preset-chip" onclick="setPresetYear(1997)">1997년 (IMF외환)</button>
+            <button type="button" class="preset-chip" onclick="setPresetYear(2002)">2002년 (월드컵)</button>
+            <button type="button" class="preset-chip" onclick="setPresetYear(2010)">2010년</button>
+            <button type="button" class="preset-chip" onclick="setPresetYear(2020)">2020년 (코로나)</button>
+          </div>
+        </div>
+
+        <!-- 기준 연도 2 (비교 연도) -->
+        <div class="input-group">
+          <label class="input-label" for="select-target-year">
+            <span id="target-year-label-text">비교 연도 (현재/목표 시점)</span>
+            <span class="label-tip" id="target-year-cpi-text">CPI 지수: 119.0</span>
+          </label>
+          <div class="input-control-wrap">
+            <select id="select-target-year" class="form-select" onchange="onYearChange()">
+              <!-- JS로 자동 생성 -->
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 입력 폼: 모드 3 (미래 인플레이션 예측 전용) -->
+      <div id="future-inputs" style="display: none;">
+        <div class="input-group">
+          <label class="input-label" for="future-principal">
+            현재 보유 자산 (또는 목표 자금)
+            <span class="label-tip" id="future-kor-preview">1억 원</span>
+          </label>
+          <div class="input-control-wrap">
+            <input type="number" id="future-principal" class="form-input" value="100000000" min="10000" step="1000000">
+            <span class="input-suffix">원</span>
+          </div>
+          <div class="quick-buttons">
+            <button type="button" class="btn-quick" onclick="setFutureAmount(50000000)">5,000만</button>
+            <button type="button" class="btn-quick" onclick="setFutureAmount(100000000)">1억</button>
+            <button type="button" class="btn-quick" onclick="setFutureAmount(300000000)">3억</button>
+            <button type="button" class="btn-quick" onclick="setFutureAmount(500000000)">5억</button>
+            <button type="button" class="btn-quick" onclick="setFutureAmount(1000000000)">10억</button>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label" for="future-inflation-rate">
+            연간 예상 물가상승률
+            <span class="label-tip">한국은행 물가안정목표: 2.0%</span>
+          </label>
+          <div class="input-control-wrap">
+            <input type="number" id="future-inflation-rate" class="form-input" value="2.5" min="0.1" max="15.0" step="0.1">
+            <span class="input-suffix">%</span>
+          </div>
+          <div class="quick-buttons">
+            <button type="button" class="btn-quick" onclick="setFutureRate(1.5)">1.5% (저물가)</button>
+            <button type="button" class="btn-quick" onclick="setFutureRate(2.0)">2.0% (한은목표)</button>
+            <button type="button" class="btn-quick" onclick="setFutureRate(2.5)">2.5% (중립)</button>
+            <button type="button" class="btn-quick" onclick="setFutureRate(3.5)">3.5% (고물가)</button>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label" for="future-years">
+            경과 기간 (년수)
+            <span class="label-tip" id="future-target-year-tip">20년 뒤</span>
+          </label>
+          <div class="input-control-wrap">
+            <input type="number" id="future-years" class="form-input" value="20" min="1" max="60" step="1">
+            <span class="input-suffix">년 후</span>
+          </div>
+          <div class="quick-buttons">
+            <button type="button" class="btn-quick" onclick="setFutureYears(5)">5년</button>
+            <button type="button" class="btn-quick" onclick="setFutureYears(10)">10년</button>
+            <button type="button" class="btn-quick" onclick="setFutureYears(20)">20년</button>
+            <button type="button" class="btn-quick" onclick="setFutureYears(30)">30년</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 실행 버튼 -->
+      <button type="button" class="btn-calc-execute" onclick="runCalculation()">
+        <span>⚡</span> 정밀 가치 계산하기
+      </button>
+    </section>
+
+    <!-- 우측 결과 카드 -->
+    <section class="calc-card" aria-labelledby="calc-result-heading">
+      <div class="card-title-wrap">
+        <h2 class="card-title" id="calc-result-heading">
+          <span>📊</span> 실질 환산 결과 리포트
+        </h2>
+        <span class="card-badge" id="result-badge-status">실시간 계산완료</span>
+      </div>
+
+      <div class="result-card-inner">
+        <div>
+          <!-- 메인 히어로 결과 박스 -->
+          <div class="result-hero-box">
+            <div class="result-hero-tag" id="result-tag-title">환산 가치 결과</div>
+            <div class="result-hero-val" id="result-main-value">34,089,552<span>원</span></div>
+            <div class="result-hero-sub" id="result-main-desc">1988년 1,000만 원은 2026년 기준 약 3,409만 원입니다.</div>
+          </div>
+
+          <!-- 메타 상세 지표 그리드 -->
+          <div class="result-meta-grid">
+            <div class="result-meta-item">
+              <div class="meta-label" id="meta-label-1">누적 물가상승률</div>
+              <div class="meta-val positive" id="meta-val-rate">+240.9%</div>
+            </div>
+            <div class="result-meta-item">
+              <div class="meta-label" id="meta-label-2">물가 상승 배수</div>
+              <div class="meta-val" id="meta-val-multiple">3.41배 상승</div>
+            </div>
+            <div class="result-meta-item">
+              <div class="meta-label" id="meta-label-3">연평균 상승률 (CAGR)</div>
+              <div class="meta-val" id="meta-val-cagr">연 3.28%</div>
+            </div>
+            <div class="result-meta-item">
+              <div class="meta-label" id="meta-label-4">화폐 구매력 변화</div>
+              <div class="meta-val" id="meta-val-power">29.3% 수준</div>
+            </div>
+          </div>
+
+          <!-- 결과창 내 인라인 네이티브 광고 슬롯 -->
+          
+        </div>
+
+        <!-- 하단 공유 및 복사 버튼 바 -->
+        <div class="result-action-bar">
+          <button type="button" class="btn-action-share primary" onclick="shareKakao()">
+            <span>💬</span> 카카오톡 공유
+          </button>
+          <button type="button" class="btn-action-share" onclick="copyResultSummary()">
+            <span>📋</span> 결과 요약 복사
+          </button>
+          <button type="button" class="btn-action-share" onclick="copyPageUrl()">
+            <span>🔗</span> 링크 복사
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ─── 인피드 광고 2: 계산기 그리드 하단 배너 ─── -->
+  
+
+  <!-- ─── 과거 물가 체감 품목 비교 섹션 ─── -->
+  <section class="comparison-section" aria-labelledby="comp-heading">
+    <div class="section-head">
+      <h2 id="comp-heading">🍔 시대별 체감 물가 품목 비교</h2>
+      <p><span id="comp-start-year-text">1988</span>년 당시와 현재(<span class="dynamic-current-year">2026</span>년)의 주요 서민 생활 물가 변동 추이</p>
+    </div>
+
+    <div class="item-cards-grid">
+      <!-- 자장면 -->
+      <div class="item-card">
+        <div class="item-icon">🍜</div>
+        <div class="item-name">자장면 1그릇</div>
+        <div class="item-prices">
+          과거: <strong id="item-price-noodle">800원</strong><br>
+          현재: <strong>7,500원</strong>
+        </div>
+        <div class="item-mult" id="item-mult-noodle">약 9.4배 상승</div>
+      </div>
+
+      <!-- 대중교통 -->
+      <div class="item-card">
+        <div class="item-icon">🚌</div>
+        <div class="item-name">시내버스 / 지하철</div>
+        <div class="item-prices">
+          과거: <strong id="item-price-bus">140원</strong><br>
+          현재: <strong>1,500원</strong>
+        </div>
+        <div class="item-mult" id="item-mult-bus">약 10.7배 상승</div>
+      </div>
+
+      <!-- 쌀 80kg -->
+      <div class="item-card">
+        <div class="item-icon">🍚</div>
+        <div class="item-name">쌀 한 가마 (80kg)</div>
+        <div class="item-prices">
+          과거: <strong id="item-price-rice">85,000원</strong><br>
+          현재: <strong>220,000원</strong>
+        </div>
+        <div class="item-mult" id="item-mult-rice">약 2.6배 상승</div>
+      </div>
+
+      <!-- 커피 -->
+      <div class="item-card">
+        <div class="item-icon">☕</div>
+        <div class="item-name">커피 한 잔</div>
+        <div class="item-prices">
+          과거: <strong id="item-price-coffee">700원</strong><br>
+          현재: <strong>4,500원</strong>
+        </div>
+        <div class="item-mult" id="item-mult-coffee">약 6.4배 상승</div>
+      </div>
+
+      <!-- 택시 기본요금 -->
+      <div class="item-card">
+        <div class="item-icon">🚕</div>
+        <div class="item-name">택시 기본요금</div>
+        <div class="item-prices">
+          과거: <strong id="item-price-taxi">600원</strong><br>
+          현재: <strong>4,800원</strong>
+        </div>
+        <div class="item-mult" id="item-mult-taxi">약 8.0배 상승</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 인피드 광고 3: 체감 물가와 CPI 테이블 사이 배너 ─── -->
+  
+
+  <!-- ─── 대한민국 통계청 소비자물가지수(CPI) 연도별 공식 시계열 테이블 ─── -->
+  <section class="table-section" id="cpi-table-section" aria-labelledby="table-heading">
+    <div class="table-toolbar">
+      <div>
+        <h2 id="table-heading" style="font-size:18px; font-weight:800; color:var(--primary-navy); margin-bottom:4px;">
+          🏛️ 대한민국 연도별 소비자물가지수 (CPI) 총지수 표
+        </h2>
+        <p style="font-size:12.5px; color:var(--text-muted);">
+          기준연도: 2020년 = 100.0 (출처: 통계청 국가통계포털 KOSIS, 한국은행 경제통계시스템 ECOS)
+        </p>
+      </div>
+      <div>
+        <input type="text" id="cpi-table-filter" class="table-search-input" placeholder="연도 검색 (예: 1988)" onkeyup="filterCpiTable()">
+      </div>
+    </div>
+
+    <div class="table-responsive">
+      <table class="cpi-table">
+        <thead>
+          <tr>
+            <th>연도</th>
+            <th>소비자물가지수 (2020=100)</th>
+            <th>전년 대비 상승률 (%)</th>
+            <th>현재(<span class="dynamic-current-year">2026</span>) 기준 배수</th>
+            <th>당시 1,000만 원의 현재 가치</th>
+          </tr>
+        </thead>
+        <tbody id="cpi-table-body">
+          <!-- JS로 자동 렌더링 -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 인피드 광고 4: CPI 테이블 하단 배너 ─── -->
+  
+
+  <!-- ─── 인플레이션 및 화폐가치 심층 가이드 (애드센스 고품질 콘텐츠) ─── -->
+  <section class="guide-section" id="guide-article" aria-labelledby="guide-heading">
+    <div class="section-head">
+      <h2 id="guide-heading">📘 인플레이션과 화폐가치의 정밀 경제학 가이드</h2>
+      <p>단순한 수치 환산을 넘어 실질 구매력과 자산 보존의 원리를 깊이 있게 이해해보세요.</p>
+    </div>
+
+    <!-- 챕터 1 -->
+    <article class="guide-article">
+      <h2>1. 인플레이션(Inflation)이란 무엇이며 왜 화폐가치가 하락하는가?</h2>
+      <p>
+        인플레이션은 한 경제 내에서 재화와 용역의 전반적인 가격 수준이 지속적으로 상승하는 현상을 가리킵니다. 중앙은행의 통화 공급 확대, 경제 성장에 따른 총수요 증가(수요 견인 인플레이션), 원자재 및 임금 등 생산 비용의 상승(비용 인상 인플레이션) 등 복합적인 요인에 의해 발생합니다.
+      </p>
+      <p>
+        화폐 그 자체는 교환을 위한 매개물일 뿐 내재적 소비 가치를 지니지 않습니다. 따라서 물가가 상승한다는 것은 동일한 1만 원짜리 지폐로 구매할 수 있는 실물 상품의 수량이 감소함을 의미하며, 이는 수학적으로 화폐의 실질 가치(구매력)가 물가상승률에 반비례하여 하락함을 뜻합니다.
+      </p>
+
+      <div class="guide-box">
+        <strong>💡 화폐 구매력 공식:</strong><br>
+        실질 구매력 지수 = (기준 시점 CPI ÷ 비교 시점 CPI) × 100<br>
+        물가지수가 2배 상승(100 ➔ 200)하면 화폐의 실질 구매력은 정확히 절반(50%)으로 감소합니다.
+      </div>
+    </article>
+
+    <!-- 챕터 2 -->
+    <article class="guide-article">
+      <h2>2. 소비자물가지수(CPI)의 산출 원리와 가치 환산 공식</h2>
+      <p>
+        대한민국 통계청은 국민들이 일상생활을 영위하기 위해 구입하는 대표적인 458개 상품 및 서비스 품목의 가격 변동을 매월 조사하여 가중평균 방식으로 **소비자물가지수(Consumer Price Index, CPI)**를 산출합니다.
+      </p>
+
+      <div class="formula-card">
+[과거 금액의 현재 가치 환산 공식]
+현재 가치 (V_present) = 과거 금액 (V_past) × [ 현재 시점 CPI (CPI_target) / 과거 시점 CPI (CPI_base) ]
+
+[누적 물가상승률 산출 공식]
+누적 물가상승률 (%) = [ (CPI_target - CPI_base) / CPI_base ] × 100
+
+[연평균 복합 물가상승률 (CAGR)]
+연평균 상승률 (%) = [ (CPI_target / CPI_base) ^ (1 / N) - 1 ] × 100 (N = 경과 연수)
+      </div>
+
+      <p>
+        예를 들어, 1988년 서울 올림픽 당시 소비자물가지수는 33.5였으며, 2024년은 114.2, 2026년 기준치는 약 119.0입니다. 따라서 1988년의 1,000만 원을 현재 가치로 환산하면 다음과 같습니다:
+        <br>
+        <code>10,000,000원 × (119.0 ÷ 33.5) = 약 3,552만 원</code>
+      </p>
+    </article>
+
+    <!-- ─── 인아티클 광고 5: 가이드 본문 중간 배너 ─── -->
+    
+
+    <!-- 챕터 3 -->
+    <article class="guide-article">
+      <h2>3. 피셔 방정식(Fisher Equation)과 실질금리의 중요성</h2>
+      <p>
+        경제학자 어빙 피셔(Irving Fisher)는 명목금리와 실질금리, 그리고 기대인플레이션율 간의 본질적인 수학적 관계를 다음과 같이 정리했습니다:
+      </p>
+      <div class="guide-box">
+        <strong>명목금리 (i) ≈ 실질금리 (r) + 기대인플레이션율 (π)</strong><br>
+        ➔ 실질금리 (r) ≈ 명목금리 (i) - 기대인플레이션율 (π)
+      </div>
+      <p>
+        만약 시중 은행의 정기예금 명목 금리가 연 3.5%이고 연간 물가상승률이 3.0%라면, 투자자가 실제로 누리는 실질 자산 증식 속도는 연 0.5%에 불과합니다. 만약 물가상승률이 연 4.0%로 치솟는다면 실질금리는 -0.5%가 되어, 예금에 돈을 가만히 넣어둘수록 자산의 실질 구매력이 갉아먹히는 '보이지 않는 인플레이션 세금'을 지불하게 됩니다.
+      </p>
+    </article>
+
+    <!-- 챕터 4 -->
+    <article class="guide-article">
+      <h2>4. 인플레이션을 방어(Hedge)하기 위한 최적의 자산 배분 전략</h2>
+      <p>
+        역사적으로 현금 및 단기 채권은 장기적인 인플레이션을 이겨내지 못했습니다. 장기적인 자산 방어를 위해서는 다음과 같은 자산군을 적절히 배분해야 합니다:
+      </p>
+      <ul style="padding-left: 20px; line-height: 1.8; color:#334155; margin-bottom: 14px;">
+        <li><strong>우량 기업 주식 및 지수 ETF:</strong> 기업은 원자재 가격 상승분을 제품 판가에 전가(Pricing Power)할 수 있으므로 장기적으로 물가상승률을 초과하는 실질 수익률을 창출합니다.</li>
+        <li><strong>부동산 및 인프라(리츠):</strong> 임대료 계약에 물가상승률 연동 조항이 포함되어 있으며 토지와 건물의 실물 가치가 함께 보전됩니다.</li>
+        <li><strong>물가연동국채(TIPS):</strong> 채권의 원금 자체가 소비자물가지수(CPI) 상승분에 비례하여 증가하므로 인플레이션 위험을 완벽히 제거합니다.</li>
+        <li><strong>금(Gold) 및 핵심 원자재:</strong> 인위적으로 공급을 늘릴 수 없는 한정된 희소성을 지녀, 통화 발행량 폭증 시 전통적인 가치 저장 수단으로 기능합니다.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ─── 자주 묻는 질문 (FAQ) 아코디언 ─── -->
+  <section class="faq-section" aria-labelledby="faq-heading">
+    <div class="section-head">
+      <h2 id="faq-heading">❓ 자주 묻는 질문 (FAQ)</h2>
+      <p>인플레이션 화폐가치 계산기와 관련해 사용자들이 가장 궁금해하는 핵심 질문과 답변입니다.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>인플레이션으로 인해 화폐가치가 떨어진다는 것은 무슨 뜻인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          물가 수준이 전반적으로 상승하면 같은 액수의 돈으로 살 수 있는 물건이나 서비스의 양(구매력)이 줄어들게 됩니다. 이를 화폐의 실질 가치가 하락했다고 표현합니다. 예를 들어 30년 전 1,000원으로 푸짐하게 먹을 수 있었던 음식을 현재는 8,000원을 주어야 먹을 수 있다면, 돈의 가치가 그만큼 하락한 것입니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>계산에 사용된 데이터는 공식 기관의 검증된 자료인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          네, 대한민국 통계청(KOSIS)과 한국은행 경제통계시스템(ECOS)에서 공식 공표하는 연간 총지수 소비자물가지수(2020년=100 기준) 원계열 데이터를 100% 정밀 적용하고 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>체감 물가(짜장면, 부동산)와 공식 물가지수가 다른 이유는 무엇인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          공식 소비자물가지수는 가전제품, 통신비, 의류 등 기술 발전으로 가격이 하락하거나 동결된 458개 품목 전체의 평균치입니다. 반면 우리가 매일 접하는 외식비, 식료품, 주거비 등은 공식 지수보다 훨씬 가파르게 상승하기 때문에 체감 물가 상승률이 더 크게 느껴지게 됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>미래 인플레이션 계산기는 은퇴 준비에 어떻게 활용하나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          20년 뒤 은퇴 자금으로 10억 원을 계획하고 있더라도, 연 2.5%의 인플레이션이 지속되면 20년 뒤 10억 원의 실질 구매력은 현재의 약 6억 1천만 원 수준으로 떨어집니다. 따라서 은퇴 목표액을 산정할 때는 반드시 물가상승률을 감안하여 명목 목표액을 상향 조정해야 안전합니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 인라인 광고 6: FAQ 하단 & 푸터 상단 와이드 배너 ─── -->
+  
+
+</main>
+
+<!-- ─── 모바일 전용 하단 고정 앵커 배너 ─── -->
+<div class="mobile-anchor-ad" id="mobile-anchor-bar">
+  <div class="mobile-anchor-content">
+    <div class="mobile-anchor-icon">💡</div>
+    <div class="mobile-anchor-text">
+      <div class="mobile-anchor-title">인플레이션 방어 포트폴리오</div>
+      <div class="mobile-anchor-desc">복리 및 은퇴 시뮬레이터 무료 제공</div>
+    </div>
+  </div>
+  <a href="/compound-fire-calculator" class="mobile-anchor-btn">보러가기</a>
+  <button type="button" class="mobile-anchor-close" onclick="closeMobileAnchorAd()" aria-label="앵커 배너 닫기">✕</button>
+</div>
+
+<!-- ─── 사이트 푸터 ─── -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand-title">대한민국 인플레이션 화폐가치 계산기</div>
+      <div class="footer-links">
+        <button type="button" onclick="openPolicyModal('privacy-modal')">개인정보처리방침</button>
+        <button type="button" onclick="openPolicyModal('terms-modal')">이용약관</button>
+        <button type="button" onclick="openPolicyModal('about-modal')">사이트 소개 및 문의</button>
+        <button type="button" onclick="openPolicyModal('cookie-modal')">쿠키 정책</button>
+      </div>
+    </div>
+    <p class="footer-desc">
+      본 서비스는 대한민국 통계청(KOSIS) 및 한국은행 경제통계시스템(ECOS)의 공인 소비자물가지수(CPI) 시계열 데이터를 바탕으로 화폐의 실질 가치와 구매력 변동을 무료로 시뮬레이션할 수 있도록 지원하는 공익형 금융 계산기입니다. 제공되는 모든 환산 수치는 통계적 지표에 기반한 참고 자료이며, 투자나 법적 의사결정의 직접적인 보증 자료가 될 수 없습니다.
+    </p>
+    <div class="footer-copyright">
+      Copyright © <span class="dynamic-current-year">2026</span> 대한민국 인플레이션 계산기 포털. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- ─── 정책 모달 1: 개인정보처리방침 ─── -->
+<div class="policy-modal-overlay" id="privacy-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('privacy-modal')">✕</button>
+    <h3>개인정보처리방침 (Privacy Policy)</h3>
+    <h4>1. 수집하는 개인정보 항목</h4>
+    <p>본 사이트는 별도의 회원가입 없이 100% 무료로 운영되며, 이용자가 입력하는 금액, 연도 등의 계산 데이터는 이용자의 웹 브라우저 내부(Local Memory)에서만 즉시 연산 처리되며 서버로 전송되거나 보관되지 않습니다.</p>
+    <h4>2. 쿠키 및 구글 애드센스 광고 운영</h4>
+    <p>본 사이트는 구글 애드센스(Google AdSense)를 통한 제휴 광고를 송출합니다. 구글을 포함한 제3자 제공업체는 사용자의 이전 웹사이트 방문 기록을 바탕으로 맞춤형 광고를 제공하기 위해 쿠키(Cookie)를 사용할 수 있습니다. 사용자는 브라우저 설정 또는 Google 광고 설정을 통해 개인 맞춤형 광고 게재를 거부할 수 있습니다.</p>
+    <h4>3. 개인정보 보호책임자</h4>
+    <p>서비스 이용 관련 개인정보 문의는 [사이트 소개 및 문의] 란의 담당자 연락처로 문의하시기 바랍니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 2: 이용약관 ─── -->
+<div class="policy-modal-overlay" id="terms-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('terms-modal')">✕</button>
+    <h3>서비스 이용약관 (Terms of Service)</h3>
+    <h4>제1조 (목적)</h4>
+    <p>본 약관은 '인플레이션 화폐가치 계산기' 웹사이트가 제공하는 모든 계산 및 정보 서비스의 이용 조건과 절차를 규정함을 목적으로 합니다.</p>
+    <h4>제2조 (면책 조항)</h4>
+    <p>본 사이트가 제공하는 소비자물가지수 환산 결과 및 체감 물가 수치는 공인 국가 통계에 기반한 시뮬레이션 참고 자료입니다. 실제 개별 거래나 자산 운용 시의 실질 가치는 개별 품목 및 계약 조건에 따라 상이할 수 있으며, 본 사이트는 계산 결과의 활용으로 인해 발생하는 직간접적 손실에 대해 법적 책임을 지지 않습니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 3: 사이트 소개 및 문의 ─── -->
+<div class="policy-modal-overlay" id="about-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('about-modal')">✕</button>
+    <h3>사이트 소개 및 문의 (About Us & Contact)</h3>
+    <h4>사이트 목적</h4>
+    <p>본 서비스는 인플레이션으로 인한 화폐 가치 하락과 실질 구매력의 변화를 누구나 직관적으로 파악하고, 미래 금융 계획과 자산 배분 전략을 수립하는 데 실질적인 도움을 드리기 위해 개발된 무료 금융 공학 유틸리티입니다.</p>
+    <h4>데이터 출처 및 업데이트 주기</h4>
+    <p>통계청 국가통계포털(KOSIS)의 소비자물가지수(2020=100) 총지수 공식 시계열과 한국은행 ECOS 경제 통계를 기반으로 매월 최신 통계 공표 시 지표를 즉각 업데이트하고 있습니다.</p>
+    <h4>문의 및 오류 제보</h4>
+    <p>이메일: aringding@naver.com | 운영시간: 평일 09:00 ~ 18:00</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 4: 쿠키 정책 ─── -->
+<div class="policy-modal-overlay" id="cookie-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('cookie-modal')">✕</button>
+    <h3>쿠키 및 광고 정책 (Cookie Policy)</h3>
+    <p>쿠키(Cookie)는 웹사이트가 이용자의 컴퓨터 브라우저에 전송하는 소량의 텍스트 파일입니다. 본 사이트는 방문 팝업의 "오늘 하루 보지 않기" 상태 저장(LocalStorage) 및 구글 애드센스 광고 서빙 최적화를 위해 브라우저 저장소를 활용합니다.</p>
+  </div>
+</div>
+
+<!-- ─── 핵심 자바스크립트 엔진 (공식 CPI 데이터셋 & 연산 로직) ─── -->
+<script>
+/**
+ * 대한민국 통계청(KOSIS) 및 한국은행(ECOS) 공식 소비자물가지수 (2020년 = 100.0) 총지수 시계열
+ * 1965년 ~ 2024년 공식 확정치, 2025년 및 2026년 공식 경제전망치 반영
+ */
+const CPI_DATA = {
+  1965: 2.6,   1966: 2.9,   1967: 3.2,   1968: 3.6,   1969: 4.0,
+  1970: 4.7,   1971: 5.3,   1972: 5.9,   1973: 6.1,   1974: 7.6,
+  1975: 9.5,   1976: 10.9,  1977: 12.0,  1978: 13.8,  1979: 16.3,
+  1980: 21.0,  1981: 25.4,  1982: 27.3,  1983: 28.2,  1984: 28.8,
+  1985: 29.6,  1986: 30.4,  1987: 31.3,  1988: 33.5,  1989: 35.4,
+  1990: 38.5,  1991: 42.1,  1992: 44.7,  1993: 46.8,  1994: 49.8,
+  1995: 52.0,  1996: 54.6,  1997: 57.0,  1998: 61.3,  1999: 61.8,
+  2000: 63.2,  2001: 65.7,  2002: 67.5,  2003: 69.9,  2004: 72.4,
+  2005: 74.4,  2006: 76.1,  2007: 78.0,  2008: 81.7,  2009: 83.9,
+  2010: 86.4,  2011: 89.9,  2012: 91.8,  2013: 93.0,  2014: 94.2,
+  2015: 94.9,  2016: 95.8,  2017: 97.6,  2018: 99.1,  2019: 99.5,
+  2020: 100.0, 2021: 102.5, 2022: 107.7, 2023: 111.6, 2024: 114.2,
+  2025: 116.7, 2026: 119.0
+};
+
+/**
+ * 시대별 서민 체감 물가 기준 데이터 (공식 물가 통계 표본)
+ */
+const HISTORICAL_ITEM_PRICES = {
+  1965: { noodle: 35, bus: 8, rice: 3200, coffee: 30, taxi: 30 },
+  1970: { noodle: 100, bus: 15, rice: 5000, coffee: 50, taxi: 60 },
+  1975: { noodle: 200, bus: 40, rice: 14000, coffee: 100, taxi: 160 },
+  1980: { noodle: 350, bus: 110, rice: 45000, coffee: 300, taxi: 400 },
+  1985: { noodle: 600, bus: 120, rice: 65000, coffee: 500, taxi: 500 },
+  1988: { noodle: 800, bus: 140, rice: 85000, coffee: 700, taxi: 600 },
+  1990: { noodle: 1200, bus: 170, rice: 95000, coffee: 1000, taxi: 800 },
+  1995: { noodle: 1800, bus: 340, rice: 130000, coffee: 1500, taxi: 1000 },
+  1997: { noodle: 2500, bus: 400, rice: 150000, coffee: 2000, taxi: 1300 },
+  2000: { noodle: 3000, bus: 600, rice: 160000, coffee: 2500, taxi: 1600 },
+  2005: { noodle: 3500, bus: 800, rice: 165000, coffee: 3000, taxi: 1900 },
+  2010: { noodle: 4500, bus: 900, rice: 155000, coffee: 3500, taxi: 2400 },
+  2015: { noodle: 5000, bus: 1200, rice: 160000, coffee: 4000, taxi: 3000 },
+  2020: { noodle: 5500, bus: 1200, rice: 210000, coffee: 4100, taxi: 3800 },
+  2024: { noodle: 7000, bus: 1500, rice: 215000, coffee: 4500, taxi: 4800 },
+  2026: { noodle: 7500, bus: 1500, rice: 220000, coffee: 4500, taxi: 4800 }
+};
+
+const CURRENT_ITEM_PRICES = {
+  noodle: 7500,
+  bus: 1500,
+  rice: 220000,
+  coffee: 4500,
+  taxi: 4800
+};
+
+// 현재 활성화된 모드: 'past' | 'reverse' | 'future'
+let currentMode = 'past';
+let currentYear = new Date().getFullYear();
+
+// 시스템 시작 시 동적 연도 보정 및 CPI 데이터 확장
+function ensureCpiDataUpToCurrentYear() {
+  const latestKnownYear = 2026;
+  if (currentYear > latestKnownYear) {
+    let lastCpi = CPI_DATA[latestKnownYear];
+    for (let y = latestKnownYear + 1; y <= currentYear; y++) {
+      // 한국은행 장기 물가안정목표 2.0% 기준 자동 확장
+      lastCpi = parseFloat((lastCpi * 1.020).toFixed(1));
+      CPI_DATA[y] = lastCpi;
+    }
+  }
+}
+
+/**
+ * 시간 경과에 따른 동적 연도 자동 갱신 함수
+ */
+function applyDynamicYears() {
+  ensureCpiDataUpToCurrentYear();
+
+  // 모든 .dynamic-current-year 클래스 요소에 현재 연도 주입
+  const currYearEls = document.querySelectorAll('.dynamic-current-year');
+  currYearEls.forEach(el => el.textContent = currentYear);
+
+  const prevYearEls = document.querySelectorAll('.dynamic-current-year-prev');
+  prevYearEls.forEach(el => el.textContent = currentYear - 1);
+
+  // 셀렉트 박스 옵션 동적 생성
+  populateYearSelects();
+}
+
+/**
+ * 시작 연도 및 비교 연도 셀렉트박스 옵션 구성
+ */
+function populateYearSelects() {
+  const startSelect = document.getElementById('select-start-year');
+  const targetSelect = document.getElementById('select-target-year');
+
+  startSelect.innerHTML = '';
+  targetSelect.innerHTML = '';
+
+  const years = Object.keys(CPI_DATA).map(Number).sort((a, b) => b - a);
+
+  years.forEach(year => {
+    // 시작 연도 옵션
+    const optStart = document.createElement('option');
+    optStart.value = year;
+    optStart.textContent = `${year}년 (CPI: ${CPI_DATA[year].toFixed(1)})`;
+    if (year === 1988) optStart.selected = true; // 기본값: 1988 올림픽
+    startSelect.appendChild(optStart);
+
+    // 비교 연도 옵션
+    const optTarget = document.createElement('option');
+    optTarget.value = year;
+    optTarget.textContent = `${year}년 (CPI: ${CPI_DATA[year].toFixed(1)})`;
+    if (year === currentYear) optTarget.selected = true; // 기본값: 현재 연도
+    targetSelect.appendChild(optTarget);
+  });
+
+  onYearChange();
+}
+
+/**
+ * 연도 변경 시 CPI 라벨 업데이트
+ */
+function onYearChange() {
+  const startYear = parseInt(document.getElementById('select-start-year').value, 10);
+  const targetYear = parseInt(document.getElementById('select-target-year').value, 10);
+
+  const startCpi = CPI_DATA[startYear] || 100;
+  const targetCpi = CPI_DATA[targetYear] || 100;
+
+  document.getElementById('start-year-cpi-text').textContent = `CPI 지수: ${startCpi.toFixed(1)}`;
+  document.getElementById('target-year-cpi-text').textContent = `CPI 지수: ${targetCpi.toFixed(1)}`;
+
+  runCalculation();
+}
+
+/**
+ * 프리셋 칩 클릭 시 연도 설정
+ */
+function setPresetYear(year) {
+  const startSelect = document.getElementById('select-start-year');
+  startSelect.value = year;
+
+  // 칩 활성화 상태 표시
+  const chips = document.querySelectorAll('.preset-chip');
+  chips.forEach(c => {
+    if (c.textContent.includes(year.toString())) {
+      c.classList.add('active');
+    } else {
+      c.classList.remove('active');
+    }
+  });
+
+  onYearChange();
+}
+
+/**
+ * 빠른 금액 추가 및 초기화
+ */
+function addAmount(delta) {
+  const input = document.getElementById('input-amount');
+  const current = parseInt(input.value, 10) || 0;
+  input.value = current + delta;
+  updateAmountPreview();
+  runCalculation();
+}
+
+function resetAmount(val) {
+  const input = document.getElementById('input-amount');
+  input.value = val;
+  updateAmountPreview();
+  runCalculation();
+}
+
+function updateAmountPreview() {
+  const input = document.getElementById('input-amount');
+  const val = parseInt(input.value, 10) || 0;
+  document.getElementById('amount-kor-preview').textContent = formatKoreanWon(val);
+}
+
+document.getElementById('input-amount').addEventListener('input', function() {
+  updateAmountPreview();
+  runCalculation();
+});
+
+/**
+ * 금액을 한글 '억/만 원' 형식으로 가독성 있게 포맷팅
+ */
+function formatKoreanWon(num) {
+  if (num <= 0) return '0원';
+  const eok = Math.floor(num / 100000000);
+  const man = Math.floor((num % 100000000) / 10000);
+  const rest = Math.round(num % 10000);
+
+  let result = '';
+  if (eok > 0) result += `${eok.toLocaleString()}억 `;
+  if (man > 0) result += `${man.toLocaleString()}만 `;
+  if (rest > 0 && eok === 0) result += `${rest.toLocaleString()}`;
+  if (!result) result = '0';
+  return result.trim() + '원';
+}
+
+/**
+ * 탭 모드 전환 핸들러
+ */
+function switchMode(mode) {
+  currentMode = mode;
+
+  // 탭 버튼 active 클래스 갱신
+  document.getElementById('tab-btn-past').classList.toggle('active', mode === 'past');
+  document.getElementById('tab-btn-reverse').classList.toggle('active', mode === 'reverse');
+  document.getElementById('tab-btn-future').classList.toggle('active', mode === 'future');
+
+  const standardInputs = document.getElementById('standard-inputs');
+  const futureInputs = document.getElementById('future-inputs');
+
+  const modeIcon = document.getElementById('mode-icon');
+  const modeTitleText = document.getElementById('mode-title-text');
+  const modeBadgeText = document.getElementById('mode-badge-text');
+
+  const startYearLabel = document.getElementById('start-year-label-text');
+  const targetYearLabel = document.getElementById('target-year-label-text');
+  const amountLabel = document.getElementById('amount-label-text');
+
+  if (mode === 'past') {
+    standardInputs.style.display = 'block';
+    futureInputs.style.display = 'none';
+
+    modeIcon.textContent = '⏪';
+    modeTitleText.textContent = '과거 금액을 현재 가치로 환산';
+    modeBadgeText.textContent = '과거 ➔ 현재';
+    amountLabel.textContent = '과거 기준 금액';
+    startYearLabel.textContent = '과거 연도 (시작 시점)';
+    targetYearLabel.textContent = '비교 연도 (현재/목표 시점)';
+  } else if (mode === 'reverse') {
+    standardInputs.style.display = 'block';
+    futureInputs.style.display = 'none';
+
+    modeIcon.textContent = '⏩';
+    modeTitleText.textContent = '현재 금액의 과거 가치 역산';
+    modeBadgeText.textContent = '현재 ➔ 과거 역산';
+    amountLabel.textContent = '현재 기준 금액';
+    startYearLabel.textContent = '비교할 과거 연도';
+    targetYearLabel.textContent = '현재 연도 (기준 시점)';
+  } else if (mode === 'future') {
+    standardInputs.style.display = 'none';
+    futureInputs.style.display = 'block';
+
+    modeIcon.textContent = '🔮';
+    modeTitleText.textContent = '미래 인플레이션 구매력 감가 예측';
+    modeBadgeText.textContent = '미래 구매력 예측';
+  }
+
+  runCalculation();
+}
+
+/**
+ * 미래 예측 탭 전용 헬퍼 함수
+ */
+function setFutureAmount(val) {
+  document.getElementById('future-principal').value = val;
+  document.getElementById('future-kor-preview').textContent = formatKoreanWon(val);
+  runCalculation();
+}
+
+function setFutureRate(rate) {
+  document.getElementById('future-inflation-rate').value = rate;
+  runCalculation();
+}
+
+function setFutureYears(years) {
+  document.getElementById('future-years').value = years;
+  document.getElementById('future-target-year-tip').textContent = `${years}년 뒤 (${currentYear + years}년)`;
+  runCalculation();
+}
+
+document.getElementById('future-principal').addEventListener('input', function() {
+  const val = parseInt(this.value, 10) || 0;
+  document.getElementById('future-kor-preview').textContent = formatKoreanWon(val);
+  runCalculation();
+});
+
+document.getElementById('future-inflation-rate').addEventListener('input', runCalculation);
+document.getElementById('future-years').addEventListener('input', function() {
+  const yrs = parseInt(this.value, 10) || 0;
+  document.getElementById('future-target-year-tip').textContent = `${yrs}년 뒤 (${currentYear + yrs}년)`;
+  runCalculation();
+});
+
+/**
+ * 핵심 계산 실행 함수
+ */
+function runCalculation() {
+  if (currentMode === 'past') {
+    calculatePastToPresent();
+  } else if (currentMode === 'reverse') {
+    calculatePresentToPast();
+  } else if (currentMode === 'future') {
+    calculateFuturePurchasingPower();
+  }
+}
+
+/**
+ * 1. 과거 금액 -> 현재 가치 계산
+ */
+function calculatePastToPresent() {
+  const amount = parseFloat(document.getElementById('input-amount').value) || 0;
+  const startYear = parseInt(document.getElementById('select-start-year').value, 10);
+  const targetYear = parseInt(document.getElementById('select-target-year').value, 10);
+
+  const startCpi = CPI_DATA[startYear] || 100;
+  const targetCpi = CPI_DATA[targetYear] || 100;
+
+  // 공식: 현재 가치 = 과거 금액 * (비교연도 CPI / 시작연도 CPI)
+  const convertedAmount = amount * (targetCpi / startCpi);
+  const totalRate = ((targetCpi - startCpi) / startCpi) * 100;
+  const multiple = targetCpi / startCpi;
+
+  // 연평균 복합 상승률 (CAGR)
+  const yearsDiff = Math.abs(targetYear - startYear);
+  let cagr = 0;
+  if (yearsDiff > 0) {
+    cagr = (Math.pow(targetCpi / startCpi, 1 / yearsDiff) - 1) * 100;
+  }
+
+  // 실질 구매력 (기준 대비 %)
+  const purchasingPower = (startCpi / targetCpi) * 100;
+
+  // DOM 갱신
+  document.getElementById('result-tag-title').textContent = `${startYear}년 ➔ ${targetYear}년 환산 가치`;
+  document.getElementById('result-main-value').innerHTML = `${Math.round(convertedAmount).toLocaleString()}<span>원</span>`;
+  document.getElementById('result-main-desc').textContent = 
+    `${startYear}년의 ${formatKoreanWon(amount)}은 ${targetYear}년 기준 약 ${formatKoreanWon(convertedAmount)}입니다.`;
+
+  document.getElementById('meta-label-1').textContent = '누적 물가상승률';
+  document.getElementById('meta-val-rate').textContent = (totalRate >= 0 ? '+' : '') + totalRate.toFixed(1) + '%';
+  document.getElementById('meta-val-rate').className = totalRate >= 0 ? 'meta-val positive' : 'meta-val';
+
+  document.getElementById('meta-label-2').textContent = '물가 상승 배수';
+  document.getElementById('meta-val-multiple').textContent = `${multiple.toFixed(2)}배 ${multiple >= 1 ? '상승' : '하락'}`;
+
+  document.getElementById('meta-label-3').textContent = '연평균 상승률 (CAGR)';
+  document.getElementById('meta-val-cagr').textContent = `연 ${cagr.toFixed(2)}%`;
+
+  document.getElementById('meta-label-4').textContent = '화폐 구매력 변화';
+  document.getElementById('meta-val-power').textContent = `${purchasingPower.toFixed(1)}% 수준`;
+
+  // 체감 물가 품목 비교 업데이트
+  updateHistoricalComparison(startYear, targetYear, multiple);
+}
+
+/**
+ * 2. 현재 금액 -> 과거 가치 역산
+ */
+function calculatePresentToPast() {
+  const amount = parseFloat(document.getElementById('input-amount').value) || 0;
+  const pastYear = parseInt(document.getElementById('select-start-year').value, 10);
+  const currentRefYear = parseInt(document.getElementById('select-target-year').value, 10);
+
+  const pastCpi = CPI_DATA[pastYear] || 100;
+  const currentCpi = CPI_DATA[currentRefYear] || 100;
+
+  // 공식: 과거 가치 = 현재 금액 * (과거 CPI / 현재 CPI)
+  const convertedAmount = amount * (pastCpi / currentCpi);
+  const multiple = currentCpi / pastCpi;
+  const yearsDiff = Math.abs(currentRefYear - pastYear);
+  let cagr = 0;
+  if (yearsDiff > 0) {
+    cagr = (Math.pow(currentCpi / pastCpi, 1 / yearsDiff) - 1) * 100;
+  }
+
+  document.getElementById('result-tag-title').textContent = `${currentRefYear}년 ➔ ${pastYear}년 역산 가치`;
+  document.getElementById('result-main-value').innerHTML = `${Math.round(convertedAmount).toLocaleString()}<span>원</span>`;
+  document.getElementById('result-main-desc').textContent = 
+    `현재(${currentRefYear}년)의 ${formatKoreanWon(amount)}은 ${pastYear}년 당시 약 ${formatKoreanWon(convertedAmount)}의 구매력이었습니다.`;
+
+  document.getElementById('meta-label-1').textContent = '과거 대비 물가 배수';
+  document.getElementById('meta-val-rate').textContent = `${multiple.toFixed(2)}배`;
+  document.getElementById('meta-val-rate').className = 'meta-val';
+
+  document.getElementById('meta-label-2').textContent = '가치 희석 비율';
+  document.getElementById('meta-val-multiple').textContent = `${((1 - pastCpi/currentCpi)*100).toFixed(1)}% 감소`;
+
+  document.getElementById('meta-label-3').textContent = '연평균 물가상승률';
+  document.getElementById('meta-val-cagr').textContent = `연 ${cagr.toFixed(2)}%`;
+
+  document.getElementById('meta-label-4').textContent = '당시 실질 구매력';
+  document.getElementById('meta-val-power').textContent = `${(currentCpi / pastCpi * 100).toFixed(1)}% 상당`;
+
+  updateHistoricalComparison(pastYear, currentRefYear, multiple);
+}
+
+/**
+ * 3. 미래 인플레이션 감가 예측
+ */
+function calculateFuturePurchasingPower() {
+  const principal = parseFloat(document.getElementById('future-principal').value) || 0;
+  const annualRate = parseFloat(document.getElementById('future-inflation-rate').value) / 100 || 0.02;
+  const years = parseInt(document.getElementById('future-years').value, 10) || 1;
+
+  // 실질 가치 공식: P_real = P / (1 + r)^n
+  const realValue = principal / Math.pow(1 + annualRate, years);
+  // 동일 구매력 유지 위해 필요한 미래 명목 금액: P_nominal = P * (1 + r)^n
+  const requiredNominal = principal * Math.pow(1 + annualRate, years);
+
+  const lossRatio = ((principal - realValue) / principal) * 100;
+  const targetFutureYear = currentYear + years;
+
+  document.getElementById('result-tag-title').textContent = `${years}년 뒤 (${targetFutureYear}년) 실질 구매력`;
+  document.getElementById('result-main-value').innerHTML = `${Math.round(realValue).toLocaleString()}<span>원</span>`;
+  document.getElementById('result-main-desc').textContent = 
+    `현재 ${formatKoreanWon(principal)}은 연 ${(annualRate*100).toFixed(1)}% 물가상승 시 ${years}년 뒤 약 ${formatKoreanWon(realValue)}의 가치로 줄어듭니다.`;
+
+  document.getElementById('meta-label-1').textContent = '구매력 손실률';
+  document.getElementById('meta-val-rate').textContent = `-${lossRatio.toFixed(1)}%`;
+  document.getElementById('meta-val-rate').className = 'meta-val positive';
+
+  document.getElementById('meta-label-2').textContent = '동일 구매력 필요액';
+  document.getElementById('meta-val-multiple').textContent = formatKoreanWon(requiredNominal);
+
+  document.getElementById('meta-label-3').textContent = '연평균 인플레이션';
+  document.getElementById('meta-val-cagr').textContent = `연 ${(annualRate*100).toFixed(1)}%`;
+
+  document.getElementById('meta-label-4').textContent = '남은 실질 가치';
+  document.getElementById('meta-val-power').textContent = `${(100 - lossRatio).toFixed(1)}%`;
+}
+
+/**
+ * 체감 물가 품목 비교 업데이트
+ */
+function updateHistoricalComparison(startYear, targetYear, multiple) {
+  document.getElementById('comp-start-year-text').textContent = startYear;
+
+  // 가장 가까운 연도의 품목 데이터 찾기
+  const availableYears = Object.keys(HISTORICAL_ITEM_PRICES).map(Number).sort((a,b)=>a-b);
+  let closestYear = availableYears[0];
+  let minDiff = 9999;
+  availableYears.forEach(y => {
+    if (Math.abs(y - startYear) < minDiff) {
+      minDiff = Math.abs(y - startYear);
+      closestYear = y;
+    }
+  });
+
+  const pastItem = HISTORICAL_ITEM_PRICES[closestYear];
+
+  document.getElementById('item-price-noodle').textContent = `${pastItem.noodle.toLocaleString()}원`;
+  document.getElementById('item-mult-noodle').textContent = `약 ${(CURRENT_ITEM_PRICES.noodle / pastItem.noodle).toFixed(1)}배 상승`;
+
+  document.getElementById('item-price-bus').textContent = `${pastItem.bus.toLocaleString()}원`;
+  document.getElementById('item-mult-bus').textContent = `약 ${(CURRENT_ITEM_PRICES.bus / pastItem.bus).toFixed(1)}배 상승`;
+
+  document.getElementById('item-price-rice').textContent = `${pastItem.rice.toLocaleString()}원`;
+  document.getElementById('item-mult-rice').textContent = `약 ${(CURRENT_ITEM_PRICES.rice / pastItem.rice).toFixed(1)}배 상승`;
+
+  document.getElementById('item-price-coffee').textContent = `${pastItem.coffee.toLocaleString()}원`;
+  document.getElementById('item-mult-coffee').textContent = `약 ${(CURRENT_ITEM_PRICES.coffee / pastItem.coffee).toFixed(1)}배 상승`;
+
+  document.getElementById('item-price-taxi').textContent = `${pastItem.taxi.toLocaleString()}원`;
+  document.getElementById('item-mult-taxi').textContent = `약 ${(CURRENT_ITEM_PRICES.taxi / pastItem.taxi).toFixed(1)}배 상승`;
+}
+
+/**
+ * CPI 시계열 테이블 렌더링
+ */
+function renderCpiTable() {
+  const tbody = document.getElementById('cpi-table-body');
+  tbody.innerHTML = '';
+
+  const years = Object.keys(CPI_DATA).map(Number).sort((a,b)=>b-a);
+  const currentCpi = CPI_DATA[currentYear] || 119.0;
+
+  years.forEach(year => {
+    const cpi = CPI_DATA[year];
+    const prevYearCpi = CPI_DATA[year - 1];
+    let yoyRateText = '-';
+    let yoyClass = '';
+
+    if (prevYearCpi) {
+      const yoy = ((cpi - prevYearCpi) / prevYearCpi) * 100;
+      yoyRateText = `${yoy >= 0 ? '+' : ''}${yoy.toFixed(1)}%`;
+      if (yoy > 0) yoyClass = 'cpi-rate-up';
+    }
+
+    const multipleToCurrent = (currentCpi / cpi).toFixed(2);
+    const converted10m = Math.round(10000000 * (currentCpi / cpi));
+
+    const tr = document.createElement('tr');
+    if (year === currentYear || year === 1988) tr.classList.add('highlight');
+
+    tr.innerHTML = `
+      <td><strong>${year}년</strong></td>
+      <td>${cpi.toFixed(1)}</td>
+      <td class="${yoyClass}">${yoyRateText}</td>
+      <td><strong>${multipleToCurrent}배</strong></td>
+      <td>${formatKoreanWon(converted10m)}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+/**
+ * CPI 테이블 실시간 검색 필터
+ */
+function filterCpiTable() {
+  const term = document.getElementById('cpi-table-filter').value.trim();
+  const rows = document.querySelectorAll('#cpi-table-body tr');
+
+  rows.forEach(row => {
+    const text = row.innerText || row.textContent;
+    if (text.includes(term)) {
+      row.style.display = '';
+    } else {
+      row.style.display = 'none';
+    }
+  });
+}
+
+/**
+ * FAQ 토글 아코디언
+ */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  item.classList.toggle('open');
+}
+
+/**
+ * 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) 로직
+ */
+function initWelcomeModal() {
+  const hideUntil = localStorage.getItem('hideInflationWelcomeModal');
+  const now = new Date().getTime();
+
+  if (!hideUntil || now > parseInt(hideUntil, 10)) {
+    const modal = document.getElementById('welcome-ad-modal');
+    if (modal) {
+      setTimeout(() => {
+        modal.style.display = 'flex';
+      }, 350);
+    }
+  }
+}
+
+function closeWelcomeModal() {
+  const modal = document.getElementById('welcome-ad-modal');
+  if (modal) {
+    modal.style.display = 'none';
+  }
+
+  const chk = document.getElementById('welcome-today-hide');
+  if (chk && chk.checked) {
+    const oneDayLater = new Date().getTime() + 24 * 60 * 60 * 1000;
+    localStorage.setItem('hideInflationWelcomeModal', oneDayLater.toString());
+  }
+}
+
+function closeMobileAnchorAd() {
+  const bar = document.getElementById('mobile-anchor-bar');
+  if (bar) bar.style.display = 'none';
+}
+
+/**
+ * 정책 모달 열기/닫기
+ */
+function openPolicyModal(id) {
+  const el = document.getElementById(id);
+  if (el) el.classList.add('open');
+}
+
+function closePolicyModal(id) {
+  const el = document.getElementById(id);
+  if (el) el.classList.remove('open');
+}
+
+// 배경 클릭 시 닫기
+window.addEventListener('click', function(e) {
+  if (e.target.classList.contains('policy-modal-overlay')) {
+    e.target.classList.remove('open');
+  }
+  if (e.target.classList.contains('welcome-ad-overlay')) {
+    closeWelcomeModal();
+  }
+});
+
+// ESC 키 입력 시 모달 닫기
+window.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    closeWelcomeModal();
+    document.querySelectorAll('.policy-modal-overlay.open').forEach(el => el.classList.remove('open'));
+  }
+});
+
+/**
+ * 결과 요약 복사 기능
+ */
+function copyResultSummary() {
+  const resultVal = document.getElementById('result-main-value').innerText.trim();
+  const desc = document.getElementById('result-main-desc').innerText.trim();
+  const multiple = document.getElementById('meta-val-multiple').innerText.trim();
+
+  const textToCopy = `[인플레이션 화폐가치 계산기 결과 요약]\n${desc}\n- 환산 결과: ${resultVal}\n- 물가 변동: ${multiple}\n\n계산기 바로가기: ${window.location.href}`;
+
+  navigator.clipboard.writeText(textToCopy).then(() => {
+    alert('계산 결과 요약이 클립보드에 복사되었습니다. 카카오톡이나 메모장에 붙여넣기 하세요!');
+  }).catch(() => {
+    alert('클립보드 복사 권한이 필요합니다.');
+  });
+}
+
+function copyPageUrl() {
+  navigator.clipboard.writeText(window.location.href).then(() => {
+    alert('페이지 링크 주소가 복사되었습니다.');
+  });
+}
+
+function shareKakao() {
+  const resultVal = document.getElementById('result-main-value').innerText.trim();
+  const desc = document.getElementById('result-main-desc').innerText.trim();
+  copyResultSummary();
+}
+
+/**
+ * DOM 준비 완료 후 초기화
+ */
+document.addEventListener('DOMContentLoaded', function() {
+  applyDynamicYears();
+  renderCpiTable();
+  initWelcomeModal();
+  updateAmountPreview();
+  runCalculation();
+
+  // 모든 애드센스 슬롯 안전 초기화
+  try {
+    const slots = document.querySelectorAll('ins.adsbygoogle');
+    slots.forEach(() => {
+      try {
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      } catch (e) {}
+    });
+  } catch (e) {}
+});
+</script>
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

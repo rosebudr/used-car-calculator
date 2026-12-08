@@ -1,0 +1,3233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>2026 연차 발생일수 및 연차수당 계산기 | 입사일 vs 회계연도 기준 비교 & 퇴직 시 정산</title>
+
+<!-- ─── SEO 최적화 메타태그 (구글, 네이버 서치어드바이저, 토스, 다음 검색 최적화) ─── -->
+<meta name="description" content="2026년 최신 근로기준법 제60조 및 대법원 판례 완벽 반영! 입사일 기준과 회계연도(1월 1일) 기준 연차 발생일수를 1초 만에 비교하고, 퇴직 시 추가 정산해야 할 미사용 연차일수와 통상임금 기반 연차수당을 정밀 계산해드립니다.">
+<meta name="keywords" content="연차 계산기, 연차 발생일수 계산기, 연차수당 계산기, 회계연도 연차 계산기, 입사일 기준 연차, 회계연도 기준 연차 비교, 퇴직 연차 정산, 미사용 연차수당, 1년 미만 연차, 월차 계산, 근로기준법 60조, 통상임금 계산, 연차수당 산정공식">
+<meta name="author" content="대한민국 노동법률 급여 리서치 포털">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/annual-leave-calculator">
+
+<!-- ─── Open Graph (카카오톡, 네이버 블로그/카페, 토스 인앱 브라우저 최적화) ─── -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="대한민국 연차 & 급여 노동법률 계산 포털">
+<meta property="og:title" content="2026 연차 발생일수 & 연차수당 계산기 (입사일 vs 회계연도 기준 비교)">
+<meta property="og:description" content="내 연차는 몇 개 남았을까? 퇴사할 때 회계연도 기준보다 입사일 기준이 유리할까? 법정 연차일수 및 미사용 연차수당을 원클릭으로 정밀 비교 분석해드립니다.">
+<meta property="og:url" content="https://yourtools.co.kr/annual-leave-calculator">
+<meta property="og:image" content="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="ko_KR">
+
+<!-- ─── Twitter Card ─── -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026 연차 발생일수 및 연차수당 계산기 | 입사일 vs 회계연도 비교">
+<meta name="twitter:description" content="근로기준법 제60조 및 최신 대법원 판례 반영, 입사일 vs 회계연도 연차 비교 및 퇴직 시 추가 정산액 자동 산출.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80">
+
+<!-- ─── 포털 검색엔진 소유권 확인 태그 슬롯 ─── -->
+<meta name="naver-site-verification" content="naver_annual_leave_calc_verification_code">
+<meta name="google-site-verification" content="google_annual_leave_calc_verification_code">
+
+<!-- ─── 구글 애드센스 공식 비동기 스크립트 ─── -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- ─── 구조화된 데이터 1: WebApplication Schema ─── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 연차 발생일수 및 연차수당 정밀 비교 계산기",
+  "url": "https://yourtools.co.kr/annual-leave-calculator",
+  "description": "근로기준법 제60조에 근거하여 입사일 기준 및 회계연도 기준 연차 유급휴가 발생일수, 퇴직 시 법정 정산 차이 일수, 통상임금 기준 미사용 연차수당을 정밀 계산하는 온라인 노무 세무 솔루션",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- ─── 구조화된 데이터 2: FAQPage Schema (네이버/구글 검색결과 아코디언 상위노출) ─── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "입사일 기준 연차와 회계연도 기준 연차의 가장 큰 차이점은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "입사일 기준은 각 근로자의 실제 입사일을 기점으로 1년 단위 출근율을 산정하여 연차를 부여하는 근로기준법상 법정 원칙입니다. 반면 회계연도 기준은 인사·노무 관리의 편의를 위해 매년 1월 1일(또는 회사 회계 시작일)에 전 직원의 연차를 일괄 부여하는 방식입니다. 회계연도 기준을 채택하더라도 근로자 퇴직 시에는 반드시 입사일 기준과 비교하여 더 유리한 쪽으로 정산해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "퇴직할 때 회계연도 기준보다 입사일 기준 연차가 더 많으면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "고용노동부 행정해석(근기 68207-620) 및 대법원 판례에 따라, 회사가 회계연도 기준을 적용하고 있더라도 퇴직 시점에서 입사일 기준으로 재산정한 총 연차일수가 더 많다면, 회사는 부족한 차이 일수만큼 미사용 연차휴가수당을 반드시 퇴직금과 함께 추가 정산하여 지급해야 합니다. 이를 지급하지 않을 경우 임금체불에 해당합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "반대로 회계연도 기준 연차가 입사일 기준보다 더 많다면 회사가 환수할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "원칙적으로 환수할 수 없습니다. 취업규칙이나 근로계약서에 '퇴직 시 입사일 기준보다 초과 부여된 연차는 급여에서 환수 또는 공제한다'는 명시적인 사전 특약이 없는 한, 회계연도 기준으로 기부여된 연차는 근로자에게 유리한 조건으로 확정되며 일방적인 환수나 임금 차감은 허용되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입사 1년 미만 신입사원의 연차 발생 및 사용기한은 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "근로기준법 제60조 제2항에 따라 계속 근로기간이 1년 미만인 근로자는 1개월 개근 시 1일씩 최대 11일의 유급휴가가 발생합니다. 2020년 3월 개정법에 따라 1년 미만 기간에 발생한 월차는 '입사일로부터 1년이 되는 날'까지 모두 사용하여야 하며, 사용하지 못한 일수는 1년이 지난 시점에 연차수당으로 청구할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "만 1년(365일) 딱 채우고 퇴직할 때 15일 연차가 발생하나요? (대법원 2021다227098 판결)",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "대법원 2021다227098 전원합의체 판결에 따라, 만 1년(365일) 근무를 마치고 바로 다음 날 퇴직한 근로자에게는 1년 초과 재직에 따른 15일의 연차휴가가 발생하지 않습니다. 즉, 1년 미만 기간 동안 발생한 최대 11일만 인정됩니다. 15일의 연차를 받기 위해서는 365일을 초과하여 최소 366일째 되는 날 재직 상태여야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "미사용 연차수당의 계산 공식과 통상임금 기준은 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연차수당은 '미사용 연차일수 × 1일 통상임금'으로 계산합니다. 주 40시간 통상 근로자의 경우 '1일 통상임금 = (월 통상임금 ÷ 209시간) × 8시간'입니다. 통상임금에는 기본급뿐만 아니라 매월 정기적·일률적·고정적으로 지급되는 고정 식대, 직책수당, 면허수당 등이 모두 포함됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연차 가산일수는 언제부터, 몇 개씩 늘어나나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "근로기준법 제60조 제4항에 따라 계속근로기간이 3년 이상인 근로자는 최초 1년을 초과하는 계속근로연수 매 2년마다 1일씩 가산됩니다. 즉 1~2년차는 15일, 3~4년차는 16일, 5~6년차는 17일, 7~8년차는 18일씩 증가하며, 법정 최고 한도는 25일입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "상시 근로자 5인 미만 사업장에서도 연차가 법적으로 발생하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 근로기준법 제11조 및 시행령 별표 1에 따라 상시 근로자 5인 미만 사업장에는 연차유급휴가(제60조) 규정이 법적으로 적용되지 않습니다. 따라서 회사 자체 취업규칙이나 근로계약서에 별도 약정이 없는 한 법적 의무는 없습니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- ─── 구조화된 데이터 3: HowTo Schema (연차 계산 5단계) ─── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "연차 발생일수 및 미사용 연차수당 계산 5단계",
+  "description": "입사일과 퇴사일, 통상임금을 바탕으로 입사일 기준과 회계연도 기준 연차를 비교하고 수당을 계산하는 방법",
+  "step": [
+    {"@type": "HowToStep", "name": "입사일자 및 퇴사(기준)일자 설정", "text": "실제 최초 입사일과 퇴직 예정일(또는 현재 기준일)을 입력합니다."},
+    {"@type": "HowToStep", "name": "회계연도 기준일 선택", "text": "회사의 연차 관리 기준일(통상 1월 1일)을 선택합니다."},
+    {"@type": "HowToStep", "name": "월 통상임금 및 소정근로시간 입력", "text": "기본급과 고정 수당을 합산한 월 통상임금과 1일 근무시간(기본 8시간)을 입력합니다."},
+    {"@type": "HowToStep", "name": "기사용 연차일수 입력", "text": "재직 기간 동안 이미 사용한 총 연차 휴가 일수를 입력합니다."},
+    {"@type": "HowToStep", "name": "정밀 비교 리포트 및 수당 확인", "text": "입사일 기준 vs 회계연도 기준 연차일수 대조표와 퇴직 시 추가 정산 대상 일수 및 예상 수당을 확인합니다."}
+  ]
+}
+</script>
+
+<!-- ─── 구조화된 데이터 4: BreadcrumbList Schema ─── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://yourtools.co.kr/annual-leave-calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "노동법률 급여 계산기",
+      "item": "https://yourtools.co.kr/annual-leave-calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "연차 발생일수 및 연차수당 계산기",
+      "item": "https://yourtools.co.kr/annual-leave-calculator"
+    }
+  ]
+}
+</script>
+
+<!-- ─── 웹폰트: Noto Sans KR ─── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ─── 디자인 시스템 변수 ─── */
+:root {
+  --primary-navy: #0f172a;
+  --primary-indigo: #4f46e5;
+  --primary-indigo-dark: #4338ca;
+  --primary-indigo-light: #6366f1;
+  --primary-subtle: #eef2ff;
+  --accent-emerald: #059669;
+  --accent-emerald-dark: #047857;
+  --accent-emerald-bg: #ecfdf5;
+  --accent-red: #e11d48;
+  --accent-red-bg: #fff1f2;
+  --accent-amber: #d97706;
+  --accent-amber-bg: #fffbeb;
+  --accent-sky: #0284c7;
+  --accent-sky-bg: #f0f9ff;
+  --bg-slate: #f8fafc;
+  --card-bg: #ffffff;
+  --text-main: #0f172a;
+  --text-sub: #475569;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --border-focus: #6366f1;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.06);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --container-max: 1040px;
+}
+
+/* ─── 기본 리셋 & 모바일 글씨 튕김/오버플로우 방지 ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+body {
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Malgun Gothic', sans-serif;
+  background-color: var(--bg-slate);
+  color: var(--text-main);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.num-font {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.3px;
+}
+
+/* ─── 데스크톱 좌/우 스카이스크래퍼 배너 광고 (160x600) ─── */
+.skyscraper-ad-wrapper {
+  position: fixed;
+  top: 90px;
+  width: 160px;
+  height: 600px;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+}
+
+.skyscraper-ad-left {
+  left: max(10px, calc(50% - (var(--container-max) / 2) - 175px));
+}
+
+.skyscraper-ad-right {
+  right: max(10px, calc(50% - (var(--container-max) / 2) - 175px));
+}
+
+.skyscraper-inner {
+  width: 160px;
+  height: 600px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 4px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  text-align: center;
+}
+
+.skyscraper-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 8px;
+  gap: 12px;
+  height: 100%;
+}
+
+.skyscraper-placeholder .ad-icon {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.skyscraper-placeholder .ad-text-main {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary-indigo-dark);
+  line-height: 1.35;
+}
+
+.skyscraper-placeholder .ad-text-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.skyscraper-placeholder .ad-btn {
+  display: inline-block;
+  background: var(--primary-indigo);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 8px;
+  transition: background 0.15s;
+}
+
+.skyscraper-placeholder .ad-btn:hover {
+  background: var(--primary-indigo-dark);
+}
+
+.ad-tag {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin: 2px 0;
+}
+
+@media (max-width: 1400px) {
+  .skyscraper-ad-wrapper {
+    display: none !important;
+  }
+}
+
+/* ─── 상단 글로벌 네비게이션 ─── */
+.top-navbar {
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.top-navbar-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .top-navbar-inner {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand-badge {
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.brand-title {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.nav-cta {
+  background: var(--primary-indigo);
+  color: #ffffff !important;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.nav-cta:hover {
+  background: var(--primary-indigo-dark);
+}
+
+@media (max-width: 768px) {
+  .nav-link.hide-mobile {
+    display: none;
+  }
+}
+
+/* ─── 메인 컨테이너 ─── */
+.main-wrapper {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 24px 20px 80px;
+}
+
+@media (max-width: 640px) {
+  .main-wrapper {
+    padding: 16px 12px 60px;
+  }
+}
+
+/* ─── 헤더 타이틀 섹션 ─── */
+.header-hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header-tagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--primary-subtle);
+  color: var(--primary-indigo-dark);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(79, 70, 229, 0.2);
+}
+
+.header-hero h1 {
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  letter-spacing: -0.8px;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 640px) {
+  .header-hero h1 {
+    font-size: 21px;
+  }
+}
+
+.header-hero p {
+  font-size: 14.5px;
+  color: var(--text-sub);
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .header-hero p {
+    font-size: 13px;
+  }
+}
+
+/* ─── 배너 광고 공통 스타일 ─── */
+.ad-slot-box {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px;
+  text-align: center;
+  margin: 20px 0;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  position: relative;
+}
+
+.ad-slot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ad-inner-banner {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.ad-banner-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 20px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  transition: transform 0.15s ease;
+}
+
+.ad-banner-link:hover {
+  transform: translateY(-1px);
+}
+
+.ad-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+}
+
+.ad-banner-icon {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.ad-banner-title {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.ad-banner-desc {
+  font-size: 12px;
+  color: #c7d2fe;
+}
+
+.ad-banner-btn {
+  background: #4f46e5;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .ad-banner-link {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+  }
+  .ad-banner-btn {
+    align-self: flex-end;
+  }
+}
+
+/* ─── 계산기 카드 레이아웃 ─── */
+.calc-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 30px;
+}
+
+@media (max-width: 640px) {
+  .calc-card {
+    padding: 18px 14px;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.card-title-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card-title-group h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-subtitle {
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+/* ─── 폼 그리드 및 입력 필드 ─── */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.form-label .label-tip {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-control {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  color: var(--text-main);
+  transition: all 0.15s ease-in-out;
+  outline: none;
+}
+
+.form-control:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.input-suffix {
+  position: absolute;
+  right: 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.has-suffix {
+  padding-right: 44px;
+}
+
+/* ─── 퀵 셀렉트 버튼 태그 ─── */
+.quick-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.quick-btn {
+  background: #f1f5f9;
+  color: var(--text-sub);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.15s;
+}
+
+.quick-btn:hover {
+  background: var(--primary-subtle);
+  color: var(--primary-indigo-dark);
+  border-color: rgba(79, 70, 229, 0.3);
+}
+
+/* ─── 라디오 세그먼트 버튼 ─── */
+.radio-pill-group {
+  display: flex;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: var(--radius-md);
+  gap: 3px;
+  overflow-x: auto;
+}
+
+.radio-pill-item {
+  flex: 1;
+  text-align: center;
+}
+
+.radio-pill-item input[type="radio"] {
+  display: none;
+}
+
+.radio-pill-label {
+  display: block;
+  padding: 9px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.radio-pill-item input[type="radio"]:checked + .radio-pill-label {
+  background: #ffffff;
+  color: var(--primary-indigo-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── 실행 버튼 ─── */
+.action-btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btn-primary-calc {
+  flex: 2;
+  height: 52px;
+  background: linear-gradient(135deg, #4f46e5, #3730a3);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.btn-primary-calc:hover {
+  background: linear-gradient(135deg, #4338ca, #312e81);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.45);
+}
+
+.btn-reset {
+  flex: 1;
+  height: 52px;
+  background: #f1f5f9;
+  color: var(--text-sub);
+  font-size: 14.5px;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  transition: all 0.15s;
+}
+
+.btn-reset:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+/* ─── 계산 결과 영역 ─── */
+.results-section {
+  display: none;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── 퇴직 시 정산 판정 알림 배너 ─── */
+.settlement-alert-box {
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+  border: 1.5px solid transparent;
+}
+
+.settlement-alert-box.alert-red {
+  background: #fff1f2;
+  border-color: #fecdd3;
+  color: #9f1239;
+}
+
+.settlement-alert-box.alert-green {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #065f46;
+}
+
+.settlement-alert-box.alert-blue {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1e40af;
+}
+
+.settlement-icon {
+  font-size: 32px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.settlement-content h3 {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  letter-spacing: -0.3px;
+}
+
+.settlement-content p {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: inherit;
+  opacity: 0.95;
+}
+
+.settlement-law-cite {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* ─── 핵심 요약 KPI 카드 그리드 ─── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 520px) {
+  .kpi-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #cbd5e1;
+}
+
+.kpi-card.card-indigo::before { background: var(--primary-indigo); }
+.kpi-card.card-sky::before { background: var(--accent-sky); }
+.kpi-card.card-red::before { background: var(--accent-red); }
+.kpi-card.card-emerald::before { background: var(--accent-emerald); }
+
+.kpi-header {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.kpi-badge {
+  font-size: 10.5px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.badge-indigo { background: #e0e7ff; color: #3730a3; }
+.badge-sky { background: #e0f2fe; color: #0369a1; }
+.badge-red { background: #ffe4e6; color: #be123c; }
+.badge-emerald { background: #d1fae5; color: #047857; }
+
+.kpi-value {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  margin-bottom: 4px;
+  letter-spacing: -0.5px;
+}
+
+.kpi-value small {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+.kpi-subtext {
+  font-size: 12px;
+  color: var(--text-sub);
+  line-height: 1.4;
+}
+
+/* ─── 시각적 비교 진행률 바 ─── */
+.comparison-bar-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.comparison-bar-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bar-row {
+  margin-bottom: 14px;
+}
+
+.bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.bar-track {
+  height: 16px;
+  background: #f1f5f9;
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fill-hire {
+  background: linear-gradient(90deg, #4f46e5, #6366f1);
+}
+
+.fill-fiscal {
+  background: linear-gradient(90deg, #0284c7, #38bdf8);
+}
+
+/* ─── 상세 테이블 탭 UI ─── */
+.table-tab-container {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+}
+
+.tab-nav {
+  display: flex;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border-color);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tab-btn {
+  flex: 1;
+  min-width: 130px;
+  padding: 13px 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-align: center;
+  border-bottom: 2.5px solid transparent;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.tab-btn:hover {
+  color: var(--primary-indigo-dark);
+  background: #f1f5f9;
+}
+
+.tab-btn.active {
+  color: var(--primary-indigo);
+  background: #ffffff;
+  border-bottom-color: var(--primary-indigo);
+}
+
+.tab-pane {
+  display: none;
+  padding: 20px;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .tab-pane {
+    padding: 14px 10px;
+  }
+}
+
+/* ─── 반응형 데이터 테이블 (가로스크롤 완벽 지원) ─── */
+.table-responsive-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13.5px;
+  min-width: 580px;
+}
+
+.data-table th {
+  background: #f8fafc;
+  color: var(--text-sub);
+  font-weight: 700;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--text-main);
+  vertical-align: middle;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tr:hover td {
+  background: #f8fafc;
+}
+
+.table-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.tag-monthly { background: #e0f2fe; color: #0284c7; }
+.tag-yearly { background: #e0e7ff; color: #4338ca; }
+.tag-prorated { background: #fef3c7; color: #b45309; }
+
+/* ─── 유틸리티 버튼 그룹 (공유, 인쇄 등) ─── */
+.share-action-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.util-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f1f5f9;
+  color: var(--text-sub);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  transition: all 0.15s;
+}
+
+.util-btn:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+/* ─── 법률 및 노무 심층 해설 가이드 (애드센스 고가치 콘텐츠) ─── */
+.guide-section {
+  margin-top: 50px;
+}
+
+.section-headline {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-headline h2 {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  margin-bottom: 6px;
+  letter-spacing: -0.5px;
+}
+
+.section-headline p {
+  font-size: 14px;
+  color: var(--text-sub);
+}
+
+.guide-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .guide-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.guide-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.guide-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: var(--primary-subtle);
+  color: var(--primary-indigo-dark);
+  margin-bottom: 12px;
+}
+
+.guide-card h3 {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.guide-card p {
+  font-size: 13.5px;
+  color: var(--text-sub);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.guide-card ul {
+  padding-left: 18px;
+  margin-bottom: 12px;
+}
+
+.guide-card li {
+  font-size: 13px;
+  color: var(--text-sub);
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+.guide-highlight-box {
+  background: #f8fafc;
+  border-left: 4px solid var(--primary-indigo);
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  font-size: 12.5px;
+  color: var(--text-main);
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+/* ─── 자주 묻는 질문 FAQ 아코디언 ─── */
+.faq-section {
+  margin-top: 50px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 18px 20px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.faq-question:hover {
+  background: #f8fafc;
+}
+
+.faq-arrow {
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: transform 0.2s;
+}
+
+.faq-item.open .faq-arrow {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 20px 20px;
+  font-size: 14px;
+  color: var(--text-sub);
+  line-height: 1.7;
+  border-top: 1px solid #f8fafc;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+/* ─── 관련 계산기 바로가기 그리드 ─── */
+.related-tools-section {
+  margin-top: 50px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.related-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.related-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-indigo);
+  box-shadow: var(--shadow-md);
+}
+
+.related-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.related-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.related-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* ─── 푸터 ─── */
+.main-footer {
+  background: #0f172a;
+  color: #94a3b8;
+  padding: 40px 20px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  margin-top: 60px;
+}
+
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links button, .footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.footer-links button:hover, .footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-disclaimer {
+  color: #64748b;
+  font-size: 11.5px;
+  line-height: 1.6;
+  border-top: 1px solid #1e293b;
+  padding-top: 14px;
+}
+
+/* ─── 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── */
+.welcome-ad-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.welcome-ad-box {
+  background: #ffffff;
+  border-radius: var(--radius-xl);
+  max-width: 480px;
+  width: 100%;
+  padding: 24px;
+  position: relative;
+  box-shadow: var(--shadow-xl);
+  text-align: center;
+  animation: modalPop 0.25s ease-out;
+}
+
+@keyframes modalPop {
+  0% { transform: scale(0.92); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.welcome-ad-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: var(--text-sub);
+  transition: all 0.15s;
+}
+
+.welcome-ad-close:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+.welcome-icon-ring {
+  width: 52px;
+  height: 52px;
+  background: var(--primary-subtle);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin: 0 auto 12px;
+}
+
+.welcome-ad-box h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 6px;
+}
+
+.welcome-ad-box p {
+  font-size: 13px;
+  color: var(--text-sub);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.welcome-ad-slot-frame {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 12px;
+  margin-bottom: 18px;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcome-modal-btn {
+  width: 100%;
+  background: var(--primary-indigo);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  transition: background 0.15s;
+}
+
+.welcome-modal-btn:hover {
+  background: var(--primary-indigo-dark);
+}
+
+.welcome-modal-footer-opts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.welcome-modal-footer-opts label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* ─── 모바일 하단 플로팅 앵커 배너 ─── */
+.mobile-anchor-ad {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border-top: 1px solid var(--border-color);
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.08);
+  z-index: 90;
+  padding: 8px 12px;
+}
+
+@media (max-width: 768px) {
+  .mobile-anchor-ad {
+    display: block;
+  }
+}
+
+.anchor-ad-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.anchor-ad-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  flex: 1;
+}
+
+.anchor-ad-badge {
+  background: var(--primary-indigo);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.anchor-ad-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  line-height: 1.3;
+}
+
+.anchor-ad-close {
+  background: #f1f5f9;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+/* ─── 정책 모달 (이용약관/개인정보) ─── */
+.policy-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(3px);
+  z-index: 1100;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.policy-modal-overlay.open {
+  display: flex;
+}
+
+.policy-modal-content {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 650px;
+  width: 100%;
+  max-height: 80vh;
+  padding: 28px;
+  position: relative;
+  overflow-y: auto;
+  box-shadow: var(--shadow-xl);
+}
+
+.policy-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: var(--text-sub);
+}
+
+.policy-modal-content h3 {
+  font-size: 19px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: var(--primary-navy);
+}
+
+.policy-modal-content p, .policy-modal-content li {
+  font-size: 13.5px;
+  color: var(--text-sub);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.policy-modal-content h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin: 16px 0 8px;
+}
+
+/* ─── 인쇄 전용 스타일 ─── */
+@media print {
+  .top-navbar, .skyscraper-ad-wrapper, .ad-slot-box, .welcome-ad-overlay, .mobile-anchor-ad, .action-btn-group, .share-action-bar, .main-footer, .guide-section, .faq-section, .related-tools-section {
+    display: none !important;
+  }
+  body, .main-wrapper, .calc-card {
+    background: #ffffff !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .results-section {
+    display: block !important;
+  }
+  .tab-pane {
+    display: block !important;
+    padding: 0 !important;
+    margin-bottom: 30px !important;
+  }
+  .tab-nav {
+    display: none !important;
+  }
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-work">직장·급여</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">연차·수당 계산</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600) ─── -->
+
+
+<!-- ─── 데스크톱 우측 스카이스크래퍼 광고 (160x600) ─── -->
+
+
+<!-- ─── 상단 글로벌 네비게이션 ─── -->
+<header class="top-navbar">
+  <div class="top-navbar-inner">
+    <a href="/annual-leave-calculator" class="brand-area" aria-label="연차 계산기 홈">
+      <span class="brand-badge"><span class="auto-year">2026</span> 최신</span>
+      <span class="brand-title">연차 발생일수 &amp; 수당 계산기</span>
+    </a>
+    <nav class="nav-links" aria-label="빠른 이동 메뉴">
+      <a href="#calc-anchor" class="nav-link">계산기</a>
+      <a href="#guide-anchor" class="nav-link hide-mobile">노동법 가이드</a>
+      <a href="#faq-anchor" class="nav-link hide-mobile">자주 묻는 질문</a>
+      <a href="/severance-pay-tax" class="nav-link nav-cta">퇴직금·퇴직세</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ─── 메인 본문 컨테이너 ─── -->
+<main class="main-wrapper" id="calc-anchor">
+
+  <!-- 헤더 타이틀 섹션 -->
+  <header class="header-hero">
+    <div class="header-tagline">
+      <span>⚖️</span> 근로기준법 제60조 및 대법원 판례 기준
+    </div>
+    <h1><span class="auto-year">2026</span> 연차 발생일수 &amp; 연차수당 정밀 계산기</h1>
+    <p>입사일 기준과 회계연도 기준 연차를 1초 만에 비교하고, 퇴직 시 근로자에게 추가로 정산되어야 할 법정 미사용 연차일수와 통상임금 수당을 정확히 산출합니다.</p>
+  </header>
+
+  <!-- 상단 반응형 리더보드 광고 배너 (728x90) -->
+  <div class="ad-slot-box" aria-label="상단 스폰서 배너">
+    <div class="ad-slot-header">
+      <span>SPONSORED BANNER</span>
+      <span class="ad-tag">AD</span>
+    </div>
+    <div class="ad-inner-banner">
+      <!-- 구글 애드센스 슬롯 -->
+      
+      <!-- 애드센스 미승인 또는 로컬 상태 대체 배너 -->
+      <a href="/wage-calculator" class="ad-banner-link">
+        <div class="ad-banner-left">
+          <span class="ad-banner-icon">⏱️</span>
+          <div>
+            <div class="ad-banner-title"><span class="auto-year">2026</span> 주휴수당·알바 급여 계산기 오픈!</div>
+            <div class="ad-banner-desc">최저시급 10,320원 반영, 주 15시간 이상 주휴수당과 5인 이상 가산수당 즉시 계산</div>
+          </div>
+        </div>
+        <span class="ad-banner-btn">주휴수당 확인하기 →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 계산기 입력 카드 -->
+  <section class="calc-card" aria-label="연차 계산 입력 폼">
+    <div class="card-title-group">
+      <h2><span>📋</span> 연차 계산 정보 입력</h2>
+      <span class="card-subtitle">입사일과 퇴직(기준)일을 입력하시면 즉시 분석됩니다.</span>
+    </div>
+
+    <form id="annual-leave-form" onsubmit="event.preventDefault(); runAnnualLeaveCalc();">
+      <div class="form-grid">
+        
+        <!-- 1. 입사일자 -->
+        <div class="form-group">
+          <label for="hire-date" class="form-label">
+            입사일자 (최초 입사일)
+            <span class="label-tip">4대보험 가입일 또는 최초 근로일</span>
+          </label>
+          <div class="input-wrapper">
+            <input type="date" id="hire-date" class="form-control" required>
+          </div>
+          <div class="quick-btn-group">
+            <button type="button" class="quick-btn" onclick="setHireDateYearsAgo(1)">1년 전</button>
+            <button type="button" class="quick-btn" onclick="setHireDateYearsAgo(2)">2년 전</button>
+            <button type="button" class="quick-btn" onclick="setHireDateYearsAgo(3)">3년 전</button>
+            <button type="button" class="quick-btn" onclick="setHireDateYearsAgo(5)">5년 전</button>
+            <button type="button" class="quick-btn" onclick="setHireDateThisJan1()">올해 1월 1일</button>
+          </div>
+        </div>
+
+        <!-- 2. 퇴사예정일 / 기준일자 -->
+        <div class="form-group">
+          <label for="retire-date" class="form-label">
+            퇴사예정일 / 산정 기준일자
+            <span class="label-tip">퇴직 효력 발생일 또는 마지막 근무일</span>
+          </label>
+          <div class="input-wrapper">
+            <input type="date" id="retire-date" class="form-control" required>
+          </div>
+          <div class="quick-btn-group">
+            <button type="button" class="quick-btn" onclick="setRetireDateToday()">오늘</button>
+            <button type="button" class="quick-btn" onclick="setRetireDateMonthEnd()">이달 말일</button>
+            <button type="button" class="quick-btn" onclick="setRetireDateYearEnd()">올해 말일</button>
+            <button type="button" class="quick-btn" onclick="setRetireAnniversary(1)">입사 1주년</button>
+            <button type="button" class="quick-btn" onclick="setRetireAnniversary(2)">입사 2주년</button>
+            <button type="button" class="quick-btn" onclick="setRetireAnniversary(3)">입사 3주년</button>
+          </div>
+        </div>
+
+        <!-- 3. 회계연도 기준일 -->
+        <div class="form-group">
+          <label for="fiscal-date-type" class="form-label">
+            회사 회계연도 기준일
+            <span class="label-tip">국내 기업 95% 이상 1월 1일 채택</span>
+          </label>
+          <select id="fiscal-date-type" class="form-control">
+            <option value="01-01" selected>매년 1월 1일 (일반적 표준)</option>
+            <option value="03-01">매년 3월 1일 (학사·일부 공공기관)</option>
+            <option value="07-01">매년 7월 1일 (하반기 기점)</option>
+          </select>
+        </div>
+
+        <!-- 4. 회계연도 소수점 연차 처리 방식 -->
+        <div class="form-group">
+          <label for="rounding-mode" class="form-label">
+            회계연도 비례연차 소수점 처리
+            <span class="label-tip">고용노동부는 올림 권장</span>
+          </label>
+          <select id="rounding-mode" class="form-control">
+            <option value="ceil" selected>올림 처리 (근로자 유리 원칙, 예: 7.4일 → 8일)</option>
+            <option value="exact">소수점 그대로 유지 (예: 7.4일)</option>
+            <option value="round">반올림 처리 (예: 7.4일 → 7일, 7.5일 → 8일)</option>
+          </select>
+        </div>
+
+        <!-- 5. 사업장 규모 및 근로시간 -->
+        <div class="form-group">
+          <label class="form-label">
+            상시 근로자 수
+            <span class="label-tip">근로기준법 제11조 적용 여부</span>
+          </label>
+          <div class="radio-pill-group">
+            <div class="radio-pill-item">
+              <input type="radio" name="company-size" id="size-5plus" value="5plus" checked onchange="handleCompanySizeChange()">
+              <label for="size-5plus" class="radio-pill-label">5인 이상 (법정 적용)</label>
+            </div>
+            <div class="radio-pill-item">
+              <input type="radio" name="company-size" id="size-5under" value="5under" onchange="handleCompanySizeChange()">
+              <label for="size-5under" class="radio-pill-label">5인 미만 (법적 미적용)</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. 1일 소정근로시간 -->
+        <div class="form-group">
+          <label for="daily-hours" class="form-label">
+            1일 소정근로시간
+            <span class="label-tip">주 40시간 통상 근로자는 8시간</span>
+          </label>
+          <div class="input-wrapper">
+            <select id="daily-hours" class="form-control">
+              <option value="8" selected>1일 8시간 (주 40시간 표준 근로자)</option>
+              <option value="7">1일 7시간 (주 35시간)</option>
+              <option value="6">1일 6시간 (주 30시간 단시간)</option>
+              <option value="5">1일 5시간 (주 25시간 단시간)</option>
+              <option value="4">1일 4시간 (주 20시간 파트타임)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 7. 급여 형태 및 금액 (연차수당 계산용) -->
+        <div class="form-group">
+          <label for="salary-amount" class="form-label">
+            월 통상임금 (기본급 + 고정수당)
+            <span class="label-tip">식대·직책수당 등 매월 고정 지급액</span>
+          </label>
+          <div class="input-wrapper">
+            <input type="text" id="salary-amount" class="form-control has-suffix num-font" placeholder="예: 3,200,000" value="3,200,000" oninput="formatCurrencyInput(this)" inputmode="numeric">
+            <span class="input-suffix">원</span>
+          </div>
+          <div class="quick-btn-group">
+            <button type="button" class="quick-btn" onclick="setSalary(2500000)">250만</button>
+            <button type="button" class="quick-btn" onclick="setSalary(3000000)">300만</button>
+            <button type="button" class="quick-btn" onclick="setSalary(3500000)">350만</button>
+            <button type="button" class="quick-btn" onclick="setSalary(4000000)">400만</button>
+            <button type="button" class="quick-btn" onclick="setSalary(5000000)">500만</button>
+          </div>
+        </div>
+
+        <!-- 8. 기사용한 연차일수 -->
+        <div class="form-group">
+          <label for="used-leave-days" class="form-label">
+            이미 사용한 연차일수
+            <span class="label-tip">재직 기간 중 실제로 쓴 휴가 합계</span>
+          </label>
+          <div class="input-wrapper">
+            <input type="number" id="used-leave-days" class="form-control has-suffix num-font" step="0.5" min="0" placeholder="0" value="0">
+            <span class="input-suffix">일</span>
+          </div>
+          <div class="quick-btn-group">
+            <button type="button" class="quick-btn" onclick="setUsedDays(0)">0일 (미사용)</button>
+            <button type="button" class="quick-btn" onclick="setUsedDays(5)">5일</button>
+            <button type="button" class="quick-btn" onclick="setUsedDays(10)">10일</button>
+            <button type="button" class="quick-btn" onclick="setUsedDays(15)">15일</button>
+            <button type="button" class="quick-btn" onclick="setUsedDays(20)">20일</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 실행 및 초기화 버튼 -->
+      <div class="action-btn-group">
+        <button type="submit" class="btn-primary-calc" id="btn-submit-calc">
+          <span>⚡</span> 연차 발생일수 &amp; 수당 정밀 비교 계산
+        </button>
+        <button type="button" class="btn-reset" onclick="resetCalculator()">
+          <span>↺</span> 초기화
+        </button>
+      </div>
+    </form>
+  </section>
+
+  <!-- 계산 결과 섹션 (기본 숨김, 계산 시 노출) -->
+  <section class="results-section" id="results-section" aria-label="연차 정밀 계산 결과">
+    
+    <!-- 퇴직 시 정산 판정 알림 박스 (핵심) -->
+    <div class="settlement-alert-box" id="settlement-alert-box">
+      <div class="settlement-icon" id="settlement-icon">📌</div>
+      <div class="settlement-content">
+        <h3 id="settlement-headline">퇴직 시 연차 정산 판정 결과</h3>
+        <p id="settlement-desc">계산 중입니다...</p>
+        <div class="settlement-law-cite" id="settlement-cite">고용노동부 행정해석 (근기 68207-620) 준용</div>
+      </div>
+    </div>
+
+    <!-- 핵심 KPI 카드 그리드 -->
+    <div class="kpi-grid">
+      <!-- 1. 입사일 기준 총 연차 -->
+      <div class="kpi-card card-indigo">
+        <div class="kpi-header">
+          <span>입사일 기준 (법정 원칙)</span>
+          <span class="kpi-badge badge-indigo">근로기준법 60조</span>
+        </div>
+        <div class="kpi-value num-font" id="kpi-hire-total">0<small>일</small></div>
+        <div class="kpi-subtext" id="kpi-hire-sub">1년 미만 월차 + 1년 이상 연차</div>
+      </div>
+
+      <!-- 2. 회계연도 기준 총 연차 -->
+      <div class="kpi-card card-sky">
+        <div class="kpi-header">
+          <span>회계연도 기준 (회사 부여)</span>
+          <span class="kpi-badge badge-sky">1월 1일 일괄</span>
+        </div>
+        <div class="kpi-value num-font" id="kpi-fiscal-total">0<small>일</small></div>
+        <div class="kpi-subtext" id="kpi-fiscal-sub">첫해 비례연차 + 회계연차</div>
+      </div>
+
+      <!-- 3. 퇴직 시 정산 차이 일수 -->
+      <div class="kpi-card card-red" id="kpi-card-diff">
+        <div class="kpi-header">
+          <span>퇴직 시 정산 차이</span>
+          <span class="kpi-badge badge-red" id="kpi-diff-badge">차액 보상</span>
+        </div>
+        <div class="kpi-value num-font" id="kpi-diff-days">+0<small>일</small></div>
+        <div class="kpi-subtext" id="kpi-diff-sub">입사일 기준 부족분 보상 대상</div>
+      </div>
+
+      <!-- 4. 예상 미사용 연차수당 -->
+      <div class="kpi-card card-emerald">
+        <div class="kpi-header">
+          <span>예상 미사용 연차수당</span>
+          <span class="kpi-badge badge-emerald">통상임금 100%</span>
+        </div>
+        <div class="kpi-value num-font" id="kpi-leave-allowance">0<small>원</small></div>
+        <div class="kpi-subtext" id="kpi-wage-detail">1일 통상임금: 0원</div>
+      </div>
+    </div>
+
+    <!-- 인피드 반응형 네이티브 광고 (결과 상단) -->
+    <div class="ad-slot-box" aria-label="결과 인피드 광고">
+      <div class="ad-slot-header">
+        <span>RECOMMENDED FINANCIAL GUIDE</span>
+        <span class="ad-tag">AD</span>
+      </div>
+      <div class="ad-inner-banner">
+        <!-- 구글 애드센스 슬롯 -->
+        
+        <!-- 애드센스 대체 배너 -->
+        <a href="/severance-pay-tax" class="ad-banner-link" style="background: linear-gradient(135deg, #064e3b, #047857);">
+          <div class="ad-banner-left">
+            <span class="ad-banner-icon">🏦</span>
+            <div>
+              <div class="ad-banner-title">퇴직할 때 미사용 연차수당은 퇴직금 산정에 포함될까요?</div>
+              <div class="ad-banner-desc">퇴직 전 이미 발생한 연차수당 3/12 산입 규정과 퇴직소득세 절세 비법 확인</div>
+            </div>
+          </div>
+          <span class="ad-banner-btn" style="background: #059669;">퇴직금 가이드 보기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 시각적 비교 진행률 바 -->
+    <div class="comparison-bar-card">
+      <div class="comparison-bar-title">
+        <span>📊 입사일 기준 vs 회계연도 기준 총 누적 일수 대조</span>
+        <span style="font-size:12.5px;font-weight:600;color:var(--text-muted);" id="comp-total-period">총 재직기간: 0일 (0년 0개월)</span>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-meta">
+          <span style="color:var(--primary-indigo-dark);">📌 입사일 기준 (법정)</span>
+          <span class="num-font" id="bar-hire-num">0일</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill fill-hire" id="bar-fill-hire" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-meta">
+          <span style="color:#0369a1;">🏢 회계연도 기준 (회사 관리)</span>
+          <span class="num-font" id="bar-fiscal-num">0일</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill fill-fiscal" id="bar-fill-fiscal" style="width: 0%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 상세 테이블 탭 UI -->
+    <div class="table-tab-container">
+      <div class="tab-nav" role="tablist">
+        <button type="button" class="tab-btn active" onclick="switchTableTab('tab-hire')" role="tab" id="btn-tab-hire">
+          입사일 기준 발생 내역
+        </button>
+        <button type="button" class="tab-btn" onclick="switchTableTab('tab-fiscal')" role="tab" id="btn-tab-fiscal">
+          회계연도 기준 발생 내역
+        </button>
+        <button type="button" class="tab-btn" onclick="switchTableTab('tab-monthly')" role="tab" id="btn-tab-monthly">
+          1년 미만 월차 발생표
+        </button>
+        <button type="button" class="tab-btn" onclick="switchTableTab('tab-wage')" role="tab" id="btn-tab-wage">
+          연차수당 산정 내역서
+        </button>
+      </div>
+
+      <!-- 탭 1: 입사일 기준 상세 테이블 -->
+      <div class="tab-pane active" id="tab-hire" role="tabpanel">
+        <div class="table-responsive-wrapper">
+          <table class="data-table" aria-label="입사일 기준 연차 발생 테이블">
+            <thead>
+              <tr>
+                <th>구분 (근속차수)</th>
+                <th>연차 발생일</th>
+                <th>발생 일수</th>
+                <th>사용 가능 기한</th>
+                <th>세부 근거 및 비고</th>
+              </tr>
+            </thead>
+            <tbody id="table-hire-body">
+              <!-- JS 동적 렌더링 -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 탭 2: 회계연도 기준 상세 테이블 -->
+      <div class="tab-pane" id="tab-fiscal" role="tabpanel">
+        <div class="table-responsive-wrapper">
+          <table class="data-table" aria-label="회계연도 기준 연차 발생 테이블">
+            <thead>
+              <tr>
+                <th>회계연도 (부여차수)</th>
+                <th>연차 부여일</th>
+                <th>부여 일수</th>
+                <th>사용 가능 기한</th>
+                <th>산정 공식 및 비고</th>
+              </tr>
+            </thead>
+            <tbody id="table-fiscal-body">
+              <!-- JS 동적 렌더링 -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 탭 3: 1년 미만 월차 발생 내역 -->
+      <div class="tab-pane" id="tab-monthly" role="tabpanel">
+        <div class="table-responsive-wrapper">
+          <table class="data-table" aria-label="1년 미만 월별 발생 테이블">
+            <thead>
+              <tr>
+                <th>회차</th>
+                <th>개근 기간</th>
+                <th>발생 일자</th>
+                <th>발생 일수</th>
+                <th>사용 만료일 (소멸일)</th>
+                <th>적용 법조항</th>
+              </tr>
+            </thead>
+            <tbody id="table-monthly-body">
+              <!-- JS 동적 렌더링 -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 탭 4: 연차수당 산정 내역서 -->
+      <div class="tab-pane" id="tab-wage" role="tabpanel">
+        <div class="table-responsive-wrapper">
+          <table class="data-table" aria-label="연차수당 산정 명세표">
+            <thead>
+              <tr>
+                <th>항목</th>
+                <th>산정 기준 / 공식</th>
+                <th>산출 금액 및 일수</th>
+                <th>설명</th>
+              </tr>
+            </thead>
+            <tbody id="table-wage-body">
+              <!-- JS 동적 렌더링 -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 유틸리티 액션 버튼 (공유, 인쇄 등) -->
+    <div class="share-action-bar">
+      <button type="button" class="util-btn" onclick="copyResultSummary()">
+        <span>📋</span> 계산 결과 요약 복사
+      </button>
+      <button type="button" class="util-btn" onclick="shareCalculator()">
+        <span>🔗</span> 링크 공유하기
+      </button>
+      <button type="button" class="util-btn" onclick="window.print()">
+        <span>🖨️</span> 결과 인쇄 / PDF 저장
+      </button>
+    </div>
+
+  </section>
+
+  <!-- 중단 반응형 배너 광고 (계산기와 가이드 사이) -->
+  <div class="ad-slot-box" aria-label="중단 광고 배너">
+    <div class="ad-slot-header">
+      <span>FINANCE &amp; TAX SPONSORED</span>
+      <span class="ad-tag">AD</span>
+    </div>
+    <div class="ad-inner-banner">
+      <!-- 구글 애드센스 슬롯 -->
+      
+      <!-- 대체 배너 -->
+      <a href="/year-end-settlement" class="ad-banner-link" style="background: linear-gradient(135deg, #1e3a8a, #1d4ed8);">
+        <div class="ad-banner-left">
+          <span class="ad-banner-icon">📑</span>
+          <div>
+            <div class="ad-banner-title">직장인 13월의 월급! 연말정산 환급금 미리보기</div>
+            <div class="ad-banner-desc">신용카드·체크카드 소득공제, 주택청약, 연금저축 세액공제 최대 환급 전략</div>
+          </div>
+        </div>
+        <span class="ad-banner-btn" style="background: #2563eb;">연말정산 계산기 →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ─── 근로기준법 및 노무 실무 심층 가이드 (구글 애드센스 승인 최적화 콘텐츠) ─── -->
+  <section class="guide-section" id="guide-anchor" aria-label="연차휴가 노동법률 실무 가이드">
+    <div class="section-headline">
+      <h2>연차 유급휴가 &amp; 연차수당 법률 실무 가이드</h2>
+      <p>근로기준법 제60조·제61조 및 대법원 최신 판례에 따른 직장인 필수 노무 지식</p>
+    </div>
+
+    <div class="guide-card-grid">
+
+      <!-- 가이드 1: 근로기준법 제60조 연차휴가 발생 원칙 -->
+      <article class="guide-card">
+        <span class="guide-badge">근로기준법 제60조</span>
+        <h3>1. 연차 유급휴가의 기본 발생 요건과 일수</h3>
+        <p>근로기준법 제60조에 따르면 사용자는 1년간 80퍼센트 이상 출근한 근로자에게 15일의 유급휴가를 부여해야 합니다.</p>
+        <ul>
+          <li><strong>1년 미만 근로자 (제60조 제2항):</strong> 1개월 개근 시 1일씩 유급휴가가 발생하여 최대 11일의 월차가 주어집니다.</li>
+          <li><strong>1년 이상 근로자 (제60조 제1항):</strong> 만 1년을 근무하고 80% 이상 출근 시 15일의 기본 연차가 부여됩니다.</li>
+          <li><strong>3년 이상 근속자 가산휴가 (제60조 제4항):</strong> 최초 1년을 초과하는 계속근로연수 매 2년마다 1일씩 가산되며, 법정 상한선은 총 25일입니다.</li>
+        </ul>
+        <div class="guide-highlight-box">
+          💡 <strong>근속연수별 가산 공식:</strong> 1~2년차 15일, 3~4년차 16일, 5~6년차 17일, 7~8년차 18일, ..., 21년차 이상 25일(최대치).
+        </div>
+      </article>
+
+      <!-- 가이드 2: 입사일 vs 회계연도 비교 및 퇴직 시 정산 -->
+      <article class="guide-card">
+        <span class="guide-badge">고용노동부 행정해석</span>
+        <h3>2. 입사일 기준 vs 회계연도 기준 차이점 및 퇴직 정산</h3>
+        <p>인사 관리의 편의를 위해 대다수의 기업이 1월 1일 회계연도를 기준으로 전 직원의 연차를 일괄 관리하고 있습니다.</p>
+        <ul>
+          <li><strong>회계연도 기준의 적법 요건:</strong> 회계연도 기준 부여는 근로자에게 법정 기준(입사일 기준)보다 불리하지 않아야만 유효합니다.</li>
+          <li><strong>퇴직 시 정산 의무:</strong> 근로자가 퇴직할 때에는 반드시 '입사일 기준 총 연차'와 '회계연도 기준 총 연차'를 비교해야 합니다.</li>
+          <li><strong>입사일 기준이 더 많은 경우:</strong> 회사는 그 차이 일수만큼 미사용 연차휴가수당을 퇴직 시 금품청산(14일 이내)으로 추가 지급해야 합니다.</li>
+          <li><strong>회계연도 기준이 더 많은 경우:</strong> 취업규칙 등에 '퇴직 시 입사일 기준 초과분을 공제·환수한다'는 사전 특약이 없는 한 일방적 환수가 불가능합니다.</li>
+        </ul>
+        <div class="guide-highlight-box">
+          ⚖️ <strong>근거:</strong> 고용노동부 행정해석 (근기 68207-620, 임금근로시간정책팀-3011).
+        </div>
+      </article>
+
+      <!-- 가이드 3: 대법원 전원합의체 판결 (2021다227098) 해설 -->
+      <article class="guide-card">
+        <span class="guide-badge">대법원 최신 판례</span>
+        <h3>3. 만 1년(365일) 근무 후 퇴직 시 15일 연차 발생 여부</h3>
+        <p>2021년 10월 대법원 전원합의체 판결(2021다227098)로 만 1년 계약직 근로자의 연차 발생 기준이 명확히 정립되었습니다.</p>
+        <ul>
+          <li><strong>기존 고용노동부 행정해석:</strong> 365일만 일하고 퇴직해도 1년 미만 11일 + 만 1년 15일 = 총 26일이 발생한다고 보았습니다.</li>
+          <li><strong>대법원 판결의 요지:</strong> 1년간 80% 이상 출근하여 발생하는 15일의 연차휴가는 '그 다음 날 근로관계가 유지'되어야 권리가 발생합니다.</li>
+          <li><strong>실무 기준:</strong> 365일 근무 종료와 동시에 근로관계가 종료되면 15일은 발생하지 않고 최대 11일만 발생합니다. 15일을 받으려면 최소 366일째에 재직 중이어야 합니다.</li>
+        </ul>
+        <div class="guide-highlight-box">
+          📌 <strong>주의:</strong> 본 계산기는 최신 대법원 판례 기준을 충실히 반영하여 365일과 366일 퇴직 기준을 정밀 구분합니다.
+        </div>
+      </article>
+
+      <!-- 가이드 4: 통상임금 산정과 미사용 연차수당 공식 -->
+      <article class="guide-card">
+        <span class="guide-badge">임금 산정 기준</span>
+        <h3>4. 통상임금 산정법 및 연차수당 계산 공식</h3>
+        <p>연차휴가를 1년간 사용하지 못하고 소멸된 경우, 근로자는 미사용 연차일수에 대해 '통상임금'을 기준으로 유급 수당을 지급받습니다.</p>
+        <ul>
+          <li><strong>1일 통상임금 공식:</strong> 시간급 통상임금 × 1일 소정근로시간(통상 8시간).</li>
+          <li><strong>월급제 통상시급 산출:</strong> 월 통상임금 ÷ 209시간 (주 40시간, 주휴 8시간 포함 월 소정근로시간 수).</li>
+          <li><strong>통상임금 포함 항목:</strong> 기본급, 직책수당, 고정 식대, 면허수당 등 매월 정기적·일률적·고정적으로 지급되는 임금. (실적수당, 연장수당 등 비고정급 제외)</li>
+          <li><strong>연차수당 지급액 공식:</strong> <code>미사용 연차일수 × (월 통상임금 ÷ 209) × 8</code>.</li>
+        </ul>
+        <div class="guide-highlight-box">
+          💵 <strong>세금 안내:</strong> 연차수당은 근로소득에 해당하므로 소득세 및 4대보험 원천징수 대상이며, 퇴직소득세가 적용되지 않습니다.
+        </div>
+      </article>
+
+      <!-- 가이드 5: 연차 사용촉진제도 (근로기준법 제61조) -->
+      <article class="guide-card">
+        <span class="guide-badge">근로기준법 제61조</span>
+        <h3>5. 연차 유급휴가 사용촉진제도와 수당 소멸 요건</h3>
+        <p>회사가 근로기준법 제61조의 엄격한 법정 촉진 절차를 모두 준수했음에도 근로자가 연차를 쓰지 않은 경우, 연차수당 지급 의무가 면제됩니다.</p>
+        <ul>
+          <li><strong>1차 촉진:</strong> 연차 만료 6개월 전을 기준으로 10일 이내에 근로자별 잔여 일수를 통보하고 사용 시기 지정을 서면 촉구.</li>
+          <li><strong>2차 촉진:</strong> 촉구를 받은 근로자가 10일 이내에 시기를 정하지 않은 경우, 만료 2개월 전까지 회사가 휴가 사용 시기를 직접 지정하여 서면 통보.</li>
+          <li><strong>서면 통보의 엄격성:</strong> 이메일이나 사내 메신저는 원칙적으로 서면으로 인정받기 어려우며, 개인별 서명 날인이 있는 종이 문서 또는 전자서명법에 따른 공인전자문서만 유효합니다.</li>
+        </ul>
+        <div class="guide-highlight-box">
+          ⚠️ <strong>적법 미비 시:</strong> 촉진 절차 중 하루라도 기한을 어기거나 서면 요건을 결여한 경우 회사는 미사용 연차수당을 100% 보상해야 합니다.
+        </div>
+      </article>
+
+      <!-- 가이드 6: 5인 미만 사업장 및 단시간 근로자 -->
+      <article class="guide-card">
+        <span class="guide-badge">적용 예외 규정</span>
+        <h3>6. 5인 미만 사업장 및 초단시간 근로자 적용 기준</h3>
+        <p>근로 형태나 사업장 규모에 따라 연차휴가 적용 여부가 달라지므로 근로계약서 확인이 필요합니다.</p>
+        <ul>
+          <li><strong>5인 미만 사업장:</strong> 근로기준법 제11조에 따라 연차휴가 규정(제60조)이 법적으로 적용되지 않습니다. 단, 근로계약이나 취업규칙에 연차를 주기로 약정한 경우에는 효력이 발생합니다.</li>
+          <li><strong>주 15시간 미만 초단시간 근로자:</strong> 4주간을 평균하여 1주 소정근로시간이 15시간 미만인 근로자는 근로기준법 제18조 제3항에 따라 연차휴가가 발생하지 않습니다.</li>
+          <li><strong>주 15시간 이상 단시간 근로자:</strong> 주 40시간 통상 근로자에 비례하여 연차휴가가 시간 단위로 부여됩니다. <code>(단시간근로자 소정시간 ÷ 40시간) × 8시간 × 법정 발생일수</code>.</li>
+        </ul>
+        <div class="guide-highlight-box">
+          🛡️ <strong>체크포인트:</strong> 아르바이트라도 상시 5인 이상 사업장에서 주 15시간 이상 일한다면 연차가 100% 정상 발생합니다.
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ─── 자주 묻는 질문 FAQ 아코디언 ─── -->
+  <section class="faq-section" id="faq-anchor" aria-label="연차 계산 자주 묻는 질문">
+    <div class="section-headline">
+      <h2>연차 유급휴가 관련 자주 묻는 질문 (FAQ)</h2>
+      <p>가장 많이 묻는 실무 노무 질의응답을 확인하세요.</p>
+    </div>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q1. 입사일 기준과 회계연도 기준 중 어느 쪽이 원칙인가요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          근로기준법상 법정 원칙은 <strong>'입사일 기준'</strong>입니다. 회계연도 기준은 전 직원의 연차를 효율적으로 관리하기 위해 노동부 행정해석과 판례가 허용하는 편의적 제도일 뿐입니다. 따라서 회사가 회계연도 기준을 운영하더라도 퇴직 시점에는 근로자에게 유리한 '입사일 기준'으로 반드시 정산하여 차액을 지급해야 합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q2. 회계연도 기준이 입사일 기준보다 연차가 더 많으면 회사가 환수할 수 있나요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          원칙적으로 <strong>환수할 수 없습니다</strong>. 고용노동부 행정해석에 따르면 취업규칙이나 근로계약서에 '퇴직 시 입사일 기준보다 초과된 연차는 급여에서 환수 또는 공제한다'는 명시적 사전 약정이 없는 한, 회계연도 기준으로 기부여된 연차는 근로자에게 유리한 조건으로 확정되어 회사가 임의로 급여에서 차감할 수 없습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q3. 1년 미만 신입사원 때 발생한 월차는 언제까지 사용해야 하나요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          2020년 3월 개정된 근로기준법 제60조 제7항에 따라, 계속 근로기간 1년 미만 기간에 발생한 월차(최대 11일)는 <strong>'입사일로부터 1년이 되는 날'</strong>까지 모두 사용하여야 합니다. 만약 입사 1년 시점까지 사용하지 못했다면 휴가 청구권은 소멸하고 연차수당 청구권으로 전환되어 급여로 지급받아야 합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q4. 만 1년 딱 채우고 퇴직할 때 15일 연차가 발생하나요? (365일 vs 366일)</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          대법원 2021다227098 전원합의체 판결에 따라, 만 1년(365일) 근무를 마치고 바로 다음 날 퇴직한 근로자에게는 만 1년에 대한 15일 연차가 발생하지 않고 <strong>최대 11일(월차)만 인정</strong>됩니다. 15일의 연차휴가를 받으려면 365일을 초과하여 최소 366일째 되는 날 재직 상태여야 합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q5. 연차수당 계산 시 통상임금에 상여금이나 식대도 포함되나요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          네, <strong>정기적·일률적·고정적으로 지급되는 항목은 통상임금에 포함</strong>됩니다. 매월 고정적으로 지급되는 식대(20만원 비과세 포함), 직책수당, 근속수당뿐만 아니라, 조건 없이 정기적으로 전 직원에게 지급되는 고정 상여금은 통상임금에 산입되어 시간급 통상임금을 높여주므로 연차수당이 증가합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q6. 미사용 연차수당은 언제 지급받아야 하나요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          재직 중인 근로자의 경우 연차휴가 사용청구권이 만료된 달의 다음 달 급여 지급일에 지급되어야 합니다. 퇴직하는 근로자의 경우 근로기준법 제36조(금품청산)에 따라 <strong>퇴직일로부터 14일 이내</strong>에 퇴직금 및 잔여 급여와 함께 전액 지급되어야 하며, 당사자 간 합의 없이 14일을 넘기면 연 20%의 지연이자가 가산됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q7. 회사가 메신저나 이메일로 연차 쓰라고 한 것도 연차촉진에 해당하나요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          원칙적으로 <strong>무효입니다</strong>. 근로기준법 제61조는 명시적으로 '서면'으로 촉구할 것을 요구하고 있습니다. 고용노동부 행정해석과 판례는 사내 이메일, 슬랙/카카오톡 메신저, 구두 통보는 서면 요건을 충족하지 못한 것으로 보아 연차촉진의 효력을 인정하지 않으며, 이 경우 회사는 미사용 연차수당을 전액 보상해야 합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q8. 연차를 다 쓰지 못하고 퇴직하면 퇴직금 계산할 때 연차수당이 포함되나요?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <strong>퇴직일 전에 이미 수당 청구권이 발생한 연차수당은 퇴직금 산정에 포함</strong>됩니다. 구체적으로 퇴직 전전년도 출근율에 의해 퇴직 전년도에 발생하여 퇴직 시점에 이미 수당으로 바뀐 연차수당의 3/12(3개월분)은 퇴직금 산정 기준인 '평균임금'에 산입됩니다. 단, 퇴직으로 인해 비로소 발생하는 미사용 연차수당은 퇴직금 평균임금에는 산입되지 않고 별도로 전액 지급받습니다.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── 관련 노동법률 & 금융 계산기 바로가기 ─── -->
+  <section class="related-tools-section" aria-label="관련 급여 세무 계산기">
+    <div class="section-headline">
+      <h2>직장인 맞춤 급여 &amp; 금융 계산기</h2>
+      <p>급여, 세금, 퇴직금까지 한 번에 편리하게 계산해보세요.</p>
+    </div>
+
+    <div class="related-grid">
+      <a href="/salary-calculator" class="related-card">
+        <span class="related-icon">💼</span>
+        <div class="related-title"><span class="auto-year">2026</span> 연봉 실수령액 계산기</div>
+        <div class="related-desc">식대 20만원 비과세, 최신 4대보험 요율 및 부양가족 공제 반영</div>
+      </a>
+
+      <a href="/severance-pay-tax" class="related-card">
+        <span class="related-icon">💰</span>
+        <div class="related-title">퇴직금 &amp; 퇴직소득세 계산기</div>
+        <div class="related-desc">최근 3개월 급여, 상여금, 연차수당 산입 및 IRP 절세 계산</div>
+      </a>
+
+      <a href="/wage-calculator" class="related-card">
+        <span class="related-icon">⏱️</span>
+        <div class="related-title">주휴수당·알바 급여 계산기</div>
+        <div class="related-desc">최저시급 반영, 야간·연장·휴일수당 자동 산출</div>
+      </a>
+
+      <a href="/unemployment-calculator" class="related-card">
+        <span class="related-icon">🛡️</span>
+        <div class="related-title"><span class="auto-year">2026</span> 실업급여 모의계산기</div>
+        <div class="related-desc">연령·고용보험 가입기간별 구직급여 수급일수 및 상한액 계산</div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ─── 푸터 ─── -->
+<footer class="main-footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <button type="button" onclick="openPolicyModal('privacy-modal')">개인정보처리방침</button>
+      <span>|</span>
+      <button type="button" onclick="openPolicyModal('terms-modal')">이용약관</button>
+      <span>|</span>
+      <button type="button" onclick="openPolicyModal('about-modal')">사이트 소개 및 문의</button>
+      <span>|</span>
+      <a href="/salary-calculator">연봉 계산기</a>
+      <span>|</span>
+      <a href="/severance-pay-tax">퇴직금 계산기</a>
+      <span>|</span>
+      <a href="/wage-calculator">주휴수당 계산기</a>
+    </div>
+
+    <div class="footer-disclaimer">
+      본 연차 발생일수 및 연차수당 계산기는 대한민국 근로기준법 제60조·제61조, 관련 시행령, 대법원 판례 및 고용노동부 행정해석을 철저히 준용하여 제작되었습니다.<br>
+      실제 사업장의 취업규칙, 단체협약, 노사 약정 및 결근율, 휴직 기간 등에 따라 세부 산정 결과에 다소 차이가 발생할 수 있으므로, 구체적인 노무 분쟁 발생 시 관할 고용노동부 지청 또는 공인노무사의 개별 전문 상담을 권장합니다.
+    </div>
+
+    <div style="color:#64748b;font-size:11px;">
+      © <span class="auto-year">2026</span> 대한민국 노동법률 급여 리서치 포털. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Interstitial Ad Modal) ─── -->
+<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
+  <div class="welcome-ad-box">
+    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
+    <div class="welcome-icon-ring">📅</div>
+    <h3 id="welcome-modal-title"><span class="auto-year">2026</span> 연차 계산기 안내</h3>
+    <p>근로기준법 제60조 및 최신 대법원 판례 기준 입사일 vs 회계연도 연차 비교와 퇴직 시 정산 차액을 1초 만에 무료로 확인하세요.</p>
+
+    <!-- 모달 내부 애드센스 배너 슬롯 -->
+    <div class="welcome-ad-slot-frame">
+      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
+      
+      <!-- 애드센스 승인 전 모달 안내 슬롯 -->
+      <div style="padding:16px;text-align:center;">
+        <div style="font-size:14px;font-weight:700;color:var(--primary-indigo-dark);margin-bottom:6px;">💡 퇴직 전 연차 정산 꿀팁</div>
+        <div style="font-size:12px;color:var(--text-sub);line-height:1.5;">회계연도 기준 회사라도 퇴사 시 입사일 기준으로 계산하여 더 많은 연차수당을 받을 수 있습니다.</div>
+      </div>
+    </div>
+
+    <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">
+      계산기 바로가기 (닫기)
+    </button>
+
+    <div class="welcome-modal-footer-opts">
+      <label>
+        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 보지 않기
+      </label>
+      <span style="font-size:11px;color:#94a3b8;">1초 무료 계산</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 모바일 하단 플로팅 앵커 배너 ─── -->
+<aside class="mobile-anchor-ad" id="mobile-anchor-ad" aria-label="모바일 하단 배너">
+  <div class="anchor-ad-inner">
+    <a href="/salary-calculator" class="anchor-ad-content">
+      <span class="anchor-ad-badge">추천</span>
+      <span class="anchor-ad-text"><span class="auto-year">2026</span> 연봉 실수령액 계산기 바로가기 →</span>
+    </a>
+    <button type="button" class="anchor-ad-close" onclick="closeMobileAnchorAd()" aria-label="배너 닫기">✕</button>
+  </div>
+</aside>
+
+<!-- ─── 정책 모달 1: 개인정보처리방침 ─── -->
+<div class="policy-modal-overlay" id="privacy-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('privacy-modal')">✕</button>
+    <h3>개인정보처리방침</h3>
+    <p>본 사이트(이하 "서비스")는 이용자의 개인정보를 소중하게 생각하며, 개인정보보호법을 준수합니다.</p>
+    <h4>1. 수집하는 개인정보 항목</h4>
+    <p>본 서비스의 모든 연차 및 급여 계산은 이용자의 웹 브라우저 로컬 환경(클라이언트 단)에서 자바스크립트로 즉시 처리됩니다. 이용자가 입력한 입사일, 퇴직일, 급여액 등 일체의 정보는 서버로 전송되거나 저장되지 않습니다.</p>
+    <h4>2. 쿠키 및 광고 식별자 안내</h4>
+    <p>서비스는 구글(Google)을 포함한 제3자 광고 사업자를 통해 맞춤형 광고를 게재할 수 있습니다. 구글은 쿠키를 사용하여 사용자의 이전 방문 기록을 바탕으로 광고를 제공합니다. 사용자는 구글 광고 설정(https://adssettings.google.com)에서 맞춤 광고를 사용 중지할 수 있습니다.</p>
+    <h4>3. 문의처</h4>
+    <p>개인정보 관련 문의사항은 하단 사이트 문의 메뉴를 이용해 주시기 바랍니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 2: 이용약관 ─── -->
+<div class="policy-modal-overlay" id="terms-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('terms-modal')">✕</button>
+    <h3>서비스 이용약관</h3>
+    <h4>제1조 (목적)</h4>
+    <p>본 약관은 본 서비스가 제공하는 연차 발생일수 및 연차수당 모의계산 서비스의 이용조건 및 절차에 관한 사항을 규정함을 목적으로 합니다.</p>
+    <h4>제2조 (계산 결과의 참고성 및 법적 면책)</h4>
+    <p>본 서비스의 계산 결과는 대한민국 근로기준법 및 관련 행정해석을 기반으로 설계된 시뮬레이션 결과입니다. 개별 근로계약서, 회사의 취업규칙, 출근율, 노사 합의 등에 따라 실제 지급액과 차이가 발생할 수 있으며, 본 서비스는 계산 결과의 법적 효력에 대해 일체의 민·형사상 책임을 지지 않습니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 3: 사이트 소개 및 문의 ─── -->
+<div class="policy-modal-overlay" id="about-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('about-modal')">✕</button>
+    <h3>사이트 소개 및 문의</h3>
+    <h4>사이트 목적</h4>
+    <p>본 서비스는 복잡한 대한민국 근로기준법상 연차유급휴가 규정을 직장인과 인사담당자가 쉽게 이해하고, 입사일 기준과 회계연도 기준의 차이를 명확하게 비교 분석할 수 있도록 돕기 위해 무료로 제작된 공익형 노동법률 유틸리티 포털입니다.</p>
+    <h4>기술 및 법률 자문</h4>
+    <p>근로기준법 제60조·제61조, 대법원 2021다227098 판결문 및 고용노동부 최신 행정해석을 지속적으로 모니터링하여 계산 엔진에 즉시 반영하고 있습니다.</p>
+  </div>
+</div>
+
+<!-- ─── 스크립트: 계산 로직 & UI 인터랙션 ─── -->
+<script>
+/* ─── 동적 연도 자동 산출 엔진 (시간 경과에 따라 자동으로 최신 연도 반영) ─── */
+const CURRENT_YEAR = new Date().getFullYear();
+const NEXT_YEAR = CURRENT_YEAR + 1;
+
+function applyDynamicYears() {
+  // 1. 모든 .auto-year 및 .dyn-year-current 클래스 요소 텍스트 동적 갱신
+  document.querySelectorAll('.auto-year, .dyn-year-current').forEach(el => {
+    el.textContent = CURRENT_YEAR;
+  });
+  document.querySelectorAll('.auto-year-next').forEach(el => {
+    el.textContent = NEXT_YEAR;
+  });
+
+  // 2. 브라우저 document.title 동적 갱신
+  if (document.title) {
+    document.title = document.title.replace(/202[0-9]|203[0-9]/g, CURRENT_YEAR);
+  }
+
+  // 3. 메타태그 동적 갱신 (구글, 네이버, 토스 검색 및 SNS 공유 최적화)
+  const metaSelectors = [
+    'meta[name="description"]',
+    'meta[name="keywords"]',
+    'meta[property="og:title"]',
+    'meta[property="og:description"]',
+    'meta[name="twitter:title"]',
+    'meta[name="twitter:description"]'
+  ];
+  metaSelectors.forEach(selector => {
+    const el = document.querySelector(selector);
+    if (el) {
+      const content = el.getAttribute('content');
+      if (content) {
+        el.setAttribute('content', content.replace(/202[0-9]|203[0-9]/g, CURRENT_YEAR));
+      }
+    }
+  });
+
+  // 4. JSON-LD 구조화 데이터 동적 갱신
+  document.querySelectorAll('script[type="application/ld+json"]').forEach(scriptEl => {
+    try {
+      scriptEl.textContent = scriptEl.textContent.replace(/202[0-9]|203[0-9]/g, CURRENT_YEAR);
+    } catch (e) {}
+  });
+}
+
+// 스크립트 로드 시 즉시 1차 적용
+applyDynamicYears();
+
+/* ─── 초기 날짜 기본값 세팅 ─── */
+document.addEventListener('DOMContentLoaded', function() {
+  applyDynamicYears();
+  initDateInputs();
+  initWelcomeModal();
+  try {
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  } catch (e) {}
+});
+
+function initDateInputs() {
+  const today = new Date();
+  const todayStr = formatDate(today);
+  
+  // 기본 퇴직일: 오늘
+  document.getElementById('retire-date').value = todayStr;
+  
+  // 기본 입사일: 2년 전 오늘
+  const defaultHire = new Date(today);
+  defaultHire.setFullYear(defaultHire.getFullYear() - 2);
+  document.getElementById('hire-date').value = formatDate(defaultHire);
+}
+
+function formatDate(d) {
+  const year = d.getFullYear();
+  const month = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+/* ─── 퀵 셀렉트 버튼 함수들 ─── */
+function setHireDateYearsAgo(years) {
+  const d = new Date();
+  d.setFullYear(d.getFullYear() - years);
+  document.getElementById('hire-date').value = formatDate(d);
+}
+
+function setHireDateThisJan1() {
+  const d = new Date();
+  document.getElementById('hire-date').value = `${d.getFullYear()}-01-01`;
+}
+
+function setRetireDateToday() {
+  document.getElementById('retire-date').value = formatDate(new Date());
+}
+
+function setRetireDateMonthEnd() {
+  const d = new Date();
+  const lastDay = new Date(d.getFullYear(), d.getMonth() + 1, 0);
+  document.getElementById('retire-date').value = formatDate(lastDay);
+}
+
+function setRetireDateYearEnd() {
+  const d = new Date();
+  document.getElementById('retire-date').value = `${d.getFullYear()}-12-31`;
+}
+
+function setRetireAnniversary(years) {
+  const hireVal = document.getElementById('hire-date').value;
+  if (!hireVal) return;
+  const d = new Date(hireVal);
+  d.setFullYear(d.getFullYear() + years);
+  // 대법원 판례 기준 1일 초과 근무
+  d.setDate(d.getDate() + 1);
+  document.getElementById('retire-date').value = formatDate(d);
+}
+
+function setSalary(val) {
+  document.getElementById('salary-amount').value = val.toLocaleString();
+}
+
+function setUsedDays(days) {
+  document.getElementById('used-leave-days').value = days;
+}
+
+function formatCurrencyInput(input) {
+  let val = input.value.replace(/[^0-9]/g, '');
+  if (val === '') {
+    input.value = '';
+    return;
+  }
+  input.value = parseInt(val, 10).toLocaleString();
+}
+
+function handleCompanySizeChange() {
+  const is5Under = document.getElementById('size-5under').checked;
+  if (is5Under) {
+    alert('※ 상시 근로자 5인 미만 사업장은 근로기준법 제11조에 따라 연차유급휴가(제60조) 규정이 법적으로 적용되지 않습니다. 단, 회사 자체 취업규칙이나 근로계약서에 연차를 부여하기로 약정한 경우에는 본 계산기를 그대로 활용하실 수 있습니다.');
+  }
+}
+
+/* ─── 날짜 계산 유틸리티 ─── */
+function addMonths(date, months) {
+  const result = new Date(date);
+  const curDay = result.getDate();
+  result.setMonth(result.getMonth() + months);
+  if (result.getDate() !== curDay) {
+    result.setDate(0);
+  }
+  return result;
+}
+
+function getDaysBetween(start, end) {
+  const oneDay = 1000 * 60 * 60 * 24;
+  return Math.round((end - start) / oneDay);
+}
+
+function isLeapYear(year) {
+  return (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0);
+}
+
+/* ─── 핵심 연차 계산 알고리즘 ─── */
+function runAnnualLeaveCalc() {
+  const hireStr = document.getElementById('hire-date').value;
+  const retireStr = document.getElementById('retire-date').value;
+  const fiscalMD = document.getElementById('fiscal-date-type').value;
+  const roundingMode = document.getElementById('rounding-mode').value;
+  const dailyHours = parseFloat(document.getElementById('daily-hours').value) || 8;
+  const salaryRaw = document.getElementById('salary-amount').value.replace(/,/g, '');
+  const monthlySalary = parseFloat(salaryRaw) || 0;
+  const usedDays = parseFloat(document.getElementById('used-leave-days').value) || 0;
+
+  if (!hireStr || !retireStr) {
+    alert('입사일자와 퇴사(기준)일자를 모두 선택해주세요.');
+    return;
+  }
+
+  const hireDate = new Date(hireStr + 'T00:00:00');
+  const retireDate = new Date(retireStr + 'T00:00:00');
+
+  if (retireDate <= hireDate) {
+    alert('퇴사(기준)일자는 입사일자보다 이후여야 합니다.');
+    return;
+  }
+
+  const totalEmployedDays = getDaysBetween(hireDate, retireDate);
+  const yearsEmployed = Math.floor(totalEmployedDays / 365);
+  const remainingDays = totalEmployedDays % 365;
+  const monthsEmployed = Math.floor(remainingDays / 30);
+
+  /* ──────────────────────────────────────────────────────────
+     A. 입사일 기준 (근로기준법 제60조 법정 원칙)
+     ────────────────────────────────────────────────────────── */
+  let hireLeaveList = [];
+  let monthlyLeaveList = [];
+  let hireTotalDays = 0;
+
+  // 1. 1년 미만 매월 개근 연차 (최대 11일, 근로기준법 제60조 제2항)
+  for (let m = 1; m <= 11; m++) {
+    const occurDate = addMonths(hireDate, m);
+    // 입사 1년 미만 월차 유효기한: 입사일로부터 1년이 되는 날 (2020년 개정법)
+    const expireDate = new Date(hireDate);
+    expireDate.setFullYear(expireDate.getFullYear() + 1);
+
+    if (retireDate >= occurDate) {
+      const prevOccur = addMonths(hireDate, m - 1);
+      monthlyLeaveList.push({
+        num: m,
+        period: `${formatDate(prevOccur)} ~ ${formatDate(new Date(occurDate.getTime() - 86400000))}`,
+        occurDate: formatDate(occurDate),
+        days: 1,
+        expireDate: formatDate(expireDate),
+        lawCite: '근로기준법 제60조 제2항'
+      });
+      hireTotalDays += 1;
+    }
+  }
+
+  if (monthlyLeaveList.length > 0) {
+    hireLeaveList.push({
+      type: 'monthly-group',
+      title: '입사 1년 미만 매월 개근 연차 (월차)',
+      occurDate: `입사 후 매월 응당일`,
+      days: monthlyLeaveList.length,
+      expireDate: `${formatDate(addMonths(hireDate, 12))}`,
+      note: `1개월 개근 시 1일씩 총 ${monthlyLeaveList.length}일 발생 (최대 11일 한도)`
+    });
+  }
+
+  // 2. 만 1년 이상 연차 (대법원 2021다227098: 366일 이상 재직 시 1년차 발생)
+  let k = 1;
+  while (true) {
+    const anniversary = new Date(hireDate);
+    anniversary.setFullYear(anniversary.getFullYear() + k);
+    
+    // 만 k년 근로 완료 후 그 다음 날에도 재직 상태여야 연차 발생
+    if (retireDate > anniversary) {
+      const grantDays = Math.min(25, 15 + Math.floor((k - 1) / 2));
+      const expDate = new Date(anniversary);
+      expDate.setFullYear(expDate.getFullYear() + 1);
+
+      hireLeaveList.push({
+        type: 'yearly',
+        title: `만 ${k}년 근무 만료 (${k + 1}년차 연차)`,
+        occurDate: formatDate(anniversary),
+        days: grantDays,
+        expireDate: formatDate(expDate),
+        note: k === 1 ? '1년간 80% 이상 출근 기본 15일 부여' : (grantDays > 15 ? `최초 1년 초과 매 2년 1일 가산 (+${grantDays - 15}일, 총 ${grantDays}일)` : '15일 기본 부여')
+      });
+      hireTotalDays += grantDays;
+      k++;
+    } else {
+      break;
+    }
+  }
+
+  /* ──────────────────────────────────────────────────────────
+     B. 회계연도 기준 (통상 1월 1일 일괄 관리 기준)
+     ────────────────────────────────────────────────────────── */
+  let fiscalLeaveList = [];
+  let fiscalTotalDays = 0;
+
+  // 1. 회계연도 기준 1년 미만 월차 (법정 최대 11일 보장)
+  // 노동부 행정해석에 따라 회계연도 기준 사업장이라도 입사 1년 미만에는 월 최대 11일이 독립적으로 발생함
+  const fiscalMonthlyDays = monthlyLeaveList.length;
+  fiscalTotalDays += fiscalMonthlyDays;
+
+  if (fiscalMonthlyDays > 0) {
+    fiscalLeaveList.push({
+      yearName: '입사 첫해 (1년 미만)',
+      grantDate: '입사 후 매월 응당일',
+      days: fiscalMonthlyDays,
+      expireDate: formatDate(addMonths(hireDate, 12)),
+      formula: `1년 미만 법정 월차 ${fiscalMonthlyDays}일 보장 부여 (최대 11일)`
+    });
+  }
+
+  // 2. 첫 번째 회계연도 도래일 (입사 익년 1월 1일) 비례 연차
+  const hireYear = hireDate.getFullYear();
+  const firstFiscalDate = new Date(`${hireYear + 1}-${fiscalMD}T00:00:00`);
+
+  if (retireDate >= firstFiscalDate) {
+    // 입사일부터 그해 12월 31일까지의 근무일수
+    const yearEnd = new Date(`${hireYear}-12-31T00:00:00`);
+    const workedDaysInFirstYear = getDaysBetween(hireDate, yearEnd) + 1;
+    const daysInHireYear = isLeapYear(hireYear) ? 366 : 365;
+
+    let prorated = 15 * (workedDaysInFirstYear / daysInHireYear);
+    let finalProrated = prorated;
+
+    if (roundingMode === 'ceil') {
+      finalProrated = Math.ceil(prorated * 10) / 10;
+      // 정수 올림을 원할 경우: Math.ceil(prorated)
+      if (Math.ceil(prorated) - prorated < 0.999) {
+        finalProrated = Math.ceil(prorated);
+      }
+    } else if (roundingMode === 'round') {
+      finalProrated = Math.round(prorated);
+    } else {
+      finalProrated = Math.round(prorated * 10) / 10;
+    }
+
+    const firstFiscalExp = new Date(firstFiscalDate);
+    firstFiscalExp.setFullYear(firstFiscalExp.getFullYear() + 1);
+
+    fiscalLeaveList.push({
+      yearName: `${hireYear + 1}년 회계연도`,
+      grantDate: formatDate(firstFiscalDate),
+      days: finalProrated,
+      expireDate: formatDate(firstFiscalExp),
+      formula: `전년도 근무 비례: 15일 × (${workedDaysInFirstYear}일 / ${daysInHireYear}일) = ${finalProrated}일`
+    });
+    fiscalTotalDays += finalProrated;
+
+    // 3. 2년차 이후 회계연도
+    let fYear = hireYear + 2;
+    let fiscalYearCount = 2; // 두 번째 회계연도(만 1년 근무 달성)
+    
+    while (true) {
+      const curFiscalDate = new Date(`${fYear}-${fiscalMD}T00:00:00`);
+      if (retireDate >= curFiscalDate) {
+        // 회계연도 기준 가산일수 산정 (노동부 행정해석: 회계연도 기준 3년차부터 1일 가산)
+        let fGrant = 15;
+        if (fiscalYearCount >= 3) {
+          fGrant = Math.min(25, 15 + Math.floor((fiscalYearCount - 2) / 2));
+        }
+
+        const curExp = new Date(curFiscalDate);
+        curExp.setFullYear(curExp.getFullYear() + 1);
+
+        fiscalLeaveList.push({
+          yearName: `${fYear}년 회계연도`,
+          grantDate: formatDate(curFiscalDate),
+          days: fGrant,
+          expireDate: formatDate(curExp),
+          formula: fiscalYearCount === 2 ? '만 1년 재직 달성 기본 15일' : `회계 근속 ${fiscalYearCount}년차 부여: ${fGrant}일 (가산 +${fGrant - 15}일)`
+        });
+        fiscalTotalDays += fGrant;
+        fYear++;
+        fiscalYearCount++;
+      } else {
+        break;
+      }
+    }
+  }
+
+  // 소수점 1자리 통일 포맷
+  hireTotalDays = Math.round(hireTotalDays * 10) / 10;
+  fiscalTotalDays = Math.round(fiscalTotalDays * 10) / 10;
+  const diffDays = Math.round((hireTotalDays - fiscalTotalDays) * 10) / 10;
+
+  /* ──────────────────────────────────────────────────────────
+     C. 통상임금 및 연차수당 계산
+     ────────────────────────────────────────────────────────── */
+  // 주 40시간 통상 근로자: 월 209시간
+  // 단시간 근로자 대응: (dailyHours * 5 + dailyHours) * (365 / 7 / 12)
+  const weeklyHours = dailyHours * 5;
+  const monthlyWorkHours = Math.round((weeklyHours + (weeklyHours / 5)) * (365 / 7 / 12) * 10) / 10 || 209;
+  const hourlyWage = Math.round(monthlySalary / monthlyWorkHours);
+  const dailyWage = Math.round(hourlyWage * dailyHours);
+
+  // 미사용 연차일수
+  const unusedHireDays = Math.max(0, hireTotalDays - usedDays);
+  const totalLeavePay = Math.round(unusedHireDays * dailyWage);
+  const diffLeavePay = Math.round(Math.max(0, diffDays) * dailyWage);
+
+  /* ──────────────────────────────────────────────────────────
+     D. 결과 렌더링 & KPI 업데이트
+     ────────────────────────────────────────────────────────── */
+  renderKPIs(hireTotalDays, fiscalTotalDays, diffDays, totalLeavePay, dailyWage, unusedHireDays);
+  renderSettlementAlert(diffDays, diffLeavePay, hireTotalDays, fiscalTotalDays);
+  renderComparisonBars(hireTotalDays, fiscalTotalDays, totalEmployedDays, yearsEmployed, monthsEmployed);
+  renderTables(hireLeaveList, fiscalLeaveList, monthlyLeaveList, monthlySalary, monthlyWorkHours, hourlyWage, dailyWage, unusedHireDays, totalLeavePay, diffDays, diffLeavePay);
+
+  // 결과 화면 표시 및 스크롤
+  const resultsSec = document.getElementById('results-section');
+  resultsSec.style.display = 'block';
+  resultsSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ─── 1. KPI 카드 업데이트 ─── */
+function renderKPIs(hireTotal, fiscalTotal, diff, leavePay, dailyWage, unusedDays) {
+  document.getElementById('kpi-hire-total').innerHTML = `${hireTotal}<small>일</small>`;
+  document.getElementById('kpi-fiscal-total').innerHTML = `${fiscalTotal}<small>일</small>`;
+
+  const diffEl = document.getElementById('kpi-diff-days');
+  const diffBadge = document.getElementById('kpi-diff-badge');
+  const diffSub = document.getElementById('kpi-diff-sub');
+
+  if (diff > 0) {
+    diffEl.innerHTML = `+${diff}<small>일</small>`;
+    diffEl.style.color = '#e11d48';
+    diffBadge.className = 'kpi-badge badge-red';
+    diffBadge.innerText = '추가 지급 대상';
+    diffSub.innerText = `입사일 기준이 ${diff}일 더 많으므로 수당 추가 정산`;
+  } else if (diff < 0) {
+    diffEl.innerHTML = `${diff}<small>일</small>`;
+    diffEl.style.color = '#059669';
+    diffBadge.className = 'kpi-badge badge-emerald';
+    diffBadge.innerText = '근로자 유리';
+    diffSub.innerText = `회계연도 기준이 ${Math.abs(diff)}일 더 많음 (환수 불가 원칙)`;
+  } else {
+    diffEl.innerHTML = `0<small>일</small>`;
+    diffEl.style.color = '#2563eb';
+    diffBadge.className = 'kpi-badge badge-sky';
+    diffBadge.innerText = '완벽 일치';
+    diffSub.innerText = '입사일 기준과 회계연도 기준 총 일수 동일';
+  }
+
+  document.getElementById('kpi-leave-allowance').innerHTML = `${leavePay.toLocaleString()}<small>원</small>`;
+  document.getElementById('kpi-wage-detail').innerText = `1일 통상임금: ${dailyWage.toLocaleString()}원 (미사용 ${unusedDays}일분)`;
+}
+
+/* ─── 2. 퇴직 시 정산 알림 배너 렌더링 ─── */
+function renderSettlementAlert(diff, diffPay, hireTotal, fiscalTotal) {
+  const box = document.getElementById('settlement-alert-box');
+  const icon = document.getElementById('settlement-icon');
+  const headline = document.getElementById('settlement-headline');
+  const desc = document.getElementById('settlement-desc');
+
+  if (diff > 0) {
+    box.className = 'settlement-alert-box alert-red';
+    icon.innerText = '⚠️';
+    headline.innerText = `[필독] 퇴직 시 입사일 기준 재정산으로 +${diff}일분 연차수당 추가 지급 의무 발생!`;
+    desc.innerHTML = `근로기준법 강행규정 및 고용노동부 행정해석에 따라, 회사가 회계연도 기준(${fiscalTotal}일)을 적용해왔더라도 퇴직 시에는 법정 입사일 기준(${hireTotal}일)으로 재산정해야 합니다. <strong>부족한 ${diff}일분(약 ${diffPay.toLocaleString()}원)의 미사용 연차수당을 퇴직일로부터 14일 이내에 반드시 추가 지급</strong>해야 하며, 미지급 시 근로기준법 제36조(금품청산) 위반에 해당합니다.`;
+  } else if (diff < 0) {
+    box.className = 'settlement-alert-box alert-green';
+    icon.innerText = '🎉';
+    headline.innerText = `회계연도 기준이 입사일 기준보다 +${Math.abs(diff)}일 더 많아 근로자에게 유리합니다!`;
+    desc.innerHTML = `회계연도 기준(${fiscalTotal}일)이 법정 입사일 기준(${hireTotal}일)보다 ${Math.abs(diff)}일 더 많이 부여되었습니다. 고용노동부 행정해석상 취업규칙 등에 '퇴직 시 초과 지급분 환수' 규정이 사전에 명시되어 있지 않은 한, <strong>회사가 이미 부여한 연차를 일방적으로 환수하거나 급여에서 공제할 수 없습니다.</strong>`;
+  } else {
+    box.className = 'settlement-alert-box alert-blue';
+    icon.innerText = '✅';
+    headline.innerText = `입사일 기준과 회계연도 기준 총 연차일수(${hireTotal}일)가 정확히 일치합니다.`;
+    desc.innerHTML = `입사일 기준 총 발생일수와 회계연도 기준 총 발생일수가 동일하여 퇴직 시 연차일수 차이에 따른 추가 정산이나 공제 이슈가 발생하지 않습니다. 기사용한 일수를 제외한 잔여 연차에 대해서만 수당을 정산하시면 됩니다.`;
+  }
+}
+
+/* ─── 3. 비교 진행률 바 렌더링 ─── */
+function renderComparisonBars(hireTotal, fiscalTotal, totalDays, years, months) {
+  document.getElementById('comp-total-period').innerText = `총 재직기간: ${totalDays.toLocaleString()}일 (약 ${years}년 ${months}개월)`;
+  document.getElementById('bar-hire-num').innerText = `${hireTotal}일`;
+  document.getElementById('bar-fiscal-num').innerText = `${fiscalTotal}일`;
+
+  const maxVal = Math.max(hireTotal, fiscalTotal, 1);
+  const hirePercent = Math.min(100, Math.round((hireTotal / maxVal) * 100));
+  const fiscalPercent = Math.min(100, Math.round((fiscalTotal / maxVal) * 100));
+
+  document.getElementById('bar-fill-hire').style.width = `${hirePercent}%`;
+  document.getElementById('bar-fill-fiscal').style.width = `${fiscalPercent}%`;
+}
+
+/* ─── 4. 테이블 렌더링 ─── */
+function renderTables(hireList, fiscalList, monthlyList, monthlySalary, monthlyHours, hourlyWage, dailyWage, unusedDays, totalLeavePay, diffDays, diffLeavePay) {
+  // 입사일 테이블
+  const hireBody = document.getElementById('table-hire-body');
+  hireBody.innerHTML = hireList.map(item => `
+    <tr>
+      <td><strong>${item.title}</strong></td>
+      <td class="num-font">${item.occurDate}</td>
+      <td class="num-font"><span class="table-tag tag-yearly">+${item.days}일</span></td>
+      <td class="num-font">${item.expireDate}</td>
+      <td><span style="font-size:12.5px;color:var(--text-sub);">${item.note}</span></td>
+    </tr>
+  `).join('');
+
+  // 회계연도 테이블
+  const fiscalBody = document.getElementById('table-fiscal-body');
+  fiscalBody.innerHTML = fiscalList.map(item => `
+    <tr>
+      <td><strong>${item.yearName}</strong></td>
+      <td class="num-font">${item.grantDate}</td>
+      <td class="num-font"><span class="table-tag tag-prorated">+${item.days}일</span></td>
+      <td class="num-font">${item.expireDate}</td>
+      <td><span style="font-size:12.5px;color:var(--text-sub);">${item.formula}</span></td>
+    </tr>
+  `).join('');
+
+  // 1년 미만 월차 테이블
+  const monthlyBody = document.getElementById('table-monthly-body');
+  if (monthlyList.length === 0) {
+    monthlyBody.innerHTML = `<tr><td colspan="6" style="text-align:center;padding:24px;color:var(--text-muted);">1년 미만 근무 내역이 없거나 개근 요건이 산정되지 않았습니다.</td></tr>`;
+  } else {
+    monthlyBody.innerHTML = monthlyList.map(item => `
+      <tr>
+        <td><strong>${item.num}회차</strong></td>
+        <td class="num-font">${item.period}</td>
+        <td class="num-font">${item.occurDate}</td>
+        <td class="num-font"><span class="table-tag tag-monthly">+${item.days}일</span></td>
+        <td class="num-font">${item.expireDate}</td>
+        <td><span style="font-size:12px;color:var(--text-muted);">${item.lawCite}</span></td>
+      </tr>
+    `).join('');
+  }
+
+  // 연차수당 산정 내역서 테이블
+  const wageBody = document.getElementById('table-wage-body');
+  wageBody.innerHTML = `
+    <tr>
+      <td><strong>월 통상임금</strong></td>
+      <td>기본급 + 고정 식대 + 직책 등 고정수당</td>
+      <td class="num-font"><strong>${monthlySalary.toLocaleString()}원</strong></td>
+      <td>통상임금에 산입되는 월 기준 금액</td>
+    </tr>
+    <tr>
+      <td><strong>월 소정근로시간</strong></td>
+      <td>(주 소정근로시간 + 주휴시간) × (365/7/12)</td>
+      <td class="num-font"><strong>${monthlyHours}시간</strong></td>
+      <td>주 40시간 근로자 표준 209시간 적용</td>
+    </tr>
+    <tr>
+      <td><strong>시간급 통상임금</strong></td>
+      <td>월 통상임금 ÷ 월 소정근로시간</td>
+      <td class="num-font"><strong>${hourlyWage.toLocaleString()}원 / 시간</strong></td>
+      <td>1시간당 인정되는 통상시급</td>
+    </tr>
+    <tr>
+      <td><strong>1일 통상임금</strong></td>
+      <td>시간급 통상임금 × 1일 소정시간(8시간)</td>
+      <td class="num-font"><strong style="color:var(--primary-indigo);">${dailyWage.toLocaleString()}원 / 일</strong></td>
+      <td>연차 1일 미사용 시 보상받는 기준 금액</td>
+    </tr>
+    <tr>
+      <td><strong>미사용 연차일수</strong></td>
+      <td>입사일 기준 발생일수 - 기사용 일수</td>
+      <td class="num-font"><strong style="color:#e11d48;">${unusedDays}일</strong></td>
+      <td>실제 정산 대상 잔여 연차일수</td>
+    </tr>
+    <tr style="background:#f8fafc;">
+      <td><strong>최종 예상 연차수당</strong></td>
+      <td>미사용 연차일수 × 1일 통상임금</td>
+      <td class="num-font"><strong style="font-size:16px;color:#059669;">${totalLeavePay.toLocaleString()}원</strong></td>
+      <td>퇴직 시 또는 연차 소멸 시 청구 가능한 법정 수당</td>
+    </tr>
+    ${diffDays > 0 ? `
+    <tr style="background:#fff1f2;">
+      <td><strong>퇴직 시 추가 정산액</strong></td>
+      <td>입사일 차액(${diffDays}일) × 1일 통상임금</td>
+      <td class="num-font"><strong style="font-size:16px;color:#e11d48;">+${diffLeavePay.toLocaleString()}원</strong></td>
+      <td>회계연도 기준 미지급분 법적 추가 보상액</td>
+    </tr>
+    ` : ''}
+  `;
+}
+
+/* ─── 테이블 탭 전환 ─── */
+function switchTableTab(tabId) {
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
+
+  const btnMap = {
+    'tab-hire': 'btn-tab-hire',
+    'tab-fiscal': 'btn-tab-fiscal',
+    'tab-monthly': 'btn-tab-monthly',
+    'tab-wage': 'btn-tab-wage'
+  };
+
+  if (btnMap[tabId]) {
+    document.getElementById(btnMap[tabId]).classList.add('active');
+  }
+  document.getElementById(tabId).classList.add('active');
+}
+
+/* ─── FAQ 아코디언 토글 ─── */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) {
+    item.classList.add('open');
+  }
+}
+
+/* ─── 결과 요약 복사 ─── */
+function copyResultSummary() {
+  const hire = document.getElementById('kpi-hire-total').innerText;
+  const fiscal = document.getElementById('kpi-fiscal-total').innerText;
+  const diff = document.getElementById('kpi-diff-days').innerText;
+  const pay = document.getElementById('kpi-leave-allowance').innerText;
+  const headline = document.getElementById('settlement-headline').innerText;
+
+  const text = `[${CURRENT_YEAR} 연차 발생일수 & 수당 계산기 결과 요약]
+- 입사일 기준 총 연차: ${hire}
+- 회계연도 기준 총 연차: ${fiscal}
+- 퇴직 시 정산 차이: ${diff}
+- 예상 미사용 연차수당: ${pay}
+- 정산 판정: ${headline}
+
+🔗 무료 계산기 바로가기: ${window.location.href}`;
+
+  navigator.clipboard.writeText(text).then(() => {
+    alert('계산 결과 요약이 클립보드에 복사되었습니다! 카카오톡이나 메모장에 붙여넣기 하세요.');
+  }).catch(() => {
+    alert('복사 권한이 제한되어 수동으로 복사해주세요.');
+  });
+}
+
+function shareCalculator() {
+  if (navigator.share) {
+    navigator.share({
+      title: `${CURRENT_YEAR} 연차 발생일수 & 연차수당 계산기`,
+      text: '입사일 vs 회계연도 연차 비교 및 퇴직 시 추가 정산액 무료 계산',
+      url: window.location.href
+    }).catch(() => {});
+  } else {
+    navigator.clipboard.writeText(window.location.href).then(() => {
+      alert('계산기 URL 링크가 복사되었습니다!');
+    });
+  }
+}
+
+function resetCalculator() {
+  document.getElementById('annual-leave-form').reset();
+  initDateInputs();
+  document.getElementById('salary-amount').value = '3,200,000';
+  document.getElementById('used-leave-days').value = '0';
+  document.getElementById('results-section').style.display = 'none';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ─── 접속 시 환영 모달 전면 광고창 로직 ─── */
+function initWelcomeModal() {
+  const hideDate = localStorage.getItem('hide_welcome_modal_annual_leave');
+  const todayStr = formatDate(new Date());
+
+  if (hideDate !== todayStr) {
+    // 0.4초 딜레이 후 노출
+    setTimeout(() => {
+      document.getElementById('welcome-ad-modal').style.display = 'flex';
+    }, 400);
+  }
+}
+
+function closeWelcomeModal() {
+  const isChecked = document.getElementById('welcome-today-hide').checked;
+  if (isChecked) {
+    localStorage.setItem('hide_welcome_modal_annual_leave', formatDate(new Date()));
+  }
+  document.getElementById('welcome-ad-modal').style.display = 'none';
+}
+
+function closeMobileAnchorAd() {
+  document.getElementById('mobile-anchor-ad').style.display = 'none';
+}
+
+/* ─── 정책 모달 열기/닫기 ─── */
+function openPolicyModal(modalId) {
+  document.getElementById(modalId).classList.add('open');
+}
+
+function closePolicyModal(modalId) {
+  document.getElementById(modalId).classList.remove('open');
+}
+</script>
+
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

@@ -1,0 +1,3277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>배당금 계산기 2026/2027 - 주식 배당수익률·세후 실수령액 정밀 계산기 | 미국주식 15%·국내 15.4%·금융소득종합과세·월배당 복리 시뮬레이터</title>
+
+<!-- SEO 최적화 메타태그 (구글, 네이버 서치어드바이저, 토스 인앱 브라우저 검색 최적화) -->
+<meta name="description" content="국내주식 배당소득세(15.4%), 미국주식 배당세(15.0%), 금융소득종합과세(2,000만 원), ISA 계좌 비과세 혜택을 완벽 반영한 배당금 및 배당수익률 정밀 계산기. 월배당, 분기배당, 연배당 세후 실수령액, 목표 배당금 역산, DRIP 배당 재투자 복리 시뮬레이션 무료 제공.">
+<meta name="keywords" content="배당금 계산기, 배당수익률 계산기, 배당 세후 실수령액, 미국주식 배당 세금, 국내주식 배당소득세, 배당소득세 15.4%, 미국주식 배당세 15%, 금융소득종합과세 2000만원, 월배당 계산기, SCHD 배당금, JEPI 배당금, 맥쿼리인프라 배당금, 삼성전자 배당금, 배당락일, ISA 배당금 비과세, 배당금 재투자 계산기, 은퇴 배당금 계산기">
+<meta name="author" content="글로벌 배당 금융 세무 리서치">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/dividend-calculator">
+
+<!-- Open Graph (카카오톡, 네이버 블로그/카페, 토스 인앱 브라우저 공유 최적화) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="배당금·배당수익률 세후 실수령액 계산 포털">
+<meta property="og:title" content="배당금 계산기 2026/2027 | 주식 배당수익률·세후 실수령액 정밀 계산">
+<meta property="og:description" content="내 주식 배당금 세후 실수령액은 얼마일까? 국내 15.4%·미국 15% 세금, 금융소득종합과세 2,000만원 경고, 월배당 재투자 복리 효과까지 무료 계산.">
+<meta property="og:url" content="https://yourtools.co.kr/dividend-calculator">
+<meta property="og:image" content="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="배당금 계산기 - 주식 배당수익률 & 세후 실수령액 정밀 계산">
+<meta name="twitter:description" content="국내주식 15.4% 및 미국주식 15.0% 원천징수 배당세, 금융소득종합과세, 목표 월 배당금 역산 시뮬레이터 제공.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80">
+
+<!-- 포털 검색엔진 소유권 확인 태그 슬롯 -->
+<meta name="naver-site-verification" content="naver_dividend_calc_verification_code">
+<meta name="google-site-verification" content="google_dividend_calc_verification_code">
+
+<!-- 구글 애드센스 공식 스크립트 슬롯 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- 구조화된 데이터 1: WebApplication Schema (구글 리치 검색 결과) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "배당금 및 주식 배당수익률 정밀 세후 실수령액 계산기",
+  "url": "https://yourtools.co.kr/dividend-calculator",
+  "description": "국내주식 배당소득세 15.4%, 미국주식 배당세 15.0%, 금융소득종합과세 2,000만 원 과세표준 기준, ISA 절세 혜택을 정밀 반영한 배당금 계산 및 DRIP 복리 재투자 시뮬레이터",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- 구조화된 데이터 2: FAQPage Schema (네이버/구글 검색창 지식스니펫 및 아코디언 노출로 상위노출 CTR 극대화) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "국내 주식과 미국 주식의 배당소득세 원천징수 세율은 어떻게 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "국내 상장 주식의 배당금은 소득세 14%와 지방소득세 1.4%가 합산되어 총 15.4%가 원천징수된 후 증권 계좌로 입금됩니다. 반면 미국 주식은 한미 조세조약에 따라 미국 현지에서 15.0%가 원천징수되며, 국내 기본 원천징수세율(14%)보다 높아 국내에서 추가로 징수되지 않고 15.0% 원천징수로 종결됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연간 배당금이 2,000만 원을 초과하면 어떤 세금 문제가 발생하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연간 수령한 이자소득과 배당소득의 합계(금융소득)가 2,000만 원을 초과할 경우 금융소득종합과세 대상자가 됩니다. 2,000만 원까지는 15.4%로 원천징수 분리과세되지만, 2,000만 원을 초과하는 금액은 근로소득, 사업소득 등 다른 종합소득과 합산되어 6%~45%의 기본 누진세율이 적용되며, 건강보험료 피부양자 자격이 상실되어 지역가입자로 전환될 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "배당락일(Ex-dividend Date) 당일에 주식을 매수해도 배당금을 받을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 배당금을 받으려면 배당기준일(Record Date)에 주주명부에 등재되어 있어야 합니다. 국내 주식시장은 결제 주기가 T+2일이므로 배당기준일 2영업일 전(배당락일 전 거래일)까지 매수를 마쳐야 합니다. 배당락일 당일에 매수하면 배당금을 받을 권리가 없습니다. 단, 배당락일 당일에 매도하는 경우에는 배당금을 정상적으로 수령할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ISA(개인종합자산관리계좌)를 통해 배당주에 투자하면 어떤 혜택이 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ISA 계좌에서 국내 상장 주식이나 국내 상장 해외 ETF에 투자하면 연간 발생하는 순수익 중 일반형 기준 200만 원(서민형 400만 원)까지 배당소득세가 비과세(0%)됩니다. 비과세 한도를 초과하는 배당수익에 대해서도 15.4%가 아닌 9.9%의 분리과세 특례 세율이 적용되며, 금융소득종합과세 합산 대상에서도 제외됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "시가배당률과 취득원가 대비 배당수익률(Yield on Cost)의 차이는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "시가배당률은 '현재 주가' 대비 1주당 연간 배당금의 비율을 나타내며, 신규 진입 시 기대 수익률을 측정할 때 사용합니다. 반면 취득원가 대비 배당수익률(YOC)은 '투자자가 과거에 매수한 평균 매수가' 대비 현재 배당금의 비율로, 장기 보유하며 주당 배당금이 성장(배당성장주)했을 때 나의 실제 투자원금 대비 실질 현금흐름 수익률을 확인하는 핵심 지표입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "월배당 ETF(SCHD, JEPI 등)의 배당금 재투자(DRIP) 복리 효과는 어떻게 작용하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "매달 입금되는 배당금을 소비하지 않고 동일한 종목에 즉시 재투자(DRIP)하면, 늘어난 주식 수만큼 다음 달 배당금이 더 많이 발생하는 '배당의 복리 스노우볼' 효과가 발생합니다. 10년 이상 장기 투자 시 단순 주가 상승뿐만 아니라 기하급수적으로 증가하는 월 배당 현금흐름을 확보할 수 있습니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- 구조화된 데이터 3: HowTo Schema (배당금 계산 및 원천징수 확인 가이드) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "주식 배당금 및 세후 실수령액 산출 5단계 절차",
+  "description": "보유 주식의 1주당 배당금과 원천징수 세율을 기반으로 실제 계좌에 입금되는 세후 실수령액을 계산하는 단계별 방법",
+  "step": [
+    {"@type": "HowToStep", "name": "보유 주식수 및 주당 배당금(DPS) 확인", "text": "기업 공시 또는 증권사 MTS에서 보유 주식의 1주당 배당금과 배당지급 기준일을 확인합니다."},
+    {"@type": "HowToStep", "name": "투자 시장 및 과세 유형 선택", "text": "국내 주식(15.4%), 미국 주식(15.0%), 또는 ISA 계좌(비과세 및 9.9%) 중 해당하는 과세 유형을 선택합니다."},
+    {"@type": "HowToStep", "name": "세전 총 배당금 산정", "text": "보유 주식수와 주당 배당금을 곱하여 연간 또는 회차별 세전 배당금 총액을 산출합니다."},
+    {"@type": "HowToStep", "name": "배당소득세 원천징수 차감", "text": "세전 배당금에 해당 세율을 곱한 원천징수 세액을 계산하여 차감합니다."},
+    {"@type": "HowToStep", "name": "세후 실수령액 및 금융소득종합과세 여부 확인", "text": "통장에 최종 입금되는 세후 실수령액을 확인하고, 연간 금융소득 2,000만 원 초과 여부를 점검합니다."}
+  ]
+}
+</script>
+
+<!-- 웹폰트: Noto Sans KR -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ─── 디자인 시스템 CSS 변수 ─── */
+:root {
+  --primary-navy: #0f172a;
+  --primary-blue: #2563eb;
+  --primary-blue-dark: #1d4ed8;
+  --primary-blue-light: #3b82f6;
+  --primary-subtle: #eff6ff;
+  --accent-emerald: #059669;
+  --accent-emerald-dark: #047857;
+  --accent-emerald-bg: #ecfdf5;
+  --accent-red: #dc2626;
+  --accent-red-bg: #fef2f2;
+  --accent-amber: #d97706;
+  --accent-amber-bg: #fffbeb;
+  --accent-indigo: #4f46e5;
+  --accent-indigo-bg: #eef2ff;
+  --bg-slate: #f8fafc;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --border-focus: #3b82f6;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-light: #94a3b8;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.08), 0 2px 4px -1px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.08), 0 8px 10px -6px rgba(0,0,0,0.04);
+  --shadow-xl: 0 20px 30px -10px rgba(0,0,0,0.12);
+  --container-max: 1080px;
+}
+
+/* ─── 기본 리셋 및 글로벌 스타일 ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-main);
+  background-color: var(--bg-slate);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--text-main);
+}
+
+.num-font {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.3px;
+}
+
+/* ─── 상단 글로벌 네비게이션 ─── */
+.top-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.top-navbar-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-logo-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 18px;
+  box-shadow: 0 2px 6px rgba(16, 185, 129, 0.4);
+}
+
+.brand-title {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.brand-title span {
+  color: #34d399;
+}
+
+.brand-badge {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: #94a3b8;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: color 0.15s;
+  white-space: nowrap;
+}
+
+.nav-menu a:hover {
+  color: #34d399;
+}
+
+.nav-cta {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7 !important;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+}
+
+.nav-cta:hover {
+  background: rgba(16, 185, 129, 0.35);
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+}
+
+/* ─── 데스크톱 양쪽 스카이스크래퍼 광고 (좌/우 플로팅 배너) ─── */
+.skyscraper-ad-wrapper {
+  display: none;
+  position: fixed;
+  top: 85px;
+  width: 160px;
+  height: 600px;
+  z-index: 50;
+}
+
+@media (min-width: 1480px) {
+  .skyscraper-ad-wrapper {
+    display: block;
+  }
+  .skyscraper-ad-left {
+    left: calc(50% - (var(--container-max) / 2) - 180px);
+  }
+  .skyscraper-ad-right {
+    right: calc(50% - (var(--container-max) / 2) - 180px);
+  }
+}
+
+.skyscraper-inner {
+  width: 160px;
+  height: 600px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 4px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.skyscraper-inner .ad-tag {
+  font-size: 10px;
+  color: #94a3b8;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.skyscraper-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 540px;
+  background: linear-gradient(180deg, #f8fafc 0%, #ecfdf5 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 8px;
+  color: #64748b;
+}
+
+.skyscraper-placeholder .ad-icon {
+  font-size: 32px;
+  color: #059669;
+}
+
+.skyscraper-placeholder .ad-text-main {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.4;
+}
+
+.skyscraper-placeholder .ad-text-sub {
+  font-size: 11px;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.skyscraper-placeholder .ad-btn {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  background: #059669;
+  color: #ffffff;
+  border-radius: 4px;
+  text-decoration: none;
+  margin-top: 6px;
+}
+
+/* ─── 메인 히어로 헤더 ─── */
+header.hero-section {
+  background: linear-gradient(145deg, #09121d 0%, #06241b 45%, #064e3b 100%);
+  color: #ffffff;
+  padding: 46px 20px 56px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  header.hero-section {
+    padding: 30px 16px 42px;
+  }
+}
+
+header.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-inner {
+  max-width: 840px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  padding: 5px 14px;
+  border-radius: 30px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #6ee7b7;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: clamp(22px, 5.2vw, 36px);
+  font-weight: 900;
+  line-height: 1.35;
+  letter-spacing: -1px;
+  margin-bottom: 14px;
+  word-break: keep-all;
+}
+
+.hero-title .highlight {
+  background: linear-gradient(135deg, #34d399, #a7f3d0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+  font-size: clamp(14px, 2.8vw, 16px);
+  color: #cbd5e1;
+  line-height: 1.65;
+  max-width: 680px;
+  margin: 0 auto 20px;
+}
+
+.hero-badges-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hero-tag {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: #e2e8f0;
+}
+
+/* ─── 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── */
+.welcome-ad-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.welcome-ad-box {
+  background: #ffffff;
+  border-radius: var(--radius-xl);
+  max-width: 520px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 26px 22px;
+  box-shadow: var(--shadow-xl);
+  position: relative;
+  text-align: center;
+  animation: scaleUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes scaleUp {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.welcome-ad-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-size: 22px;
+  color: #94a3b8;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.15s;
+}
+
+.welcome-ad-close:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.welcome-icon-ring {
+  width: 52px;
+  height: 52px;
+  background: #ecfdf5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #059669;
+  font-size: 26px;
+  margin: 0 auto 12px;
+}
+
+.welcome-ad-box h3 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.welcome-ad-box p {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.welcome-ad-slot-frame {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 16px 12px;
+  margin-bottom: 18px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.welcome-ad-slot-frame .ad-tag {
+  font-size: 10px;
+  color: #94a3b8;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.welcome-ad-promo-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.welcome-ad-promo-inner .promo-icon {
+  font-size: 32px;
+}
+
+.welcome-ad-promo-inner .promo-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.welcome-ad-promo-inner .promo-sub {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.btn-welcome-confirm {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+  transition: all 0.15s;
+}
+
+.btn-welcome-confirm:hover {
+  transform: translateY(-1px);
+}
+
+.welcome-modal-footer-opts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.welcome-modal-footer-opts label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* ─── 인피드 & 배너 광고 공통 컨테이너 ─── */
+.ad-slot-container {
+  max-width: var(--container-max);
+  margin: 16px auto;
+  padding: 0 16px;
+  width: 100%;
+}
+
+.ad-banner-box {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ─── 모바일 전용 하단 고정 앵커 배너 (Mobile Sticky Bottom Ad) ─── */
+.mobile-sticky-ad {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.96);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  padding: 6px 12px;
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 768px) {
+  .mobile-sticky-ad {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.mobile-sticky-ad-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.mobile-sticky-ad-tag {
+  font-size: 9px;
+  color: #94a3b8;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.mobile-sticky-ad-close {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 2px 6px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.mobile-sticky-ad-content {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 6px 10px;
+  gap: 8px;
+}
+
+.mobile-sticky-ad-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.mobile-sticky-ad-info .icon {
+  font-size: 20px;
+}
+
+.mobile-sticky-ad-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+.mobile-sticky-ad-sub {
+  font-size: 10.5px;
+  color: #a7f3d0;
+}
+
+.mobile-sticky-ad-btn {
+  background: #059669;
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ─── 인아티클 & 카드 내부 네이티브 광고 ─── */
+.in-article-ad {
+  margin: 28px 0;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  text-align: center;
+}
+
+.in-card-ad {
+  margin: 18px 0 14px;
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.ad-banner-box .ad-tag {
+  display: block;
+  font-size: 10px;
+  color: #94a3b8;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.ad-banner-placeholder-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: linear-gradient(90deg, #ecfdf5 0%, #f0fdf4 100%);
+  border-radius: var(--radius-sm);
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ad-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+}
+
+.ad-banner-left .icon {
+  font-size: 26px;
+}
+
+.ad-banner-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #065f46;
+}
+
+.ad-banner-subtitle {
+  font-size: 12px;
+  color: #047857;
+}
+
+.ad-banner-btn {
+  background: #059669;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .ad-banner-placeholder-h {
+    flex-direction: column;
+    text-align: center;
+    padding: 12px;
+  }
+  .ad-banner-left {
+    flex-direction: column;
+    text-align: center;
+    gap: 6px;
+  }
+}
+
+/* ─── 메인 레이아웃 및 계산기 본문 ─── */
+main.main-content {
+  flex: 1;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+  width: 100%;
+}
+
+/* ─── 탭 네비게이션 ─── */
+.calc-tabs {
+  display: flex;
+  gap: 8px;
+  background: #e2e8f0;
+  padding: 6px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 24px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.calc-tab-btn {
+  flex: 1;
+  min-width: 130px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+  text-align: center;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.calc-tab-btn.active {
+  background: #ffffff;
+  color: var(--primary-navy);
+  box-shadow: var(--shadow-sm);
+}
+
+.calc-tab-btn:hover:not(.active) {
+  color: #0f172a;
+}
+
+/* ─── 카드 공통 스타일 ─── */
+.calculator-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 24px;
+}
+
+@media (max-width: 640px) {
+  .calculator-card {
+    padding: 20px 14px;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.card-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-title-icon {
+  width: 38px;
+  height: 38px;
+  background: #ecfdf5;
+  color: #059669;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.card-header-bar h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.card-header-bar p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ─── 폼 컨트롤 스타일 ─── */
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 768px) {
+  .form-grid-2, .form-grid-3 {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.form-label-tip {
+  font-size: 11.5px;
+  font-weight: normal;
+  color: var(--text-muted);
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-navy);
+  background: #ffffff;
+  transition: all 0.15s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.input-unit {
+  position: absolute;
+  right: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  pointer-events: none;
+}
+
+.form-helper {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* ─── 라디오 세그먼트 버튼 ─── */
+.segment-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 8px;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: var(--radius-md);
+}
+
+.segment-label {
+  cursor: pointer;
+  text-align: center;
+}
+
+.segment-label input[type="radio"] {
+  display: none;
+}
+
+.segment-pill {
+  display: block;
+  padding: 10px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+  border-radius: var(--radius-sm);
+  transition: all 0.15s;
+}
+
+.segment-label input[type="radio"]:checked + .segment-pill {
+  background: #ffffff;
+  color: #059669;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── 계산 실행 버튼 ─── */
+.btn-calc-main {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  transition: all 0.15s;
+}
+
+.btn-calc-main:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.45);
+}
+
+/* ─── 결과 출력 섹션 ─── */
+.results-card {
+  background: #ffffff;
+  border: 1.5px solid #a7f3d0;
+  border-radius: var(--radius-xl);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 24px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@media (max-width: 640px) {
+  .results-card {
+    padding: 20px 14px;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.results-header-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.results-header-banner h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #064e3b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.results-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-action-pill {
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  transition: all 0.15s;
+}
+
+.btn-action-pill:hover {
+  background: #e2e8f0;
+}
+
+/* 메인 하이라이트 배너 */
+.main-dividend-highlight {
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 60%, #047857 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(6, 78, 59, 0.2);
+}
+
+.md-label {
+  font-size: 13.5px;
+  color: #a7f3d0;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.md-amount-hero {
+  font-size: clamp(26px, 6vw, 40px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+.md-status-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+/* 4분할 지표 그리드 */
+.result-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+@media (max-width: 860px) {
+  .result-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.stat-cell {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  text-align: center;
+}
+
+.stat-cell .s-label {
+  font-size: 11.5px;
+  color: #64748b;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.stat-cell .s-value {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.stat-cell .s-value.green {
+  color: #059669;
+}
+
+.stat-cell .s-value.blue {
+  color: #2563eb;
+}
+
+.stat-cell .s-value.red {
+  color: #dc2626;
+}
+
+/* 금융소득종합과세 경고 박스 */
+.tax-alert-box {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+  font-size: 13px;
+  line-height: 1.5;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.tax-alert-box.safe {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.tax-alert-box.warning {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+.tax-alert-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* 세부 명세 테이블 */
+.breakdown-table-box {
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+
+.breakdown-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.breakdown-table tr {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.breakdown-table tr:last-child {
+  border-bottom: none;
+}
+
+.breakdown-table td {
+  padding: 12px 16px;
+  font-size: 13.5px;
+}
+
+.breakdown-table .row-title {
+  font-weight: 700;
+  color: #334155;
+}
+
+.breakdown-table .row-desc {
+  font-size: 11.5px;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+.breakdown-table .row-val {
+  text-align: right;
+  font-weight: 800;
+  font-size: 14.5px;
+  color: var(--primary-navy);
+  white-space: nowrap;
+}
+
+/* ─── 다종목 포트폴리오 스타일 ─── */
+.portfolio-stock-row {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr 1fr 1fr 36px;
+  gap: 8px;
+  align-items: center;
+  background: #f8fafc;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .portfolio-stock-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+}
+
+.btn-remove-stock {
+  color: #94a3b8;
+  font-size: 18px;
+  font-weight: bold;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.15s;
+}
+
+.btn-remove-stock:hover {
+  background: #fee2e2;
+  color: #ef4444;
+}
+
+.btn-add-stock {
+  padding: 10px 16px;
+  background: #f1f5f9;
+  border: 1px dashed #94a3b8;
+  border-radius: var(--radius-md);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #475569;
+  width: 100%;
+  margin-top: 8px;
+  transition: all 0.15s;
+}
+
+.btn-add-stock:hover {
+  background: #e2e8f0;
+  border-color: #64748b;
+}
+
+.portfolio-presets-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.preset-chip {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #eef2ff;
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+  cursor: pointer;
+}
+
+.preset-chip:hover {
+  background: #e0e7ff;
+}
+
+/* ─── 월별 배당 달력 미니 바 차트 ─── */
+.calendar-bar-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 6px;
+  margin-top: 14px;
+  background: #f8fafc;
+  padding: 16px 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid #e2e8f0;
+}
+
+.cal-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.cal-bar-wrapper {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.cal-bar {
+  width: 100%;
+  max-width: 22px;
+  background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+  min-height: 4px;
+}
+
+.cal-month {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.cal-amount {
+  font-size: 9.5px;
+  color: #0f172a;
+  font-weight: 700;
+  text-align: center;
+  word-break: break-all;
+}
+
+@media (max-width: 640px) {
+  .calendar-bar-grid {
+    grid-template-columns: repeat(6, 1fr);
+    row-gap: 16px;
+  }
+}
+
+/* ─── 고품질 SEO 지식 베이스 콘텐츠 섹션 ─── */
+.knowledge-section {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 36px 30px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 640px) {
+  .knowledge-section {
+    padding: 22px 16px;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.knowledge-section h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 12px;
+  border-left: 4px solid #059669;
+  padding-left: 12px;
+}
+
+.knowledge-section p {
+  font-size: 14.5px;
+  color: #334155;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.knowledge-section h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 24px 0 10px;
+}
+
+.knowledge-table-box {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0 24px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.knowledge-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 580px;
+}
+
+.knowledge-table th {
+  background: #f1f5f9;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e293b;
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.knowledge-table td {
+  padding: 12px 14px;
+  font-size: 13px;
+  color: #334155;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.knowledge-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ─── FAQ 아코디언 스타일 ─── */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #ffffff;
+  transition: all 0.2s;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 18px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.faq-question .arrow {
+  font-size: 12px;
+  color: #94a3b8;
+  transition: transform 0.2s;
+}
+
+.faq-item.open .faq-question .arrow {
+  transform: rotate(180deg);
+  color: #059669;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 18px 18px;
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.7;
+  border-top: 1px dashed #f1f5f9;
+  padding-top: 14px;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+/* ─── 푸터 스타일 ─── */
+footer.global-footer {
+  background: #0f172a;
+  color: #94a3b8;
+  padding: 44px 20px 60px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 18px;
+}
+
+.footer-links button, .footer-links a {
+  color: #cbd5e1;
+  font-weight: 600;
+  font-size: 13px;
+  transition: color 0.15s;
+}
+
+.footer-links button:hover, .footer-links a:hover {
+  color: #34d399;
+}
+
+.footer-disclaimer {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* ─── 약관 & 정책 모달 (구글 애드센스 정책 필수) ─── */
+.policy-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.policy-modal-overlay.open {
+  display: flex;
+}
+
+.policy-modal-content {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 600px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 28px 24px;
+  position: relative;
+  box-shadow: var(--shadow-xl);
+}
+
+.policy-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  font-size: 22px;
+  color: #94a3b8;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.policy-modal-content h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.policy-body {
+  font-size: 13px;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.policy-body h4 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 16px 0 6px;
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-finance">금융·투자</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">배당금 계산</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── 데스크톱 좌측 스카이스크래퍼 배너 광고 ─── -->
+
+
+<!-- ─── 데스크톱 우측 스카이스크래퍼 배너 광고 ─── -->
+
+
+<!-- ─── 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
+<div class="welcome-ad-overlay" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title" style="display:none;">
+  <div class="welcome-ad-box">
+    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="광고창 닫기">✕</button>
+    <div class="welcome-icon-ring">💵</div>
+    <h3 id="welcome-modal-title"><span class="auto-year-dual">2026/2027</span> 배당금·배당수익률 정밀 계산기</h3>
+    <p>국내 15.4%·미국 15.0% 배당세 및 금융소득종합과세(2,000만원) 법정 세율이 적용된 최신 금융 계산기입니다.</p>
+
+    <div class="welcome-ad-slot-frame">
+      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
+      
+      <div class="welcome-ad-promo-inner">
+        <div class="promo-icon">🏛️</div>
+        <div class="promo-title">ISA & 연금저축 배당소득세 비과세 혜택</div>
+        <div class="promo-sub">일반형 200만 원, 서민형 400만 원까지 세금 0원! 초과분 9.9% 분리과세 절세법 확인</div>
+      </div>
+    </div>
+
+    <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
+      계산기 바로 시작하기
+    </button>
+
+    <div class="welcome-modal-footer-opts">
+      <label>
+        <input type="checkbox" id="chk-hide-today">
+        <span>오늘 하루 보지 않기</span>
+      </label>
+      <button type="button" style="color:#64748b; font-size:12px;" onclick="closeWelcomeModal()">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 상단 글로벌 네비게이션 ─── -->
+<nav class="top-navbar" aria-label="상단 메뉴">
+  <div class="top-navbar-inner">
+    <a href="/dividend-calculator" class="brand-area">
+      <div class="brand-logo-icon">₩</div>
+      <div class="brand-title">배당마스터 <span>계산기</span></div>
+      <span class="brand-badge"><span class="auto-year-dual">2026/2027</span> 최신 세법</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="#tab-single" onclick="switchTab('single')">개별 배당 계산</a></li>
+      <li><a href="#tab-portfolio" onclick="switchTab('portfolio')">포트폴리오 배당 달력</a></li>
+      <li><a href="#tab-target" onclick="switchTab('target')">목표 배당금 역산</a></li>
+      <li><a href="#guide-section">배당 세법 가이드</a></li>
+      <li><a href="#faq-section">자주 묻는 질문</a></li>
+      <li><a href="/overseas-stock-tax" class="nav-cta">해외주식 양도세 계산기 ↗</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ─── 메인 히어로 헤더 ─── -->
+<header class="hero-section">
+  <div class="hero-inner">
+    <div class="hero-pill-badge">
+      <span>✨</span> <span class="auto-year">2026</span>년 배당소득세·금융소득종합과세 정밀 반영
+    </div>
+    <h1 class="hero-title">
+      배당금·배당수익률 및 <span class="highlight">세후 실수령액 정밀 계산기</span>
+    </h1>
+    <p class="hero-desc">
+      국내 주식(15.4%) 및 미국 주식(15.0%)의 배당소득세 원천징수, 연간 2,000만 원 금융소득종합과세 기준, 
+      ISA 절세 계좌 혜택, 월배당 재투자(DRIP) 복리 효과까지 1원 단위로 정확하게 산출합니다.
+    </p>
+    <div class="hero-badges-list">
+      <span class="hero-tag">✓ 국내주식 15.4%</span>
+      <span class="hero-tag">✓ 미국주식 15.0%</span>
+      <span class="hero-tag">✓ 금융소득종합과세 2,000만원 경고</span>
+      <span class="hero-tag">✓ 월/분기/반기/연배당 지원</span>
+      <span class="hero-tag">✓ 배당 재투자 복리 시뮬레이터</span>
+    </div>
+  </div>
+</header>
+
+<!-- ─── 상단 인피드 배너 광고 ─── -->
+
+
+<!-- ─── 메인 콘텐츠 영역 ─── -->
+<main class="main-content">
+
+  <!-- ─── 3대 계산 모드 탭 ─── -->
+  <div class="calc-tabs" role="tablist">
+    <button type="button" class="calc-tab-btn active" id="tab-btn-single" onclick="switchTab('single')">
+      <span>📌</span> 개별 종목 정밀 계산
+    </button>
+    <button type="button" class="calc-tab-btn" id="tab-btn-portfolio" onclick="switchTab('portfolio')">
+      <span>🗂️</span> 배당 포트폴리오 & 달력
+    </button>
+    <button type="button" class="calc-tab-btn" id="tab-btn-target" onclick="switchTab('target')">
+      <span>🎯</span> 목표 월배당 역산 (FIRE)
+    </button>
+  </div>
+
+  <!-- ==========================================
+       TAB 1: 개별 종목 계산기 (Single Mode)
+       ========================================== -->
+  <section id="panel-single" class="calculator-card" aria-label="개별 종목 배당금 계산기">
+    <div class="card-header-bar">
+      <div class="card-title-wrap">
+        <div class="card-title-icon">📊</div>
+        <div>
+          <h2>개별 종목 배당금 및 세후 실수령액 계산</h2>
+          <p>보유 주식수와 주당 배당금을 입력하여 1회 및 연간 세후 실수령액을 즉시 계산합니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 국가 및 계좌 과세 유형 -->
+    <div class="form-group" style="margin-bottom: 18px;">
+      <label class="form-label">
+        <span>과세 구분 (투자 시장 및 계좌)</span>
+        <span class="form-label-tip">국내 15.4% / 미국 15.0% / ISA 9.9%</span>
+      </label>
+      <div class="segment-group">
+        <label class="segment-label">
+          <input type="radio" name="single-market" value="KR" checked onchange="handleMarketChange(); calculateSingle();">
+          <span class="segment-pill">🇰🇷 국내 주식 (15.4%)</span>
+        </label>
+        <label class="segment-label">
+          <input type="radio" name="single-market" value="US" onchange="handleMarketChange(); calculateSingle();">
+          <span class="segment-pill">🇺🇸 미국 주식 (15.0%)</span>
+        </label>
+        <label class="segment-label">
+          <input type="radio" name="single-market" value="ISA" onchange="handleMarketChange(); calculateSingle();">
+          <span class="segment-pill">🛡️ ISA 계좌 (9.9% 분리과세)</span>
+        </label>
+        <label class="segment-label">
+          <input type="radio" name="single-market" value="TAX_FREE" onchange="handleMarketChange(); calculateSingle();">
+          <span class="segment-pill">✨ 비과세/연금저축 (0%)</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- 입력 방식 선택 (주가/주수 vs 총투자금/수익률) -->
+    <div class="form-group" style="margin-bottom: 18px;">
+      <label class="form-label">
+        <span>입력 방식 선택</span>
+      </label>
+      <div class="segment-group">
+        <label class="segment-label">
+          <input type="radio" name="single-input-mode" value="dps" checked onchange="toggleSingleInputMode(); calculateSingle();">
+          <span class="segment-pill">주가 + 주수 + 주당 배당금(DPS) 입력</span>
+        </label>
+        <label class="segment-label">
+          <input type="radio" name="single-input-mode" value="rate" onchange="toggleSingleInputMode(); calculateSingle();">
+          <span class="segment-pill">총 투자원금 + 예상 배당수익률(%) 입력</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Mode A: DPS 기반 입력 필드 -->
+    <div id="single-dps-inputs">
+      <div class="form-grid-3">
+        <div class="form-group">
+          <label class="form-label" for="single-stock-price">
+            현재 1주당 주가
+          </label>
+          <div class="input-wrapper">
+            <input type="text" id="single-stock-price" class="form-input num-font" value="70,000" oninput="formatNumberInput(this); calculateSingle();">
+            <span class="input-unit" id="single-currency-unit-1">원</span>
+          </div>
+          <div class="form-helper">주당 현재 가격 또는 매수 평단가</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="single-stock-count">
+            보유 주식수
+          </label>
+          <div class="input-wrapper">
+            <input type="text" id="single-stock-count" class="form-input num-font" value="500" oninput="formatNumberInput(this); calculateSingle();">
+            <span class="input-unit">주</span>
+          </div>
+          <div class="form-helper">현재 보유 중인 총 주식 수</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="single-dps">
+            1주당 연간 배당금 (DPS)
+          </label>
+          <div class="input-wrapper">
+            <input type="text" id="single-dps" class="form-input num-font" value="2,800" oninput="formatNumberInput(this); calculateSingle();">
+            <span class="input-unit" id="single-currency-unit-2">원</span>
+          </div>
+          <div class="form-helper">연간 합산 1주당 세전 배당금</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mode B: 총투자금/수익률 기반 입력 필드 -->
+    <div id="single-rate-inputs" style="display: none;">
+      <div class="form-grid-2">
+        <div class="form-group">
+          <label class="form-label" for="single-total-invest">
+            총 투자 원금
+          </label>
+          <div class="input-wrapper">
+            <input type="text" id="single-total-invest" class="form-input num-font" value="35,000,000" oninput="formatNumberInput(this); calculateSingle();">
+            <span class="input-unit" id="single-currency-unit-3">원</span>
+          </div>
+          <div class="form-helper">주식 매수에 투입된 총 금액</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="single-yield-rate">
+            연간 예상 배당수익률 (%)
+          </label>
+          <div class="input-wrapper">
+            <input type="number" step="0.01" id="single-yield-rate" class="form-input num-font" value="4.00" oninput="calculateSingle();">
+            <span class="input-unit">%</span>
+          </div>
+          <div class="form-helper">예: 4.0% (국내 배당주), 8.5% (고배당 ETF)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 배당 주기 및 환율 (미국주식용) -->
+    <div class="form-grid-2">
+      <div class="form-group">
+        <label class="form-label">
+          <span>배당 지급 주기</span>
+        </label>
+        <div class="segment-group">
+          <label class="segment-label">
+            <input type="radio" name="single-freq" value="12" onchange="calculateSingle();">
+            <span class="segment-pill">월배당 (12회)</span>
+          </label>
+          <label class="segment-label">
+            <input type="radio" name="single-freq" value="4" checked onchange="calculateSingle();">
+            <span class="segment-pill">분기배당 (4회)</span>
+          </label>
+          <label class="segment-label">
+            <input type="radio" name="single-freq" value="2" onchange="calculateSingle();">
+            <span class="segment-pill">반기배당 (2회)</span>
+          </label>
+          <label class="segment-label">
+            <input type="radio" name="single-freq" value="1" onchange="calculateSingle();">
+            <span class="segment-pill">연배당 (1회)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group" id="group-usd-krw" style="display:none;">
+        <label class="form-label" for="single-exchange-rate">
+          적용 환율 (USD / KRW)
+        </label>
+        <div class="input-wrapper">
+          <input type="text" id="single-exchange-rate" class="form-input num-font" value="1,380" oninput="formatNumberInput(this); calculateSingle();">
+          <span class="input-unit">원/달러</span>
+        </div>
+        <div class="form-helper">미국 달러를 원화 환산할 기준 환율</div>
+      </div>
+    </div>
+
+    <button type="button" class="btn-calc-main" onclick="calculateSingle();">
+      <span>⚡</span> 배당금 및 세후 실수령액 정밀 계산하기
+    </button>
+  </section>
+
+  <!-- ─── 인피드 광고 슬롯 (계산기와 결과창 사이) ─── -->
+  
+
+  <!-- ─── TAB 1 결과 출력 카드 ─── -->
+  <section id="results-single" class="results-card" aria-label="배당금 계산 결과서">
+    <div class="results-header-banner">
+      <div>
+        <h3>📊 배당금 및 세후 실수령액 정밀 산출서</h3>
+        <p><span class="auto-year-dual">2026/2027</span> 소득세법 제129조 원천징수 규정 적용 완료</p>
+      </div>
+      <div class="results-header-actions">
+        <button type="button" class="btn-action-pill" onclick="copySingleSummary()">📋 결과 복사</button>
+        <button type="button" class="btn-action-pill" onclick="window.print()">🖨️ 인쇄</button>
+      </div>
+    </div>
+
+    <!-- 최종 하이라이트 -->
+    <div class="main-dividend-highlight">
+      <div class="md-label">연간 총 세후 실수령액 (최종 입금액)</div>
+      <div class="md-amount-hero num-font" id="res-annual-net">1,184,400 원</div>
+      <div class="md-status-badge" id="res-badge-summary">
+        연간 세전 1,400,000원 - 세금 215,600원 차감 (세율 15.4%)
+      </div>
+    </div>
+
+    <!-- 4분할 지표 그리드 -->
+    <div class="result-stats-grid">
+      <div class="stat-cell">
+        <div class="s-label">회차별(1회) 세후 실수령액</div>
+        <div class="s-value num-font green" id="res-per-pay-net">296,100 원</div>
+      </div>
+      <div class="stat-cell">
+        <div class="s-label">월 환산 평균 수령액</div>
+        <div class="s-value num-font blue" id="res-monthly-net">98,700 원</div>
+      </div>
+      <div class="stat-cell">
+        <div class="s-label">세전 배당수익률</div>
+        <div class="s-value num-font" id="res-yield-gross">4.00 %</div>
+      </div>
+      <div class="stat-cell">
+        <div class="s-label">원천징수 차감 세금 총액</div>
+        <div class="s-value num-font red" id="res-annual-tax">215,600 원</div>
+      </div>
+    </div>
+
+    <!-- 결과 카드 내부 인피드 광고 슬롯 -->
+    
+
+    <!-- 금융소득종합과세 판정 알림 박스 -->
+    <div id="res-tax-alert" class="tax-alert-box safe">
+      <div class="tax-alert-icon">🛡️</div>
+      <div>
+        <strong>금융소득종합과세 안전 구간 (분리과세 종결)</strong><br>
+        연간 총 금융소득이 2,000만 원 이하이므로 원천징수(15.4%)로 납세 의무가 종결되며, 종합소득세 합산 신고나 건강보험료 추가 인상 걱정이 없습니다.
+      </div>
+    </div>
+
+    <!-- 세부 내역 명세표 -->
+    <div class="breakdown-table-box">
+      <table class="breakdown-table">
+        <tbody>
+          <tr>
+            <td>
+              <div class="row-title">① 총 투자 금액 (평가 원금)</div>
+              <div class="row-desc">주가 × 보유 주식수</div>
+            </td>
+            <td class="row-val num-font" id="res-tb-total-invest">35,000,000 원</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="row-title">② 연간 총 세전 배당금</div>
+              <div class="row-desc">주당 배당금 × 보유 주식수 (세전 총액)</div>
+            </td>
+            <td class="row-val num-font" id="res-tb-annual-gross">1,400,000 원</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="row-title">③ 원천징수 세율 및 세금 총액</div>
+              <div class="row-desc" id="res-tb-tax-desc">소득세(14%) + 지방소득세(1.4%) = 15.4%</div>
+            </td>
+            <td class="row-val num-font" style="color:var(--accent-red);" id="res-tb-tax-amount">- 215,600 원</td>
+          </tr>
+          <tr style="background:#f8fafc;">
+            <td>
+              <div class="row-title" style="font-weight:800;color:#064e3b;">④ 연간 총 세후 실수령액 (② - ③)</div>
+              <div class="row-desc">실제 투자자 통장에 최종 입금되는 금액</div>
+            </td>
+            <td class="row-val num-font" style="font-weight:900;color:#064e3b;font-size:16px;" id="res-tb-annual-net">1,184,400 원</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="row-title">⑤ 회당 1회 세후 실수령액</div>
+              <div class="row-desc" id="res-tb-freq-desc">분기배당(연 4회) 기준 회차별 실수령액</div>
+            </td>
+            <td class="row-val num-font" style="color:#059669;" id="res-tb-per-pay-net">296,100 원</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="row-title">⑥ 세후 실질 배당수익률</div>
+              <div class="row-desc">세후 연간 실수령액 ÷ 총 투자원금</div>
+            </td>
+            <td class="row-val num-font" id="res-tb-yield-net">3.38 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TAB 2: 다종목 배당 포트폴리오 & 달력
+       ========================================== -->
+  <section id="panel-portfolio" class="calculator-card" style="display:none;" aria-label="다종목 배당 포트폴리오 계산기">
+    <div class="card-header-bar">
+      <div class="card-title-wrap">
+        <div class="card-title-icon">🗂️</div>
+        <div>
+          <h2>배당 포트폴리오 종합 분석 & 월별 배당 달력</h2>
+          <p>보유 중인 여러 배당주를 등록하여 1월부터 12월까지의 월별 현금흐름을 시각화합니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 인기 배당 프리셋 칩 -->
+    <div class="portfolio-presets-bar">
+      <span style="font-size:12.5px;font-weight:700;color:#475569;">인기 포트폴리오 프리셋:</span>
+      <button type="button" class="preset-chip" onclick="loadPortfolioPreset('us_growth')">🇺🇸 미국 배당성장(SCHD+JEPI+O)</button>
+      <button type="button" class="preset-chip" onclick="loadPortfolioPreset('kr_stable')">🇰🇷 국내 고배당(삼성전자우+맥쿼리)</button>
+      <button type="button" class="preset-chip" onclick="loadPortfolioPreset('fire_mix')">🔥 파이어족 한미 혼합형</button>
+    </div>
+
+    <!-- 종목 리스트 테이블 헤더 (데스크톱) -->
+    <div style="font-size:12px;font-weight:700;color:#64748b;margin-bottom:6px;display:none;" id="portfolio-desktop-header">
+      <div style="display:grid;grid-template-columns:2fr 1.5fr 1fr 1fr 1fr 36px;gap:8px;padding:0 12px;">
+        <span>종목명</span>
+        <span>투자금액(원)</span>
+        <span>배당수익률(%)</span>
+        <span>배당주기</span>
+        <span>세율</span>
+        <span></span>
+      </div>
+    </div>
+
+    <div id="portfolio-stock-list">
+      <!-- 동적으로 종목 행이 추가되는 컨테이너 -->
+    </div>
+
+    <button type="button" class="btn-add-stock" onclick="addPortfolioRow()">
+      + 종목 추가하기
+    </button>
+
+    <!-- 포트폴리오 탭 내부 인피드 광고 슬롯 -->
+    
+
+    <button type="button" class="btn-calc-main" style="margin-top:14px;" onclick="calculatePortfolio()">
+      <span>📊</span> 포트폴리오 종합 배당 및 캘린더 분석
+    </button>
+
+    <!-- 포트폴리오 결과 카드 -->
+    <div id="results-portfolio" style="margin-top:26px;display:none;">
+      <div class="results-header-banner">
+        <h3>📈 포트폴리오 종합 분석 결과</h3>
+      </div>
+
+      <div class="result-stats-grid">
+        <div class="stat-cell">
+          <div class="s-label">총 투자 원금</div>
+          <div class="s-value num-font" id="port-res-total-invest">0 원</div>
+        </div>
+        <div class="stat-cell">
+          <div class="s-label">연간 세후 실수령액</div>
+          <div class="s-value num-font green" id="port-res-annual-net">0 원</div>
+        </div>
+        <div class="stat-cell">
+          <div class="s-label">월평균 실수령액</div>
+          <div class="s-value num-font blue" id="port-res-monthly-net">0 원</div>
+        </div>
+        <div class="stat-cell">
+          <div class="s-label">가중평균 세후수익률</div>
+          <div class="s-value num-font" id="port-res-avg-yield">0.00 %</div>
+        </div>
+      </div>
+
+      <!-- 월별 배당 달력 바 차트 -->
+      <div style="margin-top:20px;">
+        <h4 style="font-size:15px;font-weight:800;color:#0f172a;margin-bottom:6px;">
+          📅 1월 ~ 12월 월별 예상 배당 수령액 캘린더
+        </h4>
+        <p style="font-size:12px;color:#64748b;margin-bottom:12px;">
+          각 종목의 배당 지급 주기에 따른 월별 예상 세후 실수령액 분포입니다.
+        </p>
+
+        <div class="calendar-bar-grid" id="calendar-bar-container">
+          <!-- 12개월 바 차트 자바스크립트로 생성 -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TAB 3: 목표 월배당 역산 계산기 (FIRE)
+       ========================================== -->
+  <section id="panel-target" class="calculator-card" style="display:none;" aria-label="목표 배당금 역산 계산기">
+    <div class="card-header-bar">
+      <div class="card-title-wrap">
+        <div class="card-title-icon">🎯</div>
+        <div>
+          <h2>목표 월 배당금 역산 시뮬레이터 (FIRE족 필수)</h2>
+          <p>원하는 월 세후 실수령액을 입력하면, 필요한 총 투자 원금과 포트폴리오 구성 가이드를 즉시 역산합니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-grid-3">
+      <div class="form-group">
+        <label class="form-label" for="target-monthly-net">
+          목표 월 세후 실수령액
+        </label>
+        <div class="input-wrapper">
+          <input type="text" id="target-monthly-net" class="form-input num-font" value="1,000,000" oninput="formatNumberInput(this); calculateTarget();">
+          <span class="input-unit">원/월</span>
+        </div>
+        <div class="form-helper">매달 통장에 꽂히길 원하는 순수 현금</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="target-yield">
+          예상 평균 배당수익률
+        </label>
+        <div class="input-wrapper">
+          <input type="number" step="0.1" id="target-yield" class="form-input num-font" value="4.5" oninput="calculateTarget();">
+          <span class="input-unit">%</span>
+        </div>
+        <div class="form-helper">SCHD 약 3.5%, JEPI 약 7~9%, 맥쿼리 약 6%</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">
+          적용 과세 유형
+        </label>
+        <select id="target-tax-type" class="form-input" onchange="calculateTarget();">
+          <option value="0.154" selected>국내 주식 일반과세 (15.4%)</option>
+          <option value="0.150">미국 주식 원천징수 (15.0%)</option>
+          <option value="0.099">ISA 계좌 분리과세 (9.9%)</option>
+          <option value="0.000">비과세 / 연금계좌 (0%)</option>
+        </select>
+        <div class="form-helper">세율에 따라 필요한 원금이 달라집니다.</div>
+      </div>
+    </div>
+
+    <!-- 목표 역산 빠른 버튼 -->
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;">
+      <span style="font-size:12px;font-weight:700;color:#64748b;line-height:28px;">빠른 목표 선택:</span>
+      <button type="button" class="btn-action-pill" onclick="setTargetQuick(300000)">월 30만원</button>
+      <button type="button" class="btn-action-pill" onclick="setTargetQuick(500000)">월 50만원</button>
+      <button type="button" class="btn-action-pill" onclick="setTargetQuick(1000000)">월 100만원</button>
+      <button type="button" class="btn-action-pill" onclick="setTargetQuick(2000000)">월 200만원</button>
+      <button type="button" class="btn-action-pill" onclick="setTargetQuick(3000000)">월 300만원</button>
+      <button type="button" class="btn-action-pill" onclick="setTargetQuick(5000000)">월 500만원</button>
+    </div>
+
+    <!-- 목표 역산 탭 내부 인피드 광고 슬롯 -->
+    
+
+    <!-- 목표 역산 결과 카드 -->
+    <div class="results-card" id="results-target" style="margin-top:20px;">
+      <div class="main-dividend-highlight">
+        <div class="md-label">목표 달성에 필요한 총 투자 원금</div>
+        <div class="md-amount-hero num-font" id="target-res-required-capital">315,140,845 원</div>
+        <div class="md-status-badge" id="target-res-badge-summary">
+          배당수익률 4.5% 기준 매월 세후 1,000,000원 수령 가능
+        </div>
+      </div>
+
+      <div class="result-stats-grid">
+        <div class="stat-cell">
+          <div class="s-label">연간 목표 세전 배당금</div>
+          <div class="s-value num-font" id="target-res-annual-gross">14,181,338 원</div>
+        </div>
+        <div class="stat-cell">
+          <div class="s-label">연간 목표 세후 실수령액</div>
+          <div class="s-value num-font green" id="target-res-annual-net">12,000,000 원</div>
+        </div>
+        <div class="stat-cell">
+          <div class="s-label">연간 차감 예상 세금</div>
+          <div class="s-value num-font red" id="target-res-annual-tax">2,181,338 원</div>
+        </div>
+        <div class="stat-cell">
+          <div class="s-label">일일 환산 배당금</div>
+          <div class="s-value num-font blue" id="target-res-daily-net">32,876 원</div>
+        </div>
+      </div>
+
+      <div id="target-comprehensive-alert" class="tax-alert-box safe" style="margin-top:14px;">
+        <div class="tax-alert-icon">💡</div>
+        <div id="target-alert-text">
+          연간 금융소득이 2,000만 원 이하이므로 금융소득종합과세 걱정 없이 15.4% 원천징수로 완료됩니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       보너스 도구: DRIP 배당 재투자 복리 시뮬레이터
+       ========================================== -->
+  <section class="calculator-card" aria-label="배당 재투자 복리 시뮬레이터">
+    <div class="card-header-bar">
+      <div class="card-title-wrap">
+        <div class="card-title-icon">🌱</div>
+        <div>
+          <h2>배당금 재투자(DRIP) 복리 스노우볼 시뮬레이션</h2>
+          <p>배당금을 쓰지 않고 100% 재투자했을 때, 5년·10년·20년 뒤 나의 자산과 월 배당금이 어떻게 성장하는지 확인하세요.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-grid-3">
+      <div class="form-group">
+        <label class="form-label" for="drip-init-invest">초기 투자 금액</label>
+        <div class="input-wrapper">
+          <input type="text" id="drip-init-invest" class="form-input num-font" value="50,000,000" oninput="formatNumberInput(this); runDripSimulation();">
+          <span class="input-unit">원</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="drip-monthly-add">매월 추가 적립금</label>
+        <div class="input-wrapper">
+          <input type="text" id="drip-monthly-add" class="form-input num-font" value="500,000" oninput="formatNumberInput(this); runDripSimulation();">
+          <span class="input-unit">원/월</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="drip-yield">연 배당수익률 + 배당성장률</label>
+        <div class="input-wrapper">
+          <input type="number" step="0.5" id="drip-yield" class="form-input num-font" value="6.0" oninput="runDripSimulation();">
+          <span class="input-unit">%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DRIP 시뮬레이션 요약 표 -->
+    <div class="breakdown-table-box" style="margin-top:16px;">
+      <table class="breakdown-table" style="text-align:center;">
+        <thead style="background:#f1f5f9;font-weight:700;font-size:12.5px;color:#334155;">
+          <tr>
+            <th style="padding:10px;">투자 기간</th>
+            <th style="padding:10px;">누적 투자 원금</th>
+            <th style="padding:10px;">재투자 복리 총자산</th>
+            <th style="padding:10px;">예상 월 세후 배당금</th>
+            <th style="padding:10px;">원금 대비 자산 배수</th>
+          </tr>
+        </thead>
+        <tbody id="drip-table-body">
+          <!-- 동적 자바스크립트 생성 -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 인피드 콘텐츠 배너 광고 ─── -->
+  
+
+  <!-- ==========================================
+       고품질 SEO 지식 베이스 콘텐츠 (Thin Content 방지)
+       ========================================== -->
+  <article class="knowledge-section" id="guide-section">
+    <h2>배당금·배당수익률 및 세무 가이드라인 (<span class="auto-year">2026</span>년 개정 세법 완벽 반영)</h2>
+    <p>
+      주식 투자의 본질은 기업의 성장에 동참하고, 그 결실로 창출된 당기순이익의 일부를 현금으로 돌려받는 데 있습니다. 
+      성공적인 배당 투자를 위해서는 겉으로 드러난 '세전 배당금'뿐만 아니라 실제 통장에 꽂히는 <strong>세후 실수령액</strong>과 
+      <strong>금융소득종합과세(2,000만 원) 기준</strong>, 그리고 <strong>배당락일(Ex-dividend Date) 메커니즘</strong>을 철저히 숙지해야 합니다.
+    </p>
+
+    <h3>1. 시가배당률 vs 취득원가 대비 배당수익률 (Yield on Cost)</h3>
+    <p>
+      배당수익률을 산정할 때는 두 가지 기준을 명확히 구분해야 합니다:
+    </p>
+    <ul>
+      <li style="margin-bottom:8px;">
+        <strong>시가배당률 (Current Dividend Yield):</strong> 현재 시장에서 거래되는 주가 대비 1주당 연간 배당금(DPS)의 비율입니다. 
+        <code>(1주당 연간 배당금 ÷ 현재 주가) × 100</code>으로 계산하며, 신규 매수를 검토할 때 기대 수익률을 판단하는 잣대입니다.
+      </li>
+      <li style="margin-bottom:8px;">
+        <strong>취득원가 대비 배당수익률 (Yield on Cost, YOC):</strong> 과거 내가 실제로 매수한 평균 단가 대비 현재 배당금의 비율입니다. 
+        <code>(1주당 연간 배당금 ÷ 평균 매수가) × 100</code>으로 계산합니다. 꾸준히 배당금을 늘려주는 '배당성장주'를 장기 보유할 경우, 
+        주가 상승과 배당금 증가가 맞물려 나의 원금 대비 배당수익률이 10%~20% 이상으로 극대화되는 마법을 경험할 수 있습니다.
+      </li>
+    </ul>
+
+    <h3>2. 국내 주식 vs 미국 주식 배당소득세 원천징수 비교</h3>
+    <p>
+      주식 시장에 따라 배당금에 부과되는 세금과 징수 체계가 상이합니다.
+    </p>
+    <div class="knowledge-table-box">
+      <table class="knowledge-table">
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>국내 상장 주식</th>
+            <th>미국 직투 주식 / ETF</th>
+            <th>ISA (개인종합자산관리계좌)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>원천징수세율</strong></td>
+            <td><strong>15.4%</strong> (소득세 14% + 지방세 1.4%)</td>
+            <td><strong>15.0%</strong> (미국 현지 국세청 원천징수)</td>
+            <td><strong>비과세</strong> (한도 초과분 9.9% 분리과세)</td>
+          </tr>
+          <tr>
+            <td><strong>징수 방식</strong></td>
+            <td>증권사 지급 시 자동 원천징수 후 순액 입금</td>
+            <td>미국 현지 15% 차감 후 달러 입금 (국내 추가 징수 없음)</td>
+            <td>만기 해지 시 순손익 통산 후 세금 정산</td>
+          </tr>
+          <tr>
+            <td><strong>금융소득종합과세 합산</strong></td>
+            <td>연 2,000만 원 초과 시 전액 합산 과세</td>
+            <td>연 2,000만 원 초과 시 전액 합산 과세</td>
+            <td><strong>전액 합산 배제</strong> (분리과세 종결)</td>
+          </tr>
+          <tr>
+            <td><strong>건강보험료 영향</strong></td>
+            <td>2,000만 원 초과 시 건보료 부과 및 피부양자 탈락</td>
+            <td>2,000만 원 초과 시 건보료 부과 및 피부양자 탈락</td>
+            <td><strong>건보료 산정 소득에서 전액 제외</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ─── 인아티클 광고 1 (비교표 하단) ─── -->
+    
+
+    <h3 id="guide-tax-comprehensive">3. 금융소득종합과세(2,000만 원) 기준과 건강보험료 폭탄 방지법</h3>
+    <p>
+      대한민국 소득세법 제14조에 따르면, 1월 1일부터 12월 31일까지 개인에게 발생한 이자소득과 배당소득의 합계액이 
+      <strong>연간 2,000만 원</strong>을 초과하는 경우, 2,000만 원을 초과하는 금액은 근로소득, 사업소득, 연금소득 등 
+      다른 모든 소득과 합산되어 <strong>기본 누진세율(6% ~ 45%)</strong>로 종합과세됩니다.
+    </p>
+    <p>
+      특히 은퇴자나 직장인 피부양자에게 가장 무서운 것은 <strong>국민건강보험료</strong>입니다. 
+      연간 금융소득이 2,000만 원을 단 1원이라도 초과하면, 직장가입자의 피부양자 자격이 즉시 박탈되고 
+      지역가입자로 강제 전환되어 배당소득뿐만 아니라 보유 주택, 자동차 등에 대해 매월 수십만 원의 건보료가 부과될 수 있습니다. 
+      따라서 연간 금융소득이 2,000만 원에 근접한다면 아래의 절세 계좌를 적극 활용해야 합니다.
+    </p>
+
+    <h3 id="guide-isa-pension">4. 배당 투자 3대 절세 계좌 활용법 (ISA, 연금저축, IRP)</h3>
+    <p>
+      <strong>① ISA (개인종합자산관리계좌):</strong> 국내 상장 주식 및 국내 상장 미국 ETF(TIGER 미국배당다우존스, ACE 미국배당다우존스 등) 투자 시 
+      일반형 200만 원(서민형 400만 원)까지 배당소득세가 0원(비과세)입니다. 한도를 초과하더라도 15.4%가 아닌 9.9% 저율 분리과세되며, 
+      가장 중요한 점은 <strong>금융소득종합과세 합산 기준(2,000만 원)에서 완전히 제외</strong>된다는 점입니다.
+    </p>
+    <p>
+      <strong>② 연금저축펀드 및 IRP (개인형 퇴직연금):</strong> 배당금이 계좌로 입금될 때 배당소득세(15.4%)를 징수하지 않고 
+      인출 시점까지 세금을 미뤄주는 <strong>과세이연</strong> 혜택이 적용됩니다. 세금으로 떼일 돈이 원금에 그대로 남아 
+      복리로 재투자되므로 장기 자산 증식 효과가 극대화되며, 만 55세 이후 연금 형태로 수령 시 3.3%~5.5%의 저율 연금소득세만 납부하면 됩니다.
+    </p>
+
+    <!-- ─── 인아티클 광고 2 (절세계좌 하단) ─── -->
+    
+
+    <h3>5. 배당락일(Ex-dividend Date)과 배당 기준일의 거래 메커니즘</h3>
+    <p>
+      배당금을 수령하기 위해서는 '언제까지 주식을 사야 하는가?'를 정확히 알아야 합니다.
+    </p>
+    <ul>
+      <li style="margin-bottom:6px;">
+        <strong>배당기준일 (Record Date):</strong> 주주명부에 배당을 받을 권리가 공식적으로 등재되는 기준일입니다.
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>배당락일 (Ex-dividend Date):</strong> 배당기준일의 권리가 소멸되는 날로, 이날 주식을 매수하는 사람은 배당금을 받을 수 없습니다. 
+        한국 증시는 결제 주기가 T+2일(영업일 기준 이틀 뒤 결제)이므로, <strong>배당락일 전 거래일(배당기준일 2영업일 전) 장마감 전까지 매수</strong>해야 배당 권리를 획득합니다.
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>배당락일 매도 시:</strong> 배당락일 전날까지 주식을 보유했다면, 배당락일 당일 아침 개장하자마자 주식을 전량 매도하더라도 배당금은 정상적으로 입금됩니다.
+      </li>
+    </ul>
+  </article>
+
+  <!-- ─── FAQ 상단 인피드 배너 광고 ─── -->
+  
+
+  <!-- ==========================================
+       FAQ 아코디언 섹션
+       ========================================== -->
+  <section class="knowledge-section" id="faq-section" aria-label="자주 묻는 질문">
+    <h2>배당금 계산기 자주 묻는 질문 (FAQ)</h2>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q1. 국내 주식과 미국 주식의 배당소득세 원천징수 세율은 어떻게 다른가요?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          국내 상장 주식의 배당금은 소득세 14%와 지방소득세 1.4%가 합산되어 총 15.4%가 원천징수된 후 증권 계좌로 입금됩니다. 
+          반면 미국 주식은 한미 조세조약에 따라 미국 현지에서 15.0%가 원천징수되며, 국내 기본 원천징수세율(14%)보다 높아 
+          국내에서 추가로 징수되지 않고 15.0% 원천징수로 종결됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q2. 연간 배당금이 2,000만 원을 초과하면 어떤 세금 문제가 발생하나요?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          연간 수령한 이자소득과 배당소득의 합계(금융소득)가 2,000만 원을 초과할 경우 금융소득종합과세 대상자가 됩니다. 
+          2,000만 원까지는 15.4%로 원천징수 분리과세되지만, 2,000만 원을 초과하는 금액은 근로소득, 사업소득 등 다른 종합소득과 합산되어 
+          6%~45%의 기본 누진세율이 적용되며, 건강보험료 피부양자 자격이 상실되어 지역가입자로 전환될 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q3. 배당락일(Ex-dividend Date) 당일에 주식을 매수해도 배당금을 받을 수 있나요?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          아닙니다. 배당금을 받으려면 배당기준일(Record Date)에 주주명부에 등재되어 있어야 합니다. 
+          국내 주식시장은 결제 주기가 T+2일이므로 배당기준일 2영업일 전(배당락일 전 거래일)까지 매수를 마쳐야 합니다. 
+          배당락일 당일에 매수하면 배당금을 받을 권리가 없습니다. 단, 배당락일 당일에 매도하는 경우에는 배당금을 정상적으로 수령할 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q4. ISA(개인종합자산관리계좌)를 통해 배당주에 투자하면 어떤 혜택이 있나요?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          ISA 계좌에서 국내 상장 주식이나 국내 상장 해외 ETF에 투자하면 연간 발생하는 순수익 중 일반형 기준 200만 원(서민형 400만 원)까지 
+          배당소득세가 비과세(0%)됩니다. 비과세 한도를 초과하는 배당수익에 대해서도 15.4%가 아닌 9.9%의 분리과세 특례 세율이 적용되며, 
+          금융소득종합과세 합산 대상에서도 완전히 제외됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q5. 시가배당률과 취득원가 대비 배당수익률(Yield on Cost)의 차이는 무엇인가요?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          시가배당률은 '현재 주가' 대비 1주당 연간 배당금의 비율을 나타내며, 신규 진입 시 기대 수익률을 측정할 때 사용합니다. 
+          반면 취득원가 대비 배당수익률(YOC)은 '투자자가 과거에 매수한 평균 매수가' 대비 현재 배당금의 비율로, 
+          장기 보유하며 주당 배당금이 성장(배당성장주)했을 때 나의 실제 투자원금 대비 실질 현금흐름 수익률을 확인하는 핵심 지표입니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)">
+          <span>Q6. 월배당 ETF(SCHD, JEPI 등)의 배당금 재투자(DRIP) 복리 효과는 어떻게 작용하나요?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          매달 입금되는 배당금을 소비하지 않고 동일한 종목에 즉시 재투자(DRIP)하면, 늘어난 주식 수만큼 다음 달 배당금이 더 많이 발생하는 
+          '배당의 복리 스노우볼' 효과가 발생합니다. 10년 이상 장기 투자 시 단순 주가 상승뿐만 아니라 
+          기하급수적으로 증가하는 월 배당 현금흐름을 확보할 수 있습니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 푸터 상단 와이드 리더보드 광고 배너 (Desktop 970x90 / Responsive) ─── -->
+  
+
+</main>
+
+<!-- ─── 푸터 영역 (애드센스 필수 법적 링크) ─── -->
+<footer class="global-footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <button type="button" onclick="openPolicyModal('modal-terms')">이용약관</button>
+      <button type="button" onclick="openPolicyModal('modal-privacy')">개인정보처리방침</button>
+      <button type="button" onclick="openPolicyModal('modal-disclaimer')">금융 면책조항</button>
+      <button type="button" onclick="openPolicyModal('modal-about')">사이트 소개</button>
+      <button type="button" onclick="openPolicyModal('modal-contact')">문의하기</button>
+      <a href="/overseas-stock-tax">해외주식 양도세 계산기</a>
+      <a href="/deposit-savings-calculator">예적금 이자 비교기</a>
+    </div>
+
+    <div class="footer-disclaimer">
+      <strong>금융 법적 고지 및 면책 안내:</strong><br>
+      본 웹사이트에서 제공하는 배당금, 배당수익률, 세후 실수령액 및 금융소득종합과세 계산 결과는 
+      대한민국 소득세법 제129조 및 한미 조세조약에 기초하여 산출된 시뮬레이션 참고용 자료입니다. 
+      실제 입금 세액은 주식 거래 증권사의 10원 단위 절사 규정, 환율 변동, 개별 과세 특례 및 지자체 조례 등에 따라 
+      미세한 오차가 발생할 수 있습니다. 본 사이트의 데이터는 법적 세무 자문이나 특정 금융 상품의 매수/매도 권유를 구성하지 않으며, 
+      정확한 과세표준 및 종합소득세 신고는 국세청 홈택스 또는 공인 세무사와의 상담을 통해 진행하시기 바랍니다.
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        © <span class="auto-year">2026</span> 배당마스터 계산기 (Dividend Master). All rights reserved.
+      </div>
+      <div>
+        Designed for Google AdSense, Naver Search Advisor & Toss In-App Browser Optimization.
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ==========================================
+     애드센스 규정 필수 5대 법적 모달 창
+     ========================================== -->
+<!-- 1. 이용약관 -->
+<div class="policy-modal-overlay" id="modal-terms" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('modal-terms')">✕</button>
+    <h3>서비스 이용약관</h3>
+    <div class="policy-body">
+      <h4>제1조 (목적)</h4>
+      <p>본 약관은 '배당마스터 계산기'(이하 "서비스")가 제공하는 금융 계산 시뮬레이션 및 정보 제공 도구의 이용 조건 및 절차를 규정함을 목적으로 합니다.</p>
+      <h4>제2조 (제공 서비스의 성격)</h4>
+      <p>본 서비스는 사용자가 입력한 데이터를 바탕으로 세법상 공식에 따라 배당금 세후 수령액을 산출해주는 무료 정보 제공 도구이며, 어떠한 투자 자문이나 금융 중개도 수행하지 않습니다.</p>
+      <h4>제3조 (면책)</h4>
+      <p>본 서비스에서 제공하는 계산 결과로 인해 발생한 직간접적 투자 손실이나 세무 신고 누락에 대해 서비스 운영자는 일체의 법적 책임을 지지 않습니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 2. 개인정보처리방침 (Google AdSense 쿠키 명시) -->
+<div class="policy-modal-overlay" id="modal-privacy" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('modal-privacy')">✕</button>
+    <h3>개인정보처리방침</h3>
+    <div class="policy-body">
+      <h4>1. 개인정보의 수집 및 이용 목적</h4>
+      <p>본 사이트는 회원가입이나 로그인 절차가 없는 100% 무로그인 서비스입니다. 사용자가 입력하는 주가, 배당금, 보유 주수 등의 수치는 사용자의 웹 브라우저 내부에서만 처리되며 서버로 전송되거나 저장되지 않습니다.</p>
+      <h4>2. 구글 애드센스 및 제3자 쿠키(Cookie) 운영 안내</h4>
+      <p>본 사이트는 Google을 포함한 제3자 공급업체의 광고를 게재합니다. Google은 쿠키를 사용하여 사용자가 본 사이트 또는 다른 웹사이트를 방문한 기록을 바탕으로 맞춤형 광고를 제공합니다. 사용자는 브라우저 설정 또는 Google 광고 설정(www.google.com/settings/ads)에서 개인 맞춤 광고 설정을 해제할 수 있습니다.</p>
+      <h4>3. 웹로그 및 방문 분석 도구</h4>
+      <p>서비스 품질 개선 및 트래픽 분석을 위해 IP 주소, 브라우저 종류, 방문 시간 등의 비개인 식별 통계 정보가 자동으로 수집될 수 있습니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 3. 금융 면책조항 -->
+<div class="policy-modal-overlay" id="modal-disclaimer" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('modal-disclaimer')">✕</button>
+    <h3>금융 법적 면책조항 (Disclaimer)</h3>
+    <div class="policy-body">
+      <p>본 계산기는 현행 소득세법과 일반적인 조세 조약 규정에 근거하여 산출된 단순 시뮬레이션 결과입니다.</p>
+      <p>실제 증권사별 10원 단위 절사, 세법 개정, 지방세 조례, 또는 개인의 소득 상황에 따른 종합과세 누진세율 적용 여부에 따라 실제 수령액이나 세액은 달라질 수 있습니다. 본 사이트의 정보를 근거로 행한 투자 결정이나 세무 신고에 대한 최종 책임은 사용자 본인에게 있습니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 4. 사이트 소개 -->
+<div class="policy-modal-overlay" id="modal-about" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('modal-about')">✕</button>
+    <h3>사이트 소개 및 편집 기준</h3>
+    <div class="policy-body">
+      <p>'배당마스터 계산기'는 대한민국 동학개미 및 서학개미 투자자들의 현명한 현금흐름 설계를 지원하기 위해 개발된 전문 금융 포털입니다.</p>
+      <p>국세청 소득세법 기준과 최신 세제 개편안을 지속적으로 모니터링하여 계산 로직에 즉시 반영하고 있으며, 투명하고 객관적인 알고리즘만을 사용하여 누구나 무료로 정확한 금융 정보를 누릴 수 있도록 운영되고 있습니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 5. 문의하기 -->
+<div class="policy-modal-overlay" id="modal-contact" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('modal-contact')">✕</button>
+    <h3>문의하기 (Contact Us)</h3>
+    <div class="policy-body">
+      <p>계산기 기능 개선 건의, 세법 개정 반영 요청, 또는 오류 제보는 아래 이메일로 연락주시면 신속히 검토 후 반영하겠습니다.</p>
+      <p style="margin-top:12px;font-weight:700;color:#059669;font-size:15px;">
+        📧 aringding@naver.com
+      </p>
+      <p style="margin-top:8px;font-size:12px;color:#64748b;">
+        * 업무일 기준 24~48시간 이내에 회신드립니다.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     자바스크립트 비즈니스 및 계산 로직
+     ========================================== -->
+<script>
+/* ─── 1. 동적 연도 자동 갱신 로직 (시간 경과에 따라 자동 증가) ─── */
+function updateDynamicYears() {
+  const now = new Date();
+  const currentYear = now.getFullYear();
+  const nextYear = currentYear + 1;
+  const dualYear = `${currentYear}/${nextYear}`;
+
+  // .auto-year 클래스를 가진 모든 요소 갱신
+  document.querySelectorAll('.auto-year').forEach(el => {
+    el.innerText = currentYear;
+  });
+
+  // .auto-year-dual 클래스 갱신 (예: 2026/2027)
+  document.querySelectorAll('.auto-year-dual').forEach(el => {
+    el.innerText = dualYear;
+  });
+
+  // .auto-year-next 클래스 갱신
+  document.querySelectorAll('.auto-year-next').forEach(el => {
+    el.innerText = nextYear;
+  });
+}
+
+/* ─── 2. 숫자 포맷팅 유틸리티 ─── */
+function formatCommas(num) {
+  if (num === undefined || num === null || isNaN(num)) return '0';
+  const parts = Math.round(num).toString().split('.');
+  parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  return parts.join('.');
+}
+
+function parseNumber(str) {
+  if (!str) return 0;
+  const clean = str.toString().replace(/,/g, '').trim();
+  const num = parseFloat(clean);
+  return isNaN(num) ? 0 : num;
+}
+
+function formatNumberInput(input) {
+  const cursorPos = input.selectionStart;
+  const prevLen = input.value.length;
+  const raw = parseNumber(input.value);
+  input.value = formatCommas(raw);
+  const newLen = input.value.length;
+  input.setSelectionRange(cursorPos + (newLen - prevLen), cursorPos + (newLen - prevLen));
+}
+
+/* ─── 3. 탭 전환 제어 ─── */
+function switchTab(tabId) {
+  // 탭 버튼 스타일 갱신
+  document.querySelectorAll('.calc-tab-btn').forEach(btn => btn.classList.remove('active'));
+  document.getElementById(`tab-btn-${tabId}`).classList.add('active');
+
+  // 패널 표시 전환
+  document.getElementById('panel-single').style.display = (tabId === 'single') ? 'block' : 'none';
+  document.getElementById('results-single').style.display = (tabId === 'single') ? 'block' : 'none';
+  document.getElementById('panel-portfolio').style.display = (tabId === 'portfolio') ? 'block' : 'none';
+  document.getElementById('panel-target').style.display = (tabId === 'target') ? 'block' : 'none';
+
+  if (tabId === 'single') {
+    calculateSingle();
+  } else if (tabId === 'portfolio') {
+    if (portfolioStocks.length === 0) {
+      loadPortfolioPreset('us_growth');
+    }
+    calculatePortfolio();
+  } else if (tabId === 'target') {
+    calculateTarget();
+  }
+}
+
+/* ─── 4. TAB 1: 개별 종목 계산기 로직 ─── */
+function getSelectedMarket() {
+  const radios = document.getElementsByName('single-market');
+  for (const r of radios) {
+    if (r.checked) return r.value;
+  }
+  return 'KR';
+}
+
+function getSelectedFreq() {
+  const radios = document.getElementsByName('single-freq');
+  for (const r of radios) {
+    if (r.checked) return parseInt(r.value, 10);
+  }
+  return 4;
+}
+
+function handleMarketChange() {
+  const market = getSelectedMarket();
+  const usdGroup = document.getElementById('group-usd-krw');
+  const unit1 = document.getElementById('single-currency-unit-1');
+  const unit2 = document.getElementById('single-currency-unit-2');
+  const unit3 = document.getElementById('single-currency-unit-3');
+  const priceInput = document.getElementById('single-stock-price');
+  const dpsInput = document.getElementById('single-dps');
+  const totalInvestInput = document.getElementById('single-total-invest');
+
+  if (market === 'US') {
+    usdGroup.style.display = 'flex';
+    unit1.innerText = '달러($)';
+    unit2.innerText = '달러($)';
+    unit3.innerText = '달러($)';
+    // 원화 기본값 상태에서 전환 시 미국식 기본값(SCHD 등 기준)으로 똑똑하게 프리셋 변경
+    if (priceInput.value === '70,000' || parseNumber(priceInput.value) > 1000) {
+      priceInput.value = '80';
+      dpsInput.value = '3';
+      totalInvestInput.value = '24,000';
+    }
+  } else {
+    usdGroup.style.display = 'none';
+    unit1.innerText = '원';
+    unit2.innerText = '원';
+    unit3.innerText = '원';
+    // 미국식 달러 상태에서 원화로 복귀 시 원화 기본값으로 복귀
+    if (priceInput.value === '80' || parseNumber(priceInput.value) < 1000) {
+      priceInput.value = '70,000';
+      dpsInput.value = '2,800';
+      totalInvestInput.value = '35,000,000';
+    }
+  }
+}
+
+function toggleSingleInputMode() {
+  const modeRadios = document.getElementsByName('single-input-mode');
+  let mode = 'dps';
+  for (const r of modeRadios) {
+    if (r.checked) mode = r.value;
+  }
+
+  const dpsBox = document.getElementById('single-dps-inputs');
+  const rateBox = document.getElementById('single-rate-inputs');
+
+  if (mode === 'dps') {
+    dpsBox.style.display = 'block';
+    rateBox.style.display = 'none';
+  } else {
+    dpsBox.style.display = 'none';
+    rateBox.style.display = 'block';
+  }
+}
+
+function calculateSingle() {
+  const market = getSelectedMarket();
+  const freq = getSelectedFreq();
+  const modeRadios = document.getElementsByName('single-input-mode');
+  let mode = 'dps';
+  for (const r of modeRadios) {
+    if (r.checked) mode = r.value;
+  }
+
+  let totalInvest = 0;
+  let annualGross = 0;
+  let yieldGross = 0;
+  const exchangeRate = (market === 'US') ? parseNumber(document.getElementById('single-exchange-rate').value) || 1380 : 1;
+
+  if (mode === 'dps') {
+    const price = parseNumber(document.getElementById('single-stock-price').value);
+    const count = parseNumber(document.getElementById('single-stock-count').value);
+    const dps = parseNumber(document.getElementById('single-dps').value);
+
+    let rawInvest = price * count;
+    let rawGross = dps * count;
+
+    totalInvest = (market === 'US') ? rawInvest * exchangeRate : rawInvest;
+    annualGross = (market === 'US') ? rawGross * exchangeRate : rawGross;
+    yieldGross = (rawInvest > 0) ? (rawGross / rawInvest) * 100 : 0;
+  } else {
+    let rawInvest = parseNumber(document.getElementById('single-total-invest').value);
+    yieldGross = parseFloat(document.getElementById('single-yield-rate').value) || 0;
+
+    totalInvest = (market === 'US') ? rawInvest * exchangeRate : rawInvest;
+    annualGross = totalInvest * (yieldGross / 100);
+  }
+
+  // 세율 결정
+  let taxRate = 0.154; // 기본 국내 15.4%
+  let taxDesc = '소득세(14%) + 지방소득세(1.4%) = 15.4%';
+
+  if (market === 'US') {
+    taxRate = 0.150; // 미국 현지 원천징수 15.0%
+    taxDesc = '미국 국세청(IRS) 현지 원천징수 15.0%';
+  } else if (market === 'ISA') {
+    taxRate = 0.099; // ISA 초과분 9.9% 분리과세
+    taxDesc = 'ISA 계좌 특례 분리과세 9.9% (종합과세 배제)';
+  } else if (market === 'TAX_FREE') {
+    taxRate = 0.000;
+    taxDesc = '비과세 혜택 또는 연금계좌 과세이연 (세금 0%)';
+  }
+
+  // 10원 단위 절사 규정 반영
+  const annualTax = Math.floor((annualGross * taxRate) / 10) * 10;
+  const annualNet = annualGross - annualTax;
+  const perPayNet = (freq > 0) ? Math.floor(annualNet / freq) : annualNet;
+  const monthlyNet = Math.floor(annualNet / 12);
+  const yieldNet = (totalInvest > 0) ? (annualNet / totalInvest) * 100 : 0;
+
+  // UI 렌더링
+  document.getElementById('res-annual-net').innerText = `${formatCommas(annualNet)} 원`;
+  document.getElementById('res-badge-summary').innerText = `연간 세전 ${formatCommas(annualGross)}원 - 세금 ${formatCommas(annualTax)}원 차감 (세율 ${(taxRate * 100).toFixed(1)}%)`;
+
+  document.getElementById('res-per-pay-net').innerText = `${formatCommas(perPayNet)} 원`;
+  document.getElementById('res-monthly-net').innerText = `${formatCommas(monthlyNet)} 원`;
+  document.getElementById('res-yield-gross').innerText = `${yieldGross.toFixed(2)} %`;
+  document.getElementById('res-annual-tax').innerText = `${formatCommas(annualTax)} 원`;
+
+  // 금융소득종합과세 판정
+  const alertBox = document.getElementById('res-tax-alert');
+  if (market === 'ISA' || market === 'TAX_FREE') {
+    alertBox.className = 'tax-alert-box safe';
+    alertBox.innerHTML = `
+      <div class="tax-alert-icon">🛡️</div>
+      <div>
+        <strong>절세 계좌 비과세 및 분리과세 특례 적용</strong><br>
+        ISA 또는 연금계좌를 통한 배당 수익은 금융소득종합과세(2,000만 원) 합산 대상에서 전액 제외되며, 건강보험료 산정 소득에도 합산되지 않습니다.
+      </div>
+    `;
+  } else if (annualGross > 20000000) {
+    const excess = annualGross - 20000000;
+    alertBox.className = 'tax-alert-box warning';
+    alertBox.innerHTML = `
+      <div class="tax-alert-icon">⚠️</div>
+      <div>
+        <strong>금융소득종합과세(2,000만 원 초과) 대상 경고!</strong><br>
+        연간 세전 배당금 합계가 2,000만 원을 초과하였습니다. 2,000만 원 초과분(${formatCommas(excess)}원)에 대해 근로·사업소득과 합산되어 5월 종합소득세 기본세율(6%~45%)로 누진 과세되며, 건강보험료 피부양자 자격이 박탈될 수 있습니다. ISA 계좌 분산 투자를 권장합니다.
+      </div>
+    `;
+  } else {
+    alertBox.className = 'tax-alert-box safe';
+    alertBox.innerHTML = `
+      <div class="tax-alert-icon">🛡️</div>
+      <div>
+        <strong>금융소득종합과세 안전 구간 (분리과세 종결)</strong><br>
+        연간 총 배당수익이 2,000만 원 이하이므로 원천징수(${(taxRate * 100).toFixed(1)}%)로 납세 의무가 완전히 종결되며, 추가 세무 신고나 건보료 인상 영향이 없습니다.
+      </div>
+    `;
+  }
+
+  // 테이블 명세 갱신
+  document.getElementById('res-tb-total-invest').innerText = `${formatCommas(totalInvest)} 원`;
+  document.getElementById('res-tb-annual-gross').innerText = `${formatCommas(annualGross)} 원`;
+  document.getElementById('res-tb-tax-desc').innerText = taxDesc;
+  document.getElementById('res-tb-tax-amount').innerText = `- ${formatCommas(annualTax)} 원`;
+  document.getElementById('res-tb-annual-net').innerText = `${formatCommas(annualNet)} 원`;
+  document.getElementById('res-tb-per-pay-net').innerText = `${formatCommas(perPayNet)} 원`;
+  document.getElementById('res-tb-freq-desc').innerText = `${getFreqName(freq)} 기준 회차별 실수령액`;
+  document.getElementById('res-tb-yield-net').innerText = `${yieldNet.toFixed(2)} %`;
+}
+
+function getFreqName(freq) {
+  if (freq === 12) return '월배당 (연 12회)';
+  if (freq === 4) return '분기배당 (연 4회)';
+  if (freq === 2) return '반기배당 (연 2회)';
+  return '연배당 (연 1회)';
+}
+
+/* ─── 5. TAB 2: 다종목 배당 포트폴리오 로직 ─── */
+let portfolioStocks = [];
+
+function loadPortfolioPreset(type) {
+  portfolioStocks = [];
+  if (type === 'us_growth') {
+    portfolioStocks.push({ name: 'SCHD (미국배당다우존스)', invest: 30000000, yieldRate: 3.6, freq: 4, taxRate: 0.150 });
+    portfolioStocks.push({ name: 'JEPI (월배당 커버드콜)', invest: 20000000, yieldRate: 8.2, freq: 12, taxRate: 0.150 });
+    portfolioStocks.push({ name: 'O (리얼티인컴 월배당)', invest: 15000000, yieldRate: 5.4, freq: 12, taxRate: 0.150 });
+  } else if (type === 'kr_stable') {
+    portfolioStocks.push({ name: '삼성전자우', invest: 35000000, yieldRate: 2.8, freq: 4, taxRate: 0.154 });
+    portfolioStocks.push({ name: '맥쿼리인프라', invest: 25000000, yieldRate: 6.2, freq: 2, taxRate: 0.154 });
+    portfolioStocks.push({ name: '현대차2우B', invest: 15000000, yieldRate: 7.1, freq: 4, taxRate: 0.154 });
+  } else if (type === 'fire_mix') {
+    portfolioStocks.push({ name: 'TIGER 미국배당다우존스(ISA)', invest: 20000000, yieldRate: 3.7, freq: 12, taxRate: 0.099 });
+    portfolioStocks.push({ name: 'SCHD 직투', invest: 25000000, yieldRate: 3.6, freq: 4, taxRate: 0.150 });
+    portfolioStocks.push({ name: '맥쿼리인프라', invest: 20000000, yieldRate: 6.2, freq: 2, taxRate: 0.154 });
+    portfolioStocks.push({ name: 'JEPQ (나스닥 커버드콜)', invest: 15000000, yieldRate: 9.5, freq: 12, taxRate: 0.150 });
+  }
+  renderPortfolioRows();
+  calculatePortfolio();
+}
+
+function addPortfolioRow() {
+  portfolioStocks.push({
+    name: `배당주 ${portfolioStocks.length + 1}`,
+    invest: 10000000,
+    yieldRate: 4.5,
+    freq: 4,
+    taxRate: 0.154
+  });
+  renderPortfolioRows();
+  calculatePortfolio();
+}
+
+function removePortfolioRow(index) {
+  if (portfolioStocks.length <= 1) {
+    alert('최소 1개 이상의 종목이 유지되어야 합니다.');
+    return;
+  }
+  portfolioStocks.splice(index, 1);
+  renderPortfolioRows();
+  calculatePortfolio();
+}
+
+function renderPortfolioRows() {
+  const container = document.getElementById('portfolio-stock-list');
+  container.innerHTML = '';
+
+  portfolioStocks.forEach((stock, idx) => {
+    const row = document.createElement('div');
+    row.className = 'portfolio-stock-row';
+    row.innerHTML = `
+      <div>
+        <input type="text" class="form-input" style="padding:8px 10px;font-size:13px;" value="${stock.name}" oninput="portfolioStocks[${idx}].name = this.value;">
+      </div>
+      <div class="input-wrapper">
+        <input type="text" class="form-input num-font" style="padding:8px 10px;font-size:13px;" value="${formatCommas(stock.invest)}" oninput="formatNumberInput(this); portfolioStocks[${idx}].invest = parseNumber(this.value); calculatePortfolio();">
+        <span class="input-unit" style="font-size:11px;right:10px;">원</span>
+      </div>
+      <div class="input-wrapper">
+        <input type="number" step="0.1" class="form-input num-font" style="padding:8px 10px;font-size:13px;" value="${stock.yieldRate}" oninput="portfolioStocks[${idx}].yieldRate = parseFloat(this.value)||0; calculatePortfolio();">
+        <span class="input-unit" style="font-size:11px;right:10px;">%</span>
+      </div>
+      <div>
+        <select class="form-input" style="padding:8px 6px;font-size:12px;" onchange="portfolioStocks[${idx}].freq = parseInt(this.value); calculatePortfolio();">
+          <option value="12" ${stock.freq === 12 ? 'selected' : ''}>월배당(12)</option>
+          <option value="4" ${stock.freq === 4 ? 'selected' : ''}>분기(4)</option>
+          <option value="2" ${stock.freq === 2 ? 'selected' : ''}>반기(2)</option>
+          <option value="1" ${stock.freq === 1 ? 'selected' : ''}>연배당(1)</option>
+        </select>
+      </div>
+      <div>
+        <select class="form-input" style="padding:8px 6px;font-size:12px;" onchange="portfolioStocks[${idx}].taxRate = parseFloat(this.value); calculatePortfolio();">
+          <option value="0.154" ${stock.taxRate === 0.154 ? 'selected' : ''}>국내 15.4%</option>
+          <option value="0.150" ${stock.taxRate === 0.150 ? 'selected' : ''}>미국 15%</option>
+          <option value="0.099" ${stock.taxRate === 0.099 ? 'selected' : ''}>ISA 9.9%</option>
+          <option value="0.000" ${stock.taxRate === 0 ? 'selected' : ''}>비과세 0%</option>
+        </select>
+      </div>
+      <div>
+        <button type="button" class="btn-remove-stock" onclick="removePortfolioRow(${idx})" title="삭제">✕</button>
+      </div>
+    `;
+    container.appendChild(row);
+  });
+}
+
+function calculatePortfolio() {
+  let totalInvest = 0;
+  let totalAnnualGross = 0;
+  let totalAnnualTax = 0;
+  let totalAnnualNet = 0;
+
+  // 12개월 월별 배당금 배열
+  const monthlyAmounts = new Array(12).fill(0);
+
+  portfolioStocks.forEach(s => {
+    const gross = s.invest * (s.yieldRate / 100);
+    const tax = Math.floor((gross * s.taxRate) / 10) * 10;
+    const net = gross - tax;
+
+    totalInvest += s.invest;
+    totalAnnualGross += gross;
+    totalAnnualTax += tax;
+    totalAnnualNet += net;
+
+    // 월별 분배
+    if (s.freq === 12) {
+      const perMonth = net / 12;
+      for (let m = 0; m < 12; m++) monthlyAmounts[m] += perMonth;
+    } else if (s.freq === 4) {
+      // 3, 6, 9, 12월 또는 2, 5, 8, 11월
+      const perPay = net / 4;
+      [2, 5, 8, 11].forEach(m => monthlyAmounts[m] += perPay);
+    } else if (s.freq === 2) {
+      const perPay = net / 2;
+      [5, 11].forEach(m => monthlyAmounts[m] += perPay);
+    } else {
+      monthlyAmounts[11] += net; // 연말 배당
+    }
+  });
+
+  const monthlyNetAvg = Math.floor(totalAnnualNet / 12);
+  const avgYield = (totalInvest > 0) ? (totalAnnualNet / totalInvest) * 100 : 0;
+
+  // 결과 UI 반영
+  document.getElementById('results-portfolio').style.display = 'block';
+  document.getElementById('port-res-total-invest').innerText = `${formatCommas(totalInvest)} 원`;
+  document.getElementById('port-res-annual-net').innerText = `${formatCommas(totalAnnualNet)} 원`;
+  document.getElementById('port-res-monthly-net').innerText = `${formatCommas(monthlyNetAvg)} 원`;
+  document.getElementById('port-res-avg-yield').innerText = `${avgYield.toFixed(2)} %`;
+
+  // 월별 캘린더 바 차트 렌더링
+  const maxMonthly = Math.max(...monthlyAmounts, 1);
+  const calContainer = document.getElementById('calendar-bar-container');
+  calContainer.innerHTML = '';
+
+  monthlyAmounts.forEach((amt, idx) => {
+    const heightPercent = Math.min(100, Math.max(8, (amt / maxMonthly) * 100));
+    const col = document.createElement('div');
+    col.className = 'cal-col';
+    col.innerHTML = `
+      <div class="cal-amount">${formatCommas(amt)}원</div>
+      <div class="cal-bar-wrapper">
+        <div class="cal-bar" style="height:${heightPercent}%;"></div>
+      </div>
+      <div class="cal-month">${idx + 1}월</div>
+    `;
+    calContainer.appendChild(col);
+  });
+}
+
+/* ─── 6. TAB 3: 목표 월배당 역산 로직 (FIRE) ─── */
+function setTargetQuick(val) {
+  document.getElementById('target-monthly-net').value = formatCommas(val);
+  calculateTarget();
+}
+
+function calculateTarget() {
+  const targetMonthlyNet = parseNumber(document.getElementById('target-monthly-net').value);
+  const yieldRate = parseFloat(document.getElementById('target-yield').value) || 0;
+  const taxRate = parseFloat(document.getElementById('target-tax-type').value) || 0;
+
+  const targetAnnualNet = targetMonthlyNet * 12;
+  // 세후 = 세전 * (1 - taxRate) => 세전 = 세후 / (1 - taxRate)
+  const targetAnnualGross = (1 - taxRate > 0) ? targetAnnualNet / (1 - taxRate) : targetAnnualNet;
+  const annualTax = targetAnnualGross - targetAnnualNet;
+  // 원금 = 세전 / (yieldRate / 100)
+  const requiredCapital = (yieldRate > 0) ? targetAnnualGross / (yieldRate / 100) : 0;
+  const dailyNet = Math.round(targetAnnualNet / 365);
+
+  document.getElementById('target-res-required-capital').innerText = `${formatCommas(requiredCapital)} 원`;
+  document.getElementById('target-res-badge-summary').innerText = `배당수익률 ${yieldRate}% 기준 매월 세후 ${formatCommas(targetMonthlyNet)}원 수령 가능`;
+
+  document.getElementById('target-res-annual-gross').innerText = `${formatCommas(targetAnnualGross)} 원`;
+  document.getElementById('target-res-annual-net').innerText = `${formatCommas(targetAnnualNet)} 원`;
+  document.getElementById('target-res-annual-tax').innerText = `${formatCommas(annualTax)} 원`;
+  document.getElementById('target-res-daily-net').innerText = `${formatCommas(dailyNet)} 원`;
+
+  // 종합과세 안내
+  const alertBox = document.getElementById('target-comprehensive-alert');
+  const alertText = document.getElementById('target-alert-text');
+  if (taxRate === 0.099 || taxRate === 0.000) {
+    alertBox.className = 'tax-alert-box safe';
+    alertText.innerHTML = '절세 계좌(ISA/연금)를 활용하므로 금융소득종합과세(2,000만 원) 합산 대상에서 전액 배제됩니다.';
+  } else if (targetAnnualGross > 20000000) {
+    alertBox.className = 'tax-alert-box warning';
+    alertText.innerHTML = `⚠️ <strong>주의:</strong> 목표 연간 세전 배당금(${formatCommas(targetAnnualGross)}원)이 2,000만 원을 초과하여 금융소득종합과세 및 건보료 피부양자 탈락 위험이 있습니다. ISA 또는 배우자 분산 투자를 추천합니다.`;
+  } else {
+    alertBox.className = 'tax-alert-box safe';
+    alertText.innerHTML = '연간 금융소득이 2,000만 원 이하이므로 금융소득종합과세 걱정 없이 원천징수로 완료됩니다.';
+  }
+}
+
+/* ─── 7. DRIP 배당 재투자 복리 시뮬레이터 로직 ─── */
+function runDripSimulation() {
+  const initInvest = parseNumber(document.getElementById('drip-init-invest').value);
+  const monthlyAdd = parseNumber(document.getElementById('drip-monthly-add').value);
+  const totalReturnRate = (parseFloat(document.getElementById('drip-yield').value) || 0) / 100;
+
+  const years = [1, 3, 5, 10, 15, 20];
+  const tbody = document.getElementById('drip-table-body');
+  tbody.innerHTML = '';
+
+  years.forEach(y => {
+    let balance = initInvest;
+    let totalDeposited = initInvest;
+    const monthlyRate = totalReturnRate / 12;
+
+    for (let m = 0; m < y * 12; m++) {
+      balance = (balance + monthlyAdd) * (1 + monthlyRate);
+      totalDeposited += monthlyAdd;
+    }
+
+    const estMonthlyNet = (balance * (totalReturnRate * 0.846)) / 12; // 15.4% 세후 기준
+    const multiple = (totalDeposited > 0) ? (balance / totalDeposited).toFixed(1) : 1;
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td style="padding:10px;font-weight:700;">${y}년 후</td>
+      <td style="padding:10px;" class="num-font">${formatCommas(totalDeposited)}원</td>
+      <td style="padding:10px;font-weight:800;color:#065f46;" class="num-font">${formatCommas(balance)}원</td>
+      <td style="padding:10px;font-weight:700;color:#059669;" class="num-font">${formatCommas(estMonthlyNet)}원/월</td>
+      <td style="padding:10px;font-weight:700;color:#2563eb;">${multiple}배</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+/* ─── 8. 결과 요약 텍스트 복사 ─── */
+function copySingleSummary() {
+  const currentYear = new Date().getFullYear();
+  const annualNet = document.getElementById('res-annual-net').innerText;
+  const annualGross = document.getElementById('res-tb-annual-gross').innerText;
+  const yieldGross = document.getElementById('res-yield-gross').innerText;
+  const monthlyNet = document.getElementById('res-monthly-net').innerText;
+
+  const summary = `[${currentYear} 주식 배당금 정밀 계산 결과]\n• 연간 세전 배당금: ${annualGross}\n• 배당수익률: ${yieldGross}\n• 연간 세후 실수령액: ${annualNet}\n• 월 환산 실수령액: ${monthlyNet}\n\n* 출처: 배당마스터 계산기 (https://yourtools.co.kr/dividend-calculator)`;
+
+  navigator.clipboard.writeText(summary).then(() => {
+    alert('계산 결과가 클립보드에 복사되었습니다! 카카오톡이나 메모장에 붙여넣기 하세요.');
+  }).catch(() => {
+    alert('복사 권한이 제한되어 있습니다.');
+  });
+}
+
+/* ─── 9. FAQ 아코디언 토글 ─── */
+function toggleFaq(btn) {
+  btn.parentElement.classList.toggle('open');
+}
+
+/* ─── 10. 환영 모달 전면 광고창 제어 (24시간 로컬스토리지) ─── */
+function checkWelcomeModalCookie() {
+  const hideUntil = localStorage.getItem('hide_dividend_welcome_modal');
+  if (hideUntil && new Date().getTime() < parseInt(hideUntil, 10)) {
+    document.getElementById('welcome-modal').style.display = 'none';
+  } else {
+    document.getElementById('welcome-modal').style.display = 'flex';
+  }
+}
+
+function closeWelcomeModal() {
+  const chk = document.getElementById('chk-hide-today');
+  if (chk && chk.checked) {
+    const expireTime = new Date().getTime() + (24 * 60 * 60 * 1000); // 24시간
+    localStorage.setItem('hide_dividend_welcome_modal', expireTime.toString());
+  }
+  document.getElementById('welcome-modal').style.display = 'none';
+}
+
+/* ─── 11. 애드센스 정책 모달 열기/닫기 ─── */
+function openPolicyModal(id) {
+  document.getElementById(id).classList.add('open');
+}
+
+function closePolicyModal(id) {
+  document.getElementById(id).classList.remove('open');
+}
+
+// 모달 배경 클릭 시 닫기
+window.addEventListener('click', (e) => {
+  if (e.target.classList.contains('policy-modal-overlay')) {
+    e.target.classList.remove('open');
+  }
+});
+
+/* ─── 12. 모바일 하단 스티키 광고 제어 ─── */
+function closeMobileStickyAd() {
+  const ad = document.getElementById('mobile-sticky-ad');
+  if (ad) ad.style.display = 'none';
+}
+
+/* ─── 초기화 이벤트 ─── */
+window.addEventListener('DOMContentLoaded', () => {
+  updateDynamicYears();
+  checkWelcomeModalCookie();
+  calculateSingle();
+  runDripSimulation();
+});
+
+// 1분마다 연도 동기화
+setInterval(updateDynamicYears, 60000);
+</script>
+
+<!-- ─── 모바일 전용 하단 고정 스티키 배너 (Mobile Sticky Anchor Ad) ─── -->
+<aside class="mobile-sticky-ad" id="mobile-sticky-ad" aria-label="모바일 하단 광고">
+  
+  
+  <div class="mobile-sticky-ad-content">
+    <div class="mobile-sticky-ad-info">
+      <span class="icon">💰</span>
+      <div>
+        <div class="mobile-sticky-ad-text">월 100만 원 배당 파이어족 역산기</div>
+        <div class="mobile-sticky-ad-sub">내 목표 수령액에 필요한 투자원금 확인</div>
+      </div>
+    </div>
+    <button type="button" class="mobile-sticky-ad-btn" onclick="switchTab('target'); closeMobileStickyAd();">역산하기</button>
+  </div>
+</aside>
+
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

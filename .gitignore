@@ -1,5 +1,15 @@
-.vercel
-node_modules
+# OS & Editor
 .DS_Store
 Thumbs.db
 *.log
+
+# Nested repos & dev tools (not part of site output)
+unslop/
+used-car-calculator/.git/
+
+# Local dev / generator scripts
+generate-data.js
+generate-saju-data.js
+generate-sitemap.js
+refactor-mobile-first.js
+mediself-server.js

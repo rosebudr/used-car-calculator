@@ -1,0 +1,3174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>전기차·하이브리드 vs 내연기관 유지비 손익분기점 계산기 | 실구매가·TCO 총비용 비교</title>
+<meta name="description" content="전기차(EV), 하이브리드(HEV), 가솔린/디젤 내연기관의 신차 실구매가부터 유류비·전기 충전비, 자동차세, 취등록세 감면, 보험료, 정비비까지 총소유비용(TCO) 및 손익분기점 도달 시점(연수·주행거리)을 실시간으로 정밀 계산해 드립니다.">
+<meta name="keywords" content="전기차 손익분기점 계산기, 하이브리드 가솔린 유지비 비교, 전기차 유지비 계산기, 전기차 보조금, 하이브리드 취등록세 감면, 자동차세 계산기, 전기차 충전요금, TCO 계산기, 아이오닉5 유지비, 쏘렌토 하이브리드 유지비">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/ev-calculator">
+
+<!-- Open Graph (카카오톡, 네이버, 토스, 페이스북 공유 최적화) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스마트 카라이프 TCO 금융 계산기">
+<meta property="og:title" content="전기차·하이브리드 vs 내연기관 유지비 손익분기점 계산기">
+<meta property="og:description" content="내 주행거리와 유가, 충전 요금으로 몇 년 몇 km를 타야 전기차·하이브리드가 이득일까? 1초 만에 무료로 확인하는 실구매가 & 10개년 총비용 시뮬레이션.">
+<meta property="og:url" content="https://yourtools.co.kr/ev-calculator">
+<meta property="og:image" content="https://yourtools.co.kr/og-ev-calc.png">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전기차·하이브리드 vs 내연기관 유지비 손익분기점 계산기">
+<meta name="twitter:description" content="신차 출고가, 친환경차 보조금, 취등록세 감면, 유류비·전기세, 자동차세 차이를 반영한 정밀 손익분기점 산출">
+<meta name="twitter:image" content="https://yourtools.co.kr/og-ev-calc.png">
+
+<!-- 검색엔진 소유권 확인 태그 (네이버 서치어드바이저 / 구글 서치콘솔) -->
+<meta name="naver-site-verification" content="naver_verification_code_here">
+<meta name="google-site-verification" content="google_verification_code_here">
+
+<!-- 구글 애드센스 공식 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- 구조화된 데이터: WebApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "전기차·하이브리드 vs 내연기관 유지비 손익분기점 계산기",
+  "description": "국고 및 지자체 친환경차 보조금, 취등록세 감면, 배기량별 자동차세, 유가 및 전기차 충전요금을 반영한 총소유비용(TCO) 및 손익분기점 산출 온라인 도구",
+  "url": "https://yourtools.co.kr/ev-calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- 구조화된 데이터: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "전기차와 내연기관의 손익분기점은 대략 몇 년, 몇 km 정도인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "일반적으로 보조금을 적용한 동급 전기차와 가솔린 차량의 실구매가 차이가 약 600만~900만원 수준일 때, 연간 1.5만~2만 km를 주행하고 집밥(완속 충전 70% 이상)을 주로 활용할 경우 약 3년~4년 6개월(누적 주행거리 약 5만~8만 km) 시점에 초기 구매 비용 차액을 모두 회수하고 손익분기점을 돌파합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "하이브리드 자동차의 취등록세 감면 혜택은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "지방세특례제한법 제66조에 따라 친환경 하이브리드(HEV) 승용차는 취득세 산출세액에서 최대 40만원까지 감면 혜택이 적용됩니다. 전기차(EV)의 경우 최대 140만원까지 감면됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "전기차의 연간 자동차세는 어떻게 부과되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "전기차는 엔진 배기량이 없으므로 지방세법 제127조에 따라 '그 밖의 비영업용 승용자동차'로 분류되어 연간 본세 100,000원에 지방교육세 30%(30,000원)가 가산되어 연간 총 130,000원이 고정 부과됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "아파트 완속 충전과 고속도로 급속 충전의 비용 차이는 어느 정도인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아파트 단지 내 비공용/공용 완속 충전기는 1kWh당 약 220~270원 수준인 반면, 고속도로 휴게소 및 공용 100kW~350kW 급속 충전기는 1kWh당 약 347~380원 수준입니다. 집이나 직장에서 완속 충전 비중이 70% 이상일 때 유지비 절감 효과가 극대화됩니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- 구조화된 데이터: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://yourtools.co.kr/ev-calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "자동차 금융 계산기",
+      "item": "https://yourtools.co.kr/ev-calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "전기차·하이브리드 손익분기점 계산기",
+      "item": "https://yourtools.co.kr/ev-calculator"
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #0f172a;
+  --primary-dark: #020617;
+  --primary-accent: #2563eb;
+  --primary-light: #eff6ff;
+  
+  --ev-blue: #0284c7;
+  --ev-blue-light: #e0f2fe;
+  --ev-blue-border: #7dd3fc;
+  
+  --hev-green: #059669;
+  --hev-green-light: #ecfdf5;
+  --hev-green-border: #6ee7b7;
+  
+  --ice-gray: #475569;
+  --ice-gray-light: #f1f5f9;
+  --ice-gray-border: #cbd5e1;
+  
+  --accent-orange: #ea580c;
+  --accent-orange-light: #fff7ed;
+  
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --border: #e2e8f0;
+  --text-main: #0f172a;
+  --text-sub: #475569;
+  --text-muted: #94a3b8;
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.03);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+  
+  --container-max: 1040px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── input[type="number"] 브라우저 기본 스핀 버튼 제거 (숫자 잘림 원천 방지) ─── */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.65;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
+}
+
+/* ─── Top Global Navigation Bar ─── */
+.top-nav {
+  background: var(--primary-dark);
+  color: #e2e8f0;
+  padding: 10px 16px;
+  font-size: 13px;
+  border-bottom: 1px solid #1e293b;
+  position: relative;
+  z-index: 50;
+}
+.top-nav-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.brand-logo {
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-logo .logo-icon {
+  background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+.nav-links {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 2px;
+}
+.nav-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 12.5px;
+  transition: color 0.15s ease;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+/* ─── Hero Header ─── */
+header.hero {
+  background: linear-gradient(145deg, #090d16 0%, #0f172a 45%, #1e293b 100%);
+  color: #ffffff;
+  padding: 48px 20px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+header.hero::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.18) 0%, rgba(16, 185, 129, 0.08) 45%, transparent 70%);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.hero-badge-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  padding: 5px 14px;
+  border-radius: var(--radius-full);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #7dd3fc;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-size: clamp(22px, 5.2vw, 36px);
+  font-weight: 900;
+  line-height: 1.32;
+  margin-bottom: 14px;
+  letter-spacing: -0.025em;
+}
+.hero h1 .highlight-text {
+  background: linear-gradient(120deg, #38bdf8 0%, #34d399 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero p {
+  font-size: clamp(14px, 2.7vw, 16px);
+  color: #cbd5e1;
+  max-width: 680px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+.hero-meta-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+.hero-meta-bar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ─── Desktop Side Wing Ads (1380px+) ─── */
+.ad-wing-wrapper {
+  position: fixed;
+  top: 110px;
+  width: 160px;
+  height: 600px;
+  z-index: 30;
+  display: none;
+}
+@media (min-width: 1400px) {
+  .ad-wing-wrapper { display: block; }
+}
+.ad-wing-left {
+  left: max(16px, calc(50% - (var(--container-max) / 2) - 180px));
+}
+.ad-wing-right {
+  right: max(16px, calc(50% - (var(--container-max) / 2) - 180px));
+}
+.ad-wing-card {
+  width: 160px;
+  height: 600px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  text-align: center;
+}
+.ad-wing-tag {
+  font-size: 10px;
+  color: var(--text-muted);
+  background: #f1f5f9;
+  padding: 5px 0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border);
+}
+.ad-wing-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 8px;
+  background: #fafafa;
+}
+.ad-wing-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 1px dashed #cbd5e1;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  font-size: 12px;
+  color: var(--text-sub);
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+.ad-wing-placeholder .promo-title {
+  font-weight: 700;
+  color: var(--primary-accent);
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+/* ─── Ad Zones (In-page) ─── */
+.ad-zone {
+  max-width: var(--container-max);
+  margin: 18px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+.ad-slot-box {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 14px 10px;
+  min-height: 90px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.ad-slot-box .ad-tag {
+  display: block;
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.ad-slot-box .ad-mock-text {
+  font-size: 12.5px;
+  color: var(--text-sub);
+}
+
+/* 애드센스 승인 전/미송출(unfilled) 시 빈 검은 사각형 방지 및 깔끔한 접힘 처리 */
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
+
+/* ─── 인라인 및 섹션 내부 프리미엄 광고 슬롯 (여러 곳 추가) ─── */
+.ad-inline-slot {
+  margin: 20px 0;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  position: relative;
+  text-align: center;
+}
+.ad-inline-slot .ad-label {
+  display: block;
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.ad-placeholder-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: var(--radius-sm);
+  text-align: left;
+}
+.ad-promo-text {
+  flex: 1;
+  min-width: 220px;
+}
+.ad-promo-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ad-promo-sub {
+  font-size: 12px;
+  color: var(--text-sub);
+}
+.ad-promo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--primary-accent);
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+  border: none;
+}
+.ad-promo-badge:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* ─── Main Content Container ─── */
+main.calc-container {
+  max-width: var(--container-max);
+  margin: -36px auto 40px;
+  padding: 0 16px;
+  position: relative;
+  z-index: 10;
+}
+
+/* ─── Card Container ─── */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 26px 22px;
+  margin-bottom: 22px;
+}
+@media (min-width: 768px) {
+  .card { padding: 32px 30px; }
+}
+
+/* ─── Section Header Inside Card ─── */
+.card-header {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+}
+.card-header h2 {
+  font-size: clamp(17px, 3.8vw, 20px);
+  font-weight: 800;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card-header p {
+  font-size: 13px;
+  color: var(--text-sub);
+  margin-top: 4px;
+}
+
+/* ─── Preset Quick Selector ─── */
+.preset-section {
+  background: #f1f5f9;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 22px;
+  border: 1px solid #e2e8f0;
+}
+.preset-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.preset-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 8px;
+}
+.preset-btn {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-main);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.preset-btn span.preset-sub {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-sub);
+}
+.preset-btn:hover {
+  border-color: var(--primary-accent);
+  color: var(--primary-accent);
+  background: #f8faff;
+  transform: translateY(-1px);
+}
+.preset-btn.active {
+  border-color: var(--primary-accent);
+  background: #eff6ff;
+  color: var(--primary-accent);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ─── Global Environment Parameters (Grid) ─── */
+.env-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.form-group label span.label-badge {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--primary-accent);
+  background: var(--primary-light);
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+.input-with-unit {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.input-with-unit input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 14.5px;
+  font-family: inherit;
+  font-weight: 600;
+  color: var(--text-main);
+  background: #ffffff;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.input-with-unit input {
+  padding-right: 52px;
+}
+.input-with-unit.unit-percent input {
+  padding-right: 28px !important;
+}
+.input-with-unit .unit {
+  position: absolute;
+  right: 12px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-weight: 500;
+  pointer-events: none;
+}
+.input-with-unit.unit-percent .unit {
+  right: 10px;
+}
+.input-with-unit input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--primary-accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+.helper-text {
+  font-size: 11.5px;
+  color: var(--text-sub);
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+/* Range Slider with Live Number Display */
+.range-slider-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+.range-slider-wrap input[type="range"] {
+  flex: 1;
+  min-width: 100px;
+  height: 6px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  outline: none;
+  accent-color: var(--primary-accent);
+  cursor: pointer;
+}
+.range-slider-wrap .input-with-unit {
+  flex-shrink: 0;
+}
+
+/* ─── Vehicles 3-Column Comparison Grid ─── */
+.vehicles-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 10px;
+}
+@media (min-width: 900px) {
+  .vehicles-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.vehicle-box {
+  border-radius: var(--radius-md);
+  padding: 20px 16px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+.vehicle-box:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* Category Specific Theming */
+.vehicle-box.ice-box {
+  border-top: 5px solid var(--ice-gray);
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 60px);
+}
+.vehicle-box.hev-box {
+  border-top: 5px solid var(--hev-green);
+  background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 60px);
+}
+.vehicle-box.ev-box {
+  border-top: 5px solid var(--ev-blue);
+  background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 60px);
+}
+
+.vehicle-box-header {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.vehicle-type-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.ice-box .vehicle-type-badge {
+  background: var(--ice-gray-light);
+  color: var(--ice-gray);
+}
+.hev-box .vehicle-type-badge {
+  background: var(--hev-green-light);
+  color: var(--hev-green);
+}
+.ev-box .vehicle-type-badge {
+  background: var(--ev-blue-light);
+  color: var(--ev-blue);
+}
+
+.vehicle-model-name {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-top: 6px;
+}
+
+.v-input-group {
+  margin-bottom: 13px;
+}
+.v-input-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+  display: block;
+}
+.v-input-group input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-main);
+  background: #ffffff;
+}
+.v-input-group .input-unit-wrap {
+  position: relative;
+}
+.v-input-group .input-unit-wrap input {
+  padding-right: 42px;
+}
+.v-input-group .input-unit-wrap .unit {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 11.5px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.v-input-group input:focus {
+  outline: none;
+  border-color: var(--primary-accent);
+}
+
+/* Feature Notice inside vehicle box */
+.v-feature-note {
+  font-size: 11px;
+  line-height: 1.45;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.ice-box .v-feature-note {
+  background: #f1f5f9;
+  color: #475569;
+}
+.hev-box .v-feature-note {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+.ev-box .v-feature-note {
+  background: #f0f9ff;
+  color: #075985;
+  border: 1px solid #bae6fd;
+}
+
+/* ─── Action Buttons ─── */
+.btn-action-wrap {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+.btn-calc-submit {
+  flex: 2;
+  min-width: 200px;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.btn-calc-submit:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.45);
+}
+.btn-reset {
+  flex: 1;
+  min-width: 120px;
+  background: #f1f5f9;
+  border: 1px solid var(--border);
+  color: var(--text-sub);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.btn-reset:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+/* ─── Results Dashboard Section ─── */
+.results-section {
+  scroll-margin-top: 30px;
+}
+.summary-highlight-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+.summary-highlight-card::after {
+  content: '';
+  position: absolute;
+  right: -50px;
+  bottom: -50px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.summary-badge-top {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.2);
+  color: #7dd3fc;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  margin-bottom: 12px;
+}
+.summary-main-verdict {
+  font-size: clamp(20px, 4.2vw, 27px);
+  font-weight: 900;
+  line-height: 1.35;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+.summary-main-verdict .accent-green {
+  color: #34d399;
+}
+.summary-main-verdict .accent-blue {
+  color: #38bdf8;
+}
+.summary-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.summary-stat-item {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+}
+.summary-stat-label {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+.summary-stat-val {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+/* ─── Break-even Metric Comparison Cards ─── */
+.be-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+@media (min-width: 768px) {
+  .be-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.be-card {
+  background: #ffffff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+  transition: all 0.2s ease;
+}
+.be-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.be-card-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+.be-card-val {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+.be-card-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.be-card.ev-vs-ice {
+  border-color: #bae6fd;
+  background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+}
+.be-card.ev-vs-ice .be-card-val { color: var(--ev-blue); }
+
+.be-card.hev-vs-ice {
+  border-color: #a7f3d0;
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 100%);
+}
+.be-card.hev-vs-ice .be-card-val { color: var(--hev-green); }
+
+.be-card.ev-vs-hev {
+  border-color: #fed7aa;
+  background: linear-gradient(180deg, #fff7ed 0%, #ffffff 100%);
+}
+.be-card.ev-vs-hev .be-card-val { color: var(--accent-orange); }
+
+/* ─── Interactive Canvas Chart Container ─── */
+.chart-container-box {
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.chart-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.legend-color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+.dot-ice { background: var(--ice-gray); }
+.dot-hev { background: var(--hev-green); }
+.dot-ev { background: var(--ev-blue); }
+
+.canvas-wrapper {
+  position: relative;
+  width: 100%;
+  height: 320px;
+}
+#tcoChartCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ─── Detailed TCO Comparison Table ─── */
+.table-responsive-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+table.tco-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: right;
+  min-width: 600px;
+}
+table.tco-table th,
+table.tco-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+}
+table.tco-table th {
+  background: #f8fafc;
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 12.5px;
+}
+table.tco-table th:first-child,
+table.tco-table td:first-child {
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-main);
+}
+table.tco-table tbody tr:hover {
+  background: #f1f5f9;
+}
+table.tco-table tr.highlight-row {
+  background: #eff6ff;
+  font-weight: 700;
+}
+table.tco-table tr.highlight-row td {
+  color: var(--primary-accent);
+}
+table.tco-table .col-ice { color: var(--ice-gray); }
+table.tco-table .col-hev { color: var(--hev-green); font-weight: 600; }
+table.tco-table .col-ev { color: var(--ev-blue); font-weight: 600; }
+
+/* ─── Share & Save Toolbar ─── */
+.share-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.btn-share {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-sub);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+.btn-share:hover {
+  border-color: var(--primary-accent);
+  color: var(--primary-accent);
+  background: #f8fafc;
+}
+
+/* ─── High-Quality SEO Article & Educational Content ─── */
+.article-section {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 32px 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+@media (min-width: 768px) {
+  .article-section { padding: 44px 36px; }
+}
+.article-section h2 {
+  font-size: clamp(20px, 4vw, 26px);
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+.article-section .article-lead {
+  font-size: 15px;
+  color: var(--text-sub);
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.guide-block {
+  margin-bottom: 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.guide-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.guide-block h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.guide-block p {
+  font-size: 14.5px;
+  color: #334155;
+  margin-bottom: 12px;
+  line-height: 1.75;
+}
+.guide-block ul, .guide-block ol {
+  padding-left: 20px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: #334155;
+}
+.guide-block li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.tip-box {
+  background: #eff6ff;
+  border-left: 4px solid var(--primary-accent);
+  padding: 14px 18px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin: 16px 0;
+  font-size: 13.5px;
+  color: #1e3a8a;
+  line-height: 1.65;
+}
+.tip-box strong {
+  color: #172554;
+}
+
+/* ─── FAQ Accordion ─── */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #ffffff;
+}
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background: #f8fafc;
+  border: none;
+  padding: 16px 18px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  transition: background 0.15s ease;
+}
+.faq-question:hover {
+  background: #f1f5f9;
+}
+.faq-question .faq-icon {
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+.faq-item.open .faq-icon {
+  transform: rotate(180deg);
+}
+.faq-answer {
+  display: none;
+  padding: 16px 18px;
+  font-size: 14px;
+  color: var(--text-sub);
+  line-height: 1.7;
+  border-top: 1px solid var(--border);
+  background: #ffffff;
+}
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+/* ─── Footer ─── */
+footer {
+  background: var(--primary-dark);
+  color: #94a3b8;
+  padding: 44px 20px 80px;
+  font-size: 13px;
+  border-top: 1px solid #1e293b;
+}
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #1e293b;
+}
+.footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+.footer-links a:hover {
+  color: #38bdf8;
+}
+.footer-disclaimer {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+.footer-copy {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* ─── Welcome Interstitial Ad Modal ─── */
+.welcome-ad-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+.welcome-ad-box {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 460px;
+  width: 100%;
+  padding: 28px 22px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  animation: modalFadeIn 0.3s ease;
+}
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+.welcome-ad-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: none;
+  font-size: 16px;
+  color: var(--text-sub);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+.welcome-ad-close:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+.welcome-icon-ring {
+  width: 52px;
+  height: 52px;
+  background: #e0f2fe;
+  color: #0284c7;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+.welcome-ad-box h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.welcome-ad-box p {
+  font-size: 13px;
+  color: var(--text-sub);
+  margin-bottom: 18px;
+  line-height: 1.55;
+}
+.welcome-ad-slot-frame {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-sm);
+  padding: 12px 10px;
+  margin-bottom: 18px;
+}
+.welcome-ad-slot-frame .ad-tag {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+.welcome-modal-btn {
+  width: 100%;
+  background: var(--primary-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 13px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.welcome-modal-btn:hover {
+  background: #1d4ed8;
+}
+.welcome-modal-footer-opts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+.welcome-modal-footer-opts label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ─── Mobile Sticky Bottom Anchor Ad ─── */
+.mobile-anchor-ad {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 8px 12px;
+  z-index: 999;
+  border-top: 1px solid #334155;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@media (min-width: 1024px) {
+  .mobile-anchor-ad { display: none; }
+}
+.anchor-ad-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-between;
+}
+.anchor-ad-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.anchor-ad-badge {
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.anchor-ad-close {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 16px;
+  padding: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* ─── Policy Modals (Privacy, Terms, About) ─── */
+.policy-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  z-index: 10000;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.policy-modal-content {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 680px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 30px 24px;
+  position: relative;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--text-sub);
+}
+.policy-modal-content h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+.policy-modal-content h4 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+.policy-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Responsive adjustment for extra-small devices */
+@media (max-width: 480px) {
+  header.hero { padding: 36px 16px 48px; }
+  .card { padding: 20px 14px; }
+  .form-group label { font-size: 12.5px; }
+  .input-with-unit input { font-size: 13.5px; padding: 9px 10px; padding-right: 42px; }
+  .btn-action-wrap { flex-direction: column; }
+  .btn-calc-submit, .btn-reset { width: 100%; }
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-auto">자동차</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">전기차 유지비</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── Desktop Fixed Left Wing Ad (1380px+) ─── -->
+
+
+<!-- ─── Desktop Fixed Right Wing Ad (1380px+) ─── -->
+
+
+<!-- ─── Top Global Navigation Bar ─── -->
+<nav class="top-nav" aria-label="상단 메뉴">
+  <div class="top-nav-inner">
+    <a href="/ev-calculator" class="brand-logo">
+      <span class="logo-icon">⚡</span>
+      <span>스마트 카라이프 TCO 금융 계산기</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/ev-calculator" class="active">전기차·하이브리드 손익분기점</a></li>
+      <li><a href="/used-car-calculator">중고차 감가상각·취등록세</a></li>
+      <li><a href="/loan-calculator">신차 할부·대출 계산기</a></li>
+      <li><a href="/annual-leave-calculator">연차수당 계산기</a></li>
+      <li><a href="/salary-calculator">연봉 실수령액</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ─── Hero Header ─── -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge-wrap">
+      <span>🚘</span>
+      <span><span class="auto-year">2026</span> 친환경차 보조금·취등록세·세법 기준 정밀 적용</span>
+    </div>
+    <h1>전기차·하이브리드 vs 내연기관<br><span class="highlight-text">유지비 & 손익분기점 종합 계산기</span></h1>
+    <p>
+      비싼 차값, 과연 유지비로 메꿀 수 있을까? 신차 실구매가부터 유류비·전기요금, 자동차세, 보험료, 소모품까지
+      내 주행 패턴에 맞춘 <strong>10개년 총소유비용(TCO)</strong>과 <strong>손익분기점 달성 시점(연수·주행거리)</strong>을 실시간 계산해 드립니다.
+    </p>
+    <div class="hero-meta-bar">
+      <span>✔️ 전기차 국고·지자체 보조금 연동</span>
+      <span>✔️ 하이브리드 취득세 40만원 감면</span>
+      <span>✔️ 전기차 자동차세 13만원 정액 반영</span>
+      <span>✔️ 완속/급속 충전 단가 가중평균</span>
+    </div>
+  </div>
+</header>
+
+<!-- ─── Top Ad Banner Slot ─── -->
+
+
+<!-- ─── Main Calculator Section ─── -->
+<main class="calc-container" id="calculator">
+  
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2>⚡ 차종별 파라미터 간편 설정</h2>
+        <p>비교를 원하는 대표 차종 프리셋을 누르거나, 세부 항목을 자유롭게 직접 수정하세요.</p>
+      </div>
+      <button type="button" class="btn-share" onclick="copyCurrentShareUrl()">
+        <span>🔗 설정 링크 복사</span>
+      </button>
+    </div>
+
+    <!-- ─── Quick Presets ─── -->
+    <div class="preset-section">
+      <div class="preset-title">
+        <span>⭐ 인기 차종 1초 자동 세팅 프리셋</span>
+      </div>
+      <div class="preset-btn-grid">
+        <button type="button" class="preset-btn active" onclick="applyPreset('avante')">
+          <span>준중형 엔트리 세단</span>
+          <span class="preset-sub">아반떼 가솔린 vs HEV vs EV3</span>
+        </button>
+        <button type="button" class="preset-btn" onclick="applyPreset('sonata')">
+          <span>중형 패밀리 세단</span>
+          <span class="preset-sub">쏘나타 가솔린 vs HEV vs 아이오닉6</span>
+        </button>
+        <button type="button" class="preset-btn" onclick="applyPreset('sorento')">
+          <span>국민 패밀리 SUV</span>
+          <span class="preset-sub">쏘렌토 가솔린 vs HEV vs 기아 EV6</span>
+        </button>
+        <button type="button" class="preset-btn" onclick="applyPreset('santafe_y')">
+          <span>중대형 SUV / 테슬라</span>
+          <span class="preset-sub">싼타페 가솔린 vs HEV vs 모델Y</span>
+        </button>
+        <button type="button" class="preset-btn" onclick="applyPreset('casper')">
+          <span>도심 출퇴근 엔트리</span>
+          <span class="preset-sub">캐스퍼 가솔린 vs 레이 EV</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ─── Common Driving & Energy Cost Settings ─── -->
+    <div class="env-grid">
+      <!-- 연간 주행거리 -->
+      <div class="form-group" style="grid-column: 1 / -1;">
+        <label for="annualMileage">
+          <span>연간 예상 주행거리</span>
+          <span class="label-badge" id="mileageLabelDisplay">연 18,000 km</span>
+        </label>
+        <div class="range-slider-wrap">
+          <input type="range" id="annualMileageSlider" min="5000" max="60000" step="1000" value="18000" oninput="syncMileageSlider(this.value)">
+          <div class="input-with-unit" style="width: 150px; min-width: 130px;">
+            <input type="number" id="annualMileage" value="18000" min="1000" max="150000" step="500" oninput="syncMileageInput(this.value)">
+            <span class="unit">km/년</span>
+          </div>
+        </div>
+        <div class="helper-text">대한민국 비영업용 승용차 연평균 주행거리: 약 14,000~16,000 km</div>
+      </div>
+
+      <!-- 휘발유 가격 -->
+      <div class="form-group">
+        <label for="gasPrice">
+          <span>휘발유 단가</span>
+          <span class="label-badge">오피넷 전국 평균</span>
+        </label>
+        <div class="input-with-unit">
+          <input type="number" id="gasPrice" value="1680" step="10">
+          <span class="unit">원/L</span>
+        </div>
+      </div>
+
+      <!-- 경유 가격 (참고/디젤용) -->
+      <div class="form-group">
+        <label for="dieselPrice">
+          <span>경유 단가</span>
+        </label>
+        <div class="input-with-unit">
+          <input type="number" id="dieselPrice" value="1530" step="10">
+          <span class="unit">원/L</span>
+        </div>
+      </div>
+
+      <!-- 지자체 보조금 지역 -->
+      <div class="form-group">
+        <label for="subsidyRegion">
+          <span>전기차 등록 지역 (지자체)</span>
+        </label>
+        <select id="subsidyRegion" onchange="updateRegionalSubsidy()">
+          <option value="150">서울특별시 (지방비 약 150만원)</option>
+          <option value="250" selected>경기도 (지방비 약 250만원 평균)</option>
+          <option value="250">부산광역시 (지방비 약 250만원)</option>
+          <option value="250">대구광역시 (지방비 약 250만원)</option>
+          <option value="300">인천광역시 (지방비 약 300만원)</option>
+          <option value="250">광주광역시 (지방비 약 250만원)</option>
+          <option value="300">대전광역시 (지방비 약 300만원)</option>
+          <option value="250">울산광역시 (지방비 약 250만원)</option>
+          <option value="200">세종특별자치시 (지방비 약 200만원)</option>
+          <option value="320">강원특별자치도 (지방비 약 320만원)</option>
+          <option value="350">충청북도 (지방비 약 350만원)</option>
+          <option value="350">충청남도 (지방비 약 350만원)</option>
+          <option value="400">전북특별자치도 (지방비 약 400만원)</option>
+          <option value="420">전라남도 (지방비 약 420만원)</option>
+          <option value="450">경상북도 (지방비 약 450만원)</option>
+          <option value="420">경상남도 (지방비 약 420만원)</option>
+          <option value="400">제주특별자치도 (지방비 약 400만원)</option>
+        </select>
+        <div class="helper-text">국고 보조금에 지자체 보조금이 합산되어 전기차 가격에서 차감됩니다.</div>
+      </div>
+
+      <!-- 전기차 완속 충전 단가 -->
+      <div class="form-group">
+        <label for="slowChargingPrice">
+          <span>전기차 완속(집밥) 요금</span>
+        </label>
+        <div class="input-with-unit">
+          <input type="number" id="slowChargingPrice" value="250" step="5">
+          <span class="unit">원/kWh</span>
+        </div>
+        <div class="helper-text">아파트 공용/비공용 심야 완속 평균 약 220~270원</div>
+      </div>
+
+      <!-- 전기차 급속 충전 단가 -->
+      <div class="form-group">
+        <label for="fastChargingPrice">
+          <span>전기차 급속(고속) 요금</span>
+        </label>
+        <div class="input-with-unit">
+          <input type="number" id="fastChargingPrice" value="380" step="5">
+          <span class="unit">원/kWh</span>
+        </div>
+        <div class="helper-text">환경부/한전 100kW+ 급속 단가 약 347~385원</div>
+      </div>
+
+      <!-- 완속 이용 비율 -->
+      <div class="form-group">
+        <label for="slowChargingRatio">
+          <span>완속 충전 이용 비중</span>
+          <span class="label-badge" id="slowRatioDisplay">70%</span>
+        </label>
+        <div class="range-slider-wrap">
+          <input type="range" id="slowChargingRatio" min="0" max="100" step="5" value="70" oninput="syncRatioDisplay(this.value)">
+          <div class="input-with-unit unit-percent" style="width: 105px; min-width: 95px;">
+            <input type="number" id="slowChargingRatioInput" value="70" min="0" max="100" oninput="syncRatioInput(this.value)">
+            <span class="unit">%</span>
+          </div>
+        </div>
+        <div class="helper-text">나머지 비율은 급속 충전 요금이 적용됩니다.</div>
+      </div>
+
+      <!-- 고속도로/주차장 감면 옵션 -->
+      <div class="form-group" style="justify-content: center;">
+        <label style="cursor: pointer; display: flex; align-items: center; gap: 8px; margin-top: 14px;">
+          <input type="checkbox" id="tollDiscountActive" checked style="width: 18px; height: 18px; accent-color: var(--primary-accent);">
+          <span>친환경차 고속도로 통행료 50% 감면 혜택 반영 (연 약 15만원 절감)</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- ─── 인라인 광고 1: 주행 환경 설정과 차종별 입력 매트릭스 사이 ─── -->
+    
+
+    <!-- ─── 3 Vehicles Detailed Input Matrix ─── -->
+    <div class="vehicles-grid">
+      
+      <!-- 1. 내연기관 (가솔린) -->
+      <div class="vehicle-box ice-box">
+        <div class="vehicle-box-header">
+          <span class="vehicle-type-badge">⛽ 가솔린 내연기관</span>
+          <span style="font-size:12px;color:var(--text-muted);">기준 모델</span>
+        </div>
+        <div class="vehicle-model-name" id="iceNameDisplay">아반떼 1.6 가솔린</div>
+
+        <div class="v-input-group" style="margin-top:14px;">
+          <label for="icePrice">차량 출고 가격</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="icePrice" value="2300" step="10">
+            <span class="unit">만원</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="iceFuelEff">공인 복합 연비</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="iceFuelEff" value="15.0" step="0.1">
+            <span class="unit">km/L</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="iceDisplacement">엔진 배기량 (자동차세 산출용)</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="iceDisplacement" value="1598" step="10">
+            <span class="unit">cc</span>
+          </div>
+          <div class="helper-text" id="iceTaxCalcPreview">연간 세금 약 290,830원</div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="iceInsurance">연간 자동차 보험료</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="iceInsurance" value="75" step="1">
+            <span class="unit">만원/년</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="iceMaintenance">연간 정비·소모품비 (엔진오일 등)</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="iceMaintenance" value="45" step="1">
+            <span class="unit">만원/년</span>
+          </div>
+        </div>
+
+        <div class="v-feature-note">
+          📌 취등록세 7% 전액 부과<br>
+          📌 1,600cc 미만 채권(공채) 매입 면제 혜택
+        </div>
+      </div>
+
+      <!-- 2. 하이브리드 (HEV) -->
+      <div class="vehicle-box hev-box">
+        <div class="vehicle-box-header">
+          <span class="vehicle-type-badge">🌿 하이브리드 (HEV)</span>
+          <span style="font-size:12px;color:var(--hev-green);">친환경 감면</span>
+        </div>
+        <div class="vehicle-model-name" id="hevNameDisplay">아반떼 1.6 하이브리드</div>
+
+        <div class="v-input-group" style="margin-top:14px;">
+          <label for="hevPrice">차량 출고 가격</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="hevPrice" value="2750" step="10">
+            <span class="unit">만원</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="hevFuelEff">공인 복합 연비</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="hevFuelEff" value="21.1" step="0.1">
+            <span class="unit">km/L</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="hevDisplacement">엔진 배기량</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="hevDisplacement" value="1580" step="10">
+            <span class="unit">cc</span>
+          </div>
+          <div class="helper-text" id="hevTaxCalcPreview">연간 세금 약 287,560원</div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="hevInsurance">연간 자동차 보험료</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="hevInsurance" value="78" step="1">
+            <span class="unit">만원/년</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="hevMaintenance">연간 정비·소모품비</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="hevMaintenance" value="30" step="1">
+            <span class="unit">만원/년</span>
+          </div>
+        </div>
+
+        <div class="v-feature-note">
+          🎉 <strong>취등록세 최대 40만원 감면</strong><br>
+          회생제동으로 브레이크 패드 수명 2배 이상 연장
+        </div>
+      </div>
+
+      <!-- 3. 전기차 (EV) -->
+      <div class="vehicle-box ev-box">
+        <div class="vehicle-box-header">
+          <span class="vehicle-type-badge">⚡ 순수 전기차 (EV)</span>
+          <span style="font-size:12px;color:var(--ev-blue);">보조금 수령</span>
+        </div>
+        <div class="vehicle-model-name" id="evNameDisplay">기아 EV3 롱레인지</div>
+
+        <div class="v-input-group" style="margin-top:14px;">
+          <label for="evPrice">차량 출고 가격</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="evPrice" value="4400" step="10">
+            <span class="unit">만원</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="evSubsidyNational">국고 + 지자체 보조금 합계</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="evSubsidyTotal" value="850" step="10">
+            <span class="unit">만원</span>
+          </div>
+          <div class="helper-text" id="subsidyDetailText">국비 600만 + 경기 250만 기준</div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="evEfficiency">공인 복합 전비</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="evEfficiency" value="5.4" step="0.1">
+            <span class="unit">km/kWh</span>
+          </div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="evTax">연간 자동차세 (지방교육세 포함)</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="evTax" value="13" readonly style="background:#f8fafc; color:#0284c7;">
+            <span class="unit">만원/년</span>
+          </div>
+          <div class="helper-text">지방세법 정액 130,000원 고정</div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="evInsurance">연간 자동차 보험료</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="evInsurance" value="98" step="1">
+            <span class="unit">만원/년</span>
+          </div>
+          <div class="helper-text">고전압 배터리 특약 및 자차 반영</div>
+        </div>
+
+        <div class="v-input-group">
+          <label for="evMaintenance">연간 정비·소모품비</label>
+          <div class="input-unit-wrap">
+            <input type="number" id="evMaintenance" value="15" step="1">
+            <span class="unit">만원/년</span>
+          </div>
+        </div>
+
+        <div class="v-feature-note">
+          🎉 <strong>취등록세 최대 140만원 감면</strong><br>
+          엔진오일 교환 0원, 공채 250만원 감면
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ─── Submit Action Bar ─── -->
+    <div class="btn-action-wrap">
+      <button type="button" class="btn-calc-submit" onclick="calculateTCO()">
+        <span>📊 실시간 유지비 & 손익분기점 재계산</span>
+      </button>
+      <button type="button" class="btn-reset" onclick="applyPreset('avante')">
+        <span>🔄 초기화</span>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- ─── Mid Ad Slot ─── -->
+  
+
+  <!-- ─── Results Dashboard Card ─── -->
+  <div class="card results-section" id="resultsSection">
+    
+    <div class="card-header">
+      <div>
+        <h2>🎯 손익분기점(Break-even) 및 TCO 분석 결과</h2>
+        <p>초기 실구매가 차액과 연간 유지비 절감액을 비교한 정밀 금융 시뮬레이션입니다.</p>
+      </div>
+    </div>
+
+    <!-- 1. 메인 판정 하이라이트 배너 -->
+    <div class="summary-highlight-card">
+      <div class="summary-badge-top">최종 분석 리포트</div>
+      <div class="summary-main-verdict" id="mainVerdictText">
+        계산 중...
+      </div>
+      <p id="subVerdictText" style="font-size:14px;color:#cbd5e1;line-height:1.6;">
+        주행거리 및 단가를 설정하시면 즉시 최적의 경제적 차종을 추천해 드립니다.
+      </p>
+
+      <div class="summary-stats-grid">
+        <div class="summary-stat-item">
+          <div class="summary-stat-label">전기차 연간 에너지 비용 절감</div>
+          <div class="summary-stat-val" id="evEnergySavingYear">0원</div>
+        </div>
+        <div class="summary-stat-item">
+          <div class="summary-stat-label">하이브리드 연간 에너지 비용 절감</div>
+          <div class="summary-stat-val" id="hevEnergySavingYear">0원</div>
+        </div>
+        <div class="summary-stat-item">
+          <div class="summary-stat-label">5년 총소유비용 1위 (최저 비용)</div>
+          <div class="summary-stat-val" id="topRank5Year">계산 중</div>
+        </div>
+        <div class="summary-stat-item">
+          <div class="summary-stat-label">10년 총소유비용 1위 (최저 비용)</div>
+          <div class="summary-stat-val" id="topRank10Year">계산 중</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 세부 손익분기 도달 시점 카드 3종 -->
+    <div class="be-cards-grid">
+      <!-- EV vs 가솔린 -->
+      <div class="be-card ev-vs-ice">
+        <div class="be-card-title">⚡ 전기차 vs ⛽ 가솔린</div>
+        <div class="be-card-val" id="beEvIceYears">-</div>
+        <div class="be-card-sub" id="beEvIceDistance">-</div>
+      </div>
+
+      <!-- HEV vs 가솔린 -->
+      <div class="be-card hev-vs-ice">
+        <div class="be-card-title">🌿 하이브리드 vs ⛽ 가솔린</div>
+        <div class="be-card-val" id="beHevIceYears">-</div>
+        <div class="be-card-sub" id="beHevIceDistance">-</div>
+      </div>
+
+      <!-- EV vs HEV -->
+      <div class="be-card ev-vs-hev">
+        <div class="be-card-title">⚡ 전기차 vs 🌿 하이브리드</div>
+        <div class="be-card-val" id="beEvHevYears">-</div>
+        <div class="be-card-sub" id="beEvHevDistance">-</div>
+      </div>
+    </div>
+
+    <!-- ─── 인라인 광고 2: 손익분기 요약 카드와 TCO 차트 사이 ─── -->
+    
+
+    <!-- 3. 인터랙티브 누적 TCO 차트 -->
+    <div class="chart-container-box">
+      <div class="chart-header">
+        <h3>📈 10개년 누적 총소유비용(TCO) 변화 추이 그래프</h3>
+        <div class="chart-legend">
+          <div class="legend-item"><span class="legend-color-dot dot-ice"></span><span>가솔린</span></div>
+          <div class="legend-item"><span class="legend-color-dot dot-hev"></span><span>하이브리드</span></div>
+          <div class="legend-item"><span class="legend-color-dot dot-ev"></span><span>전기차</span></div>
+        </div>
+      </div>
+      <div class="canvas-wrapper">
+        <canvas id="tcoChartCanvas"></canvas>
+      </div>
+      <p style="font-size:12px;color:var(--text-muted);text-align:center;margin-top:8px;">
+        ※ 선이 만나는 교차점이 바로 해당 두 차종 간의 손익분기점(총 지출 비용이 같아지는 시점)입니다.
+      </p>
+    </div>
+
+    <!-- ─── 인라인 광고 3: TCO 차트와 상세 명세표 사이 ─── -->
+    
+
+    <!-- 4. 상세 비용 매트릭스 테이블 -->
+    <h3 style="font-size: 16px; font-weight: 800; color: var(--primary); margin-bottom: 12px;">
+      📋 항목별 상세 지출 및 연차별 총비용 명세표
+    </h3>
+    <div class="table-responsive-wrapper">
+      <table class="tco-table" id="tcoDetailsTable">
+        <thead>
+          <tr>
+            <th>비용 구분 항목</th>
+            <th class="col-ice">가솔린 (ICE)</th>
+            <th class="col-hev">하이브리드 (HEV)</th>
+            <th class="col-ev">전기차 (EV)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>차량 출고가</td>
+            <td id="tdIcePrice">0원</td>
+            <td id="tdHevPrice">0원</td>
+            <td id="tdEvPrice">0원</td>
+          </tr>
+          <tr>
+            <td>친환경차 정부/지자체 보조금</td>
+            <td>0원</td>
+            <td>0원</td>
+            <td id="tdEvSubsidy" style="color:var(--primary-accent);">- 0원</td>
+          </tr>
+          <tr>
+            <td>취등록세 (감면 혜택 반영)</td>
+            <td id="tdIceAcqTax">0원</td>
+            <td id="tdHevAcqTax">0원</td>
+            <td id="tdEvAcqTax">0원</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>초기 실구매 및 등록 비용 합계</strong></td>
+            <td id="tdIceInitTotal">0원</td>
+            <td id="tdHevInitTotal">0원</td>
+            <td id="tdEvInitTotal">0원</td>
+          </tr>
+          <tr>
+            <td>연간 연료비 / 충전비</td>
+            <td id="tdIceFuelYear">0원</td>
+            <td id="tdHevFuelYear">0원</td>
+            <td id="tdEvFuelYear">0원</td>
+          </tr>
+          <tr>
+            <td>연간 자동차세 (지방교육세 포함)</td>
+            <td id="tdIceTaxYear">0원</td>
+            <td id="tdHevTaxYear">0원</td>
+            <td id="tdEvTaxYear">130,000원</td>
+          </tr>
+          <tr>
+            <td>연간 자동차 보험료</td>
+            <td id="tdIceInsYear">0원</td>
+            <td id="tdHevInsYear">0원</td>
+            <td id="tdEvInsYear">0원</td>
+          </tr>
+          <tr>
+            <td>연간 정비 및 소모품비</td>
+            <td id="tdIceMaintYear">0원</td>
+            <td id="tdHevMaintYear">0원</td>
+            <td id="tdEvMaintYear">0원</td>
+          </tr>
+          <tr>
+            <td>통행료/공영주차장 감면 절감액</td>
+            <td>0원</td>
+            <td id="tdHevTollYear">0원</td>
+            <td id="tdEvTollYear" style="color:var(--hev-green);">- 0원</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>연간 총 유지비 (1년 합계)</strong></td>
+            <td id="tdIceYearlyTotal">0원</td>
+            <td id="tdHevYearlyTotal">0원</td>
+            <td id="tdEvYearlyTotal">0원</td>
+          </tr>
+          <tr>
+            <td><strong>3년 누적 총비용 (구매+유지)</strong></td>
+            <td id="tdIce3Year">0원</td>
+            <td id="tdHev3Year">0원</td>
+            <td id="tdEv3Year">0원</td>
+          </tr>
+          <tr style="background:#f8fafc; font-weight:700;">
+            <td><strong>5년 누적 총소유비용 (TCO)</strong></td>
+            <td id="tdIce5Year">0원</td>
+            <td id="tdHev5Year">0원</td>
+            <td id="tdEv5Year">0원</td>
+          </tr>
+          <tr style="background:#eff6ff; font-weight:800;">
+            <td><strong>10년 누적 총소유비용 (TCO)</strong></td>
+            <td id="tdIce10Year">0원</td>
+            <td id="tdHev10Year">0원</td>
+            <td id="tdEv10Year">0원</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 하단 결과 공유 및 인쇄 버튼 -->
+    <div class="share-toolbar">
+      <button type="button" class="btn-share" onclick="copyResultSummary()">
+        <span>📋 계산 결과 요약 복사</span>
+      </button>
+      <button type="button" class="btn-share" onclick="window.print()">
+        <span>🖨️ 견적서 인쇄 / PDF 저장</span>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- ─── Post-Results In-Article Ad ─── -->
+  
+
+  <!-- ─── High-Quality SEO Article & Educational Content ─── -->
+  <article class="article-section">
+    <h2><span class="auto-year">2026</span> 친환경차 vs 내연기관 구매 가이드 & 유지비 절약 백서</h2>
+    <p class="article-lead">
+      신차를 구매할 때 단순히 차량 가격표만 보고 결정했다가, 매달 청구되는 기름값과 1년에 두 번 내는 자동차세, 정비 비용에 당황하는 소비자가 많습니다. 
+      친환경차(전기차·하이브리드)와 내연기관(가솔린·디젤)의 실제 경제성을 결정짓는 5대 핵심 변수를 완전 분석해 드립니다.
+    </p>
+
+    <!-- 1. 보조금 및 세제 감면 체계 -->
+    <section class="guide-block">
+      <h3>1. <span class="auto-year">2026</span> 친환경차 보조금 체계와 취등록세 감면 규정</h3>
+      <p>
+        신차를 인도받을 때 지불하는 취등록세와 공채 매입 비용은 차종에 따라 큰 차이가 납니다.
+      </p>
+      <ul>
+        <li>
+          <strong>전기차(EV) 세제 혜택:</strong> 지방세특례제한법 제66조에 의거, 취득세 산출세액(차량가의 7%)에서 <strong>최대 140만원까지 감면</strong>됩니다. 또한 지역개발채권 및 도시철도채권 매입 의무가 지자체별로 최대 250만원까지 면제되어 등록 부대비용이 대폭 줄어듭니다.
+        </li>
+        <li>
+          <strong>하이브리드(HEV) 세제 혜택:</strong> 취득세 산출세액에서 <strong>최대 40만원 감면</strong>이 적용됩니다. 또한 1,600cc 미만 소형·준중형 하이브리드 엔진 모델의 경우 조례 개정으로 공채 매입이 전액 면제(0원)됩니다.
+        </li>
+        <li>
+          <strong>내연기관(가솔린/디젤):</strong> 승용 기준 취득세율 7%가 전액 부과되며, 배기량 1,600cc를 초과하는 모델은 차량가의 약 4~12%에 해당하는 공채 할인 수수료가 발생합니다.
+        </li>
+      </ul>
+      <div class="tip-box">
+        💡 <strong>국고 및 지자체 전기차 보조금 참고 사항:</strong><br>
+        전기차 보조금은 기본 가격 5,500만원 미만 시 100%, 5,500만원 이상 8,500만원 미만 시 50%가 국고 기준 보조율로 차등 지급됩니다. 배터리 에너지 밀도 및 재활용성 계수에 따라 모델별 지원금이 상이하므로 실구매가 산정 시 제조사 고시가를 반드시 확인해야 합니다.
+      </div>
+    </section>
+
+    <!-- 2. 자동차세 격차 분석 -->
+    <section class="guide-block">
+      <h3>2. 배기량 기준 vs 단일 정액제: 자동차세의 결정적 차이</h3>
+      <p>
+        보유 기간 동안 매년 6월과 12월에 부과되는 자동차세는 장기 보유 시 총소유비용을 크게 벌려놓는 핵심 요인입니다.
+      </p>
+      <ul>
+        <li>
+          <strong>전기차 자동차세:</strong> 지방세법 제127조에 따라 배기량이 존재하지 않으므로 '기타 비영업용 승용차'로 분류되어 <strong>본세 100,000원 + 지방교육세 30,000원 = 연간 130,000원 정액</strong>만 부과됩니다.
+        </li>
+        <li>
+          <strong>2,000cc~2,500cc 가솔린 세단/SUV:</strong> cc당 200원에 교육세 30%가 가산되어 연간 약 52만~65만원의 자동차세를 납부해야 합니다.
+        </li>
+        <li>
+          <strong>10년 보유 시 세금 누적 차이:</strong> 2,500cc 가솔린 차량(연 약 55만원 평균, 차령 감경 반영) 대비 전기차(연 13만원)는 10년간 약 <strong>400만~450만원의 세금을 절감</strong>하게 됩니다.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ─── 인라인 광고 4: 가이드 본문 중간 (자동차보험 비교) ─── -->
+    
+
+    <!-- 3. 충전 환경과 주행거리별 유불리 -->
+    <section class="guide-block">
+      <h3>3. 완속(집밥) vs 급속: 충전 라이프스타일이 가르는 손익분기점</h3>
+      <p>
+        전기차의 유지비 우위는 <strong>"완속 충전을 얼마나 많이 활용할 수 있는가"</strong>에 전적으로 달려 있습니다.
+      </p>
+      <ul>
+        <li>
+          <strong>집밥/회사밥(완속 70% 이상) 환경:</strong> 1kWh당 약 220~270원의 심야 요금을 적용받을 수 있어, 100km 주행 시 연료비가 약 4,500~5,200원에 불과합니다. 이는 복합 연비 15km/L 가솔린 차량(100km당 약 11,200원) 대비 60% 이상 저렴합니다.
+        </li>
+        <li>
+          <strong>급속 충전 위주(아파트 충전기 미보유):</strong> 고속 충전소의 350~380원/kWh 단가를 전적으로 이용할 경우, 100km당 비용이 7,000원을 넘어서 하이브리드 차량(100km당 약 8,000원)과의 유지비 격차가 급격히 줄어들어 손익분기 도달 기간이 1.5배 이상 지연됩니다.
+        </li>
+      </ul>
+      <div class="tip-box">
+        ⚠️ <strong>운전자 성향별 추천 매트릭스:</strong><br>
+        • <strong>연 1만 km 이하 주말 운전자:</strong> 하이브리드나 일반 가솔린 차량이 유리합니다. 초기 차량 가격 차액을 유류비 절감으로 회수하는 데 7년 이상이 걸리기 때문입니다.<br>
+        • <strong>연 1.5만 ~ 2.5만 km 일반 출퇴근 운전자:</strong> 충전 스트레스가 없다면 전기차, 아파트에 충전기가 없다면 하이브리드가 가장 완벽한 선택입니다.<br>
+        • <strong>연 2.5만 km 이상 장거리/영업 운전자:</strong> 전기차가 압도적으로 유리하며, 통상 2~3년 이내에 차액을 전액 회수하고 막대한 비용을 절약할 수 있습니다.
+      </div>
+    </section>
+
+    <!-- 4. 배터리 내구성 및 소모품 정비비 -->
+    <section class="guide-block">
+      <h3>4. 배터리 보증 기간과 소모품 교환 비용 비교</h3>
+      <p>
+        친환경차 구매 시 가장 많이 우려하는 배터리 수명과 감가상각 문제는 제조사의 보증 정책을 통해 상당 부분 해소되었습니다.
+      </p>
+      <ul>
+        <li>
+          <strong>보증 기간:</strong> 국내 주요 제조사(현대, 기아 등)는 고전압 배터리에 대해 <strong>10년 16만 km</strong>(테슬라 8년 16만~24만 km)의 무상 보증을 기본 제공합니다.
+        </li>
+        <li>
+          <strong>정비 비용의 절대적 차이:</strong> 전기차는 엔진오일, 미션오일, 점화플러그, 타이밍벨트, 배기 머플러 등 내연기관 핵심 소모품이 전혀 존재하지 않습니다. 또한 강력한 회생제동(Regenerative Braking) 덕분에 브레이크 패드 교체 주기가 10만 km를 넘어섭니다.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ─── 인라인 광고 5: FAQ 직전 (EV 타이어 & 부품 특가) ─── -->
+    
+
+    <!-- 5. FAQ 8선 -->
+    <section class="guide-block" style="border-bottom:none;">
+      <h3>5. 자주 묻는 질문 (FAQ)</h3>
+      <div class="faq-list">
+        
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q1. 하이브리드와 가솔린 중 어떤 것이 손익분기점이 더 빠를까요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            동급 모델(예: 아반떼 또는 쏘나타) 기준 하이브리드는 가솔린 대비 출고가가 약 350만~450만원가량 비쌉니다. 하지만 취등록세 40만원 감면과 높은 연비(공인 20km/L 안팎) 덕분에 연 1.8만km 주행 시 약 2년 6개월~3년 6개월 사이에 가솔린 대비 손익분기점을 넘어섭니다. 이후부터는 매달 6만~9만원가량의 유류비 절감 효과를 순수 이득으로 누릴 수 있습니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q2. 겨울철에 전기차 전비가 떨어지면 손익분기점이 늘어나지 않나요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            겨울철 영하의 기온에서는 리튬이온 배터리 화학 반응 저하 및 히터(PTC/히트펌프) 가동으로 인해 공인 전비 대비 약 15~25%가량 주행거리가 감소합니다. 본 계산기는 이러한 계절별 편차를 고려하여 4계절 복합 평균 전비를 기준으로 설계되었으며, 히트펌프 시스템이 탑재된 최신 전기차는 저온 주행거리 손실이 최소화되어 있습니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q3. 전기차는 자동차 보험료가 내연기관보다 비싼가요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            전기차는 고전압 배터리 팩 자체의 가격이 높고 전자장비 수리 비용이 높아 일반 가솔린 차량 대비 자차 보험료가 약 15~25%가량 비싸게 책정됩니다. 본 계산기에서도 전기차 보험료 기본값을 가솔린 대비 약 20만~25만원 높게 설정하여 손익분기점을 보수적으로 검증할 수 있도록 하였습니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q4. 하이브리드 차량은 충전기를 꽂아서 충전해야 하나요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            일반 하이브리드(HEV)는 주행 중 감속할 때 발생하는 회생제동 에너지와 엔진 구동력으로 배터리를 자체 충전하므로 외부 플러그 충전이 전혀 필요하지 않습니다. 주유소에서 기존 가솔린 차처럼 기름만 넣고 편하게 주행하시면 됩니다. 외부 충전이 필요한 차량은 플러그인 하이브리드(PHEV)입니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q5. 전기차 고속도로 통행료 할인은 언제까지 적용되나요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            전기차 및 수소차 하이패스 통행료 50% 감면 혜택은 일몰 기한이 지속적으로 연장되어 왔습니다. 고속도로를 이용해 매일 출퇴근하는 장거리 통근자의 경우 통행료 할인만으로도 연간 15만~30만원 이상의 추가 지출을 줄일 수 있습니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q6. 전기차 중고차 가격 감가상각이 심하다는 말이 사실인가요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            초기 전기차 모델들은 빠른 기술 진보와 신차 보조금 인하로 인해 중고차 감가가 가솔린 대비 다소 높았으나, 최근 출시되는 400km+ 장거리 주행 가능 모델들은 배터리 잔존성능(SOH) 진단 보증제도와 현대·기아 인증중고차 제도로 감가율이 안정화되고 있습니다. 특히 보조금을 받은 실구매가 기준으로 계산할 경우 실질적인 잔존가치 방어율은 내연기관과 유사한 수준입니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q7. 자동차세 개편으로 전기차 세금이 오른다는 뉴스가 있던데요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            행정안전부와 정부 부처에서 기존 배기량(cc) 중심의 자동차세 과세 체계를 차량 가액이나 차체 중량, 전비 기준으로 개편하는 방안을 중장기 과제로 검토하고 있습니다. 다만 한미 FTA 세제 연동 및 친환경차 보급 장려 정책을 고려하여 유예 및 점진적 조율이 이루어지고 있으며, 현재는 지방세법상 13만원 정액제가 유지되고 있습니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>Q8. 손익분기점을 가장 앞당기는 최선의 운전 습관은 무엇인가요?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            하이브리드와 전기차 모두 '회생제동'을 최대한 활용하는 부드러운 가감속 운전이 핵심입니다. 또한 전기차의 경우 가능한 한 가정이나 회사에 설치된 심야 완속 충전기 위주로 충전 스케줄을 설정하고, 배터리 충전 상한을 80~90%로 관리하면 배터리 수명 보존과 충전 요금 절감을 동시에 달성할 수 있습니다.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </article>
+
+</main>
+
+<!-- ─── Bottom Ad Banner ─── -->
+
+
+<!-- ─── Footer ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a onclick="openPolicyModal('privacy-modal')">개인정보처리방침</a>
+      <a onclick="openPolicyModal('terms-modal')">이용약관</a>
+      <a onclick="openPolicyModal('about-modal')">사이트 소개 & 문의</a>
+      <a href="/ev-calculator">전기차 계산기</a>
+      <a href="/used-car-calculator">중고차 감가상각</a>
+      <a href="/loan-calculator">대출 계산기</a>
+      <a href="/salary-calculator">연봉 계산기</a>
+    </div>
+    <p class="footer-disclaimer">
+      면책고지: 본 사이트의 손익분기점 및 총소유비용(TCO) 계산 결과는 정부 세법, 한국오피넷 고시 유가, 한국전력/환경부 충전요금 기준치 및 제조사 공인 연비를 토대로 산출된 참고용 시뮬레이션입니다. 
+      실제 주행 여건, 운전자의 주행 습관, 기온 및 지자체별 세부 보조금 소진 현황에 따라 실제 유지비와 실부담금은 차이가 발생할 수 있습니다. 
+      상업적 또는 법적 의사결정의 직접적인 보증 자료로 활용될 수 없습니다.
+    </p>
+    <div class="footer-copy">
+      © <span class="auto-year">2026</span> 스마트 카라이프 TCO 금융 계산기. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Interstitial Ad Modal) ─── -->
+<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
+  <div class="welcome-ad-box">
+    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
+    <div class="welcome-icon-ring">⚡</div>
+    <h3 id="welcome-modal-title"><span class="auto-year">2026</span> 친환경차 손익분기점 안내</h3>
+    <p>
+      내 연간 주행거리와 유가·전기료를 입력하고, 몇 년 몇 km에 전기차·하이브리드가 이득인지 1초 만에 무료로 비교해 보세요.
+    </p>
+
+    <!-- 모달 내부 애드센스 배너 슬롯 -->
+    <div class="welcome-ad-slot-frame">
+      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
+      
+      <!-- 애드센스 승인 전/대체 안내 -->
+      <div style="padding: 10px; text-align: center;">
+        <div style="font-size: 13.5px; font-weight: 700; color: #0284c7; margin-bottom: 4px;">💡 충전비 70% 아끼는 꿀팁</div>
+        <div style="font-size: 11.5px; color: #475569; line-height: 1.5;">아파트 심야 완속 요금을 활용하면 가솔린 대비 연간 150만원 이상의 연료비를 절감할 수 있습니다.</div>
+      </div>
+    </div>
+
+    <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">
+      계산기 바로가기 (닫기)
+    </button>
+
+    <div class="welcome-modal-footer-opts">
+      <label>
+        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 보지 않기
+      </label>
+      <span style="font-size: 11px; color: #94a3b8;">1초 무료 계산기</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 모바일 하단 플로팅 앵커 배너 ─── -->
+<aside class="mobile-anchor-ad" id="mobile-anchor-ad" aria-label="모바일 하단 배너">
+  <div class="anchor-ad-inner">
+    <a href="/used-car-calculator" class="anchor-ad-content">
+      <span class="anchor-ad-badge">추천</span>
+      <span><span class="auto-year">2026</span> 내 차 중고차 시세 & 감가상각 조회 →</span>
+    </a>
+    <button type="button" class="anchor-ad-close" onclick="closeMobileAnchorAd()" aria-label="배너 닫기">✕</button>
+  </div>
+</aside>
+
+<!-- ─── 정책 모달 1: 개인정보처리방침 ─── -->
+<div class="policy-modal-overlay" id="privacy-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('privacy-modal')">✕</button>
+    <h3>개인정보처리방침</h3>
+    <p>본 웹사이트는 이용자의 개인정보를 소중하게 생각하며, 개인정보보호법 및 관계 법령을 준수합니다.</p>
+    <h4>1. 수집하는 개인정보 항목 및 수집 방법</h4>
+    <p>본 사이트는 회원가입이나 별도의 개인 식별 정보를 수집하지 않습니다. 계산기에 입력되는 모든 주행거리, 차량 가격 등은 브라우저 메모리상에서만 연산되며 서버에 일체 저장되지 않습니다.</p>
+    <h4>2. 쿠키 및 광고 네트워크</h4>
+    <p>본 사이트는 구글(Google)을 포함한 제3자 광고 사업자가 제공하는 구글 애드센스(Google AdSense) 광고 서비스를 이용합니다. 구글은 사용자의 이전 방문 기록 등을 바탕으로 개인 맞춤형 광고를 게재하기 위해 쿠키(Cookie)를 사용할 수 있습니다. 사용자는 브라우저 설정을 통해 언제든지 쿠키 저장을 거부할 수 있습니다.</p>
+    <h4>3. 개인정보 보호책임자</h4>
+    <p>이메일: aringding@naver.com</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 2: 이용약관 ─── -->
+<div class="policy-modal-overlay" id="terms-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('terms-modal')">✕</button>
+    <h3>서비스 이용약관</h3>
+    <h4>제1조 (목적)</h4>
+    <p>본 약관은 본 사이트가 제공하는 전기차·하이브리드·내연기관 유지비 및 손익분기점 계산 온라인 서비스의 이용 조건 및 절차에 관한 제반 사항을 규정함을 목적으로 합니다.</p>
+    <h4>제2조 (면책 조항)</h4>
+    <p>본 사이트의 산출 결과는 참고용 추정치이며, 실제 구매 계약 시의 정확한 세액 및 지자체 보조금은 행정안전부, 환경부 무공해차 통합누리집 및 자동차 제조사 대리점에 문의하셔야 합니다. 본 사이트의 정보를 신뢰하여 발생한 직간접적 손해에 대해 사이트 운영자는 법적 책임을 지지 않습니다.</p>
+  </div>
+</div>
+
+<!-- ─── 정책 모달 3: 사이트 소개 & 문의 ─── -->
+<div class="policy-modal-overlay" id="about-modal" role="dialog" aria-modal="true">
+  <div class="policy-modal-content">
+    <button type="button" class="policy-modal-close" onclick="closePolicyModal('about-modal')">✕</button>
+    <h3>사이트 소개 & 고객 문의</h3>
+    <p>
+      '스마트 카라이프 TCO 금융 계산기'는 운전자들이 친환경차 전환 시 겪는 차량 가격과 유지비 사이의 딜레마를 객관적인 데이터와 법정 세법을 토대로 투명하게 검증할 수 있도록 돕는 금융 유틸리티 도구입니다.
+    </p>
+    <h4>제휴 및 데이터 오류 제보</h4>
+    <p>오피넷 유가 변동이나 지자체 보조금 조례 변경 사항 제보는 언제든지 환영합니다.<br>
+    문의 이메일: aringding@naver.com</p>
+  </div>
+</div>
+
+<!-- ─── JavaScript Engine ─── -->
+<script>
+// 1. 연도 자동 갱신 (시간에 따라 자동으로 올라감)
+function updateDynamicYears() {
+  const currentYear = new Date().getFullYear();
+  document.querySelectorAll('.auto-year').forEach(el => {
+    el.textContent = currentYear;
+  });
+}
+
+// 2. 프리셋 데이터베이스
+const PRESETS = {
+  avante: {
+    iceName: "아반떼 1.6 가솔린",
+    icePrice: 2300,
+    iceFuelEff: 15.0,
+    iceDisp: 1598,
+    iceIns: 75,
+    iceMaint: 45,
+    
+    hevName: "아반떼 1.6 하이브리드",
+    hevPrice: 2750,
+    hevFuelEff: 21.1,
+    hevDisp: 1580,
+    hevIns: 78,
+    hevMaint: 30,
+
+    evName: "기아 EV3 롱레인지",
+    evPrice: 4400,
+    evSubsidy: 850,
+    evEff: 5.4,
+    evIns: 98,
+    evMaint: 15
+  },
+  sonata: {
+    iceName: "쏘나타 2.0 가솔린",
+    icePrice: 2950,
+    iceFuelEff: 12.6,
+    iceDisp: 1999,
+    iceIns: 82,
+    iceMaint: 50,
+    
+    hevName: "쏘나타 2.0 하이브리드",
+    hevPrice: 3450,
+    hevFuelEff: 19.4,
+    hevDisp: 1999,
+    hevIns: 85,
+    hevMaint: 35,
+
+    evName: "현대 아이오닉 6 롱레인지",
+    evPrice: 5350,
+    evSubsidy: 890,
+    evEff: 6.0,
+    evIns: 110,
+    evMaint: 18
+  },
+  sorento: {
+    iceName: "쏘렌토 2.5T 가솔린",
+    icePrice: 3650,
+    iceFuelEff: 10.8,
+    iceDisp: 2497,
+    iceIns: 88,
+    iceMaint: 55,
+    
+    hevName: "쏘렌토 1.6T 하이브리드",
+    hevPrice: 4050,
+    hevFuelEff: 15.7,
+    hevDisp: 1598,
+    hevIns: 89,
+    hevMaint: 38,
+
+    evName: "기아 EV6 롱레인지",
+    evPrice: 5500,
+    evSubsidy: 860,
+    evEff: 5.2,
+    evIns: 115,
+    evMaint: 20
+  },
+  santafe_y: {
+    iceName: "싼타페 2.5T 가솔린",
+    icePrice: 3800,
+    iceFuelEff: 10.6,
+    iceDisp: 2497,
+    iceIns: 90,
+    iceMaint: 58,
+    
+    hevName: "싼타페 1.6T 하이브리드",
+    hevPrice: 4250,
+    hevFuelEff: 15.5,
+    hevDisp: 1598,
+    hevIns: 92,
+    hevMaint: 40,
+
+    evName: "테슬라 모델 Y RWD",
+    evPrice: 5299,
+    evSubsidy: 280, // LFP 배터리 계수 등 반영
+    evEff: 5.1,
+    evIns: 125,
+    evMaint: 18
+  },
+  casper: {
+    iceName: "캐스퍼 1.0 가솔린",
+    icePrice: 1550,
+    iceFuelEff: 14.3,
+    iceDisp: 998,
+    iceIns: 55,
+    iceMaint: 35,
+    
+    hevName: "소형 친환경 비교군",
+    hevPrice: 2100,
+    hevFuelEff: 19.0,
+    hevDisp: 1197,
+    hevIns: 60,
+    hevMaint: 28,
+
+    evName: "기아 레이 EV",
+    evPrice: 2775,
+    evSubsidy: 650,
+    evEff: 5.1,
+    evIns: 70,
+    evMaint: 15
+  }
+};
+
+// 3. 프리셋 적용 함수
+function applyPreset(key) {
+  const p = PRESETS[key];
+  if (!p) return;
+
+  document.querySelectorAll('.preset-btn').forEach(btn => btn.classList.remove('active'));
+  if (event && event.currentTarget) {
+    event.currentTarget.classList.add('active');
+  }
+
+  // Model names
+  document.getElementById('iceNameDisplay').textContent = p.iceName;
+  document.getElementById('hevNameDisplay').textContent = p.hevName;
+  document.getElementById('evNameDisplay').textContent = p.evName;
+
+  // ICE
+  document.getElementById('icePrice').value = p.icePrice;
+  document.getElementById('iceFuelEff').value = p.iceFuelEff;
+  document.getElementById('iceDisplacement').value = p.iceDisp;
+  document.getElementById('iceInsurance').value = p.iceIns;
+  document.getElementById('iceMaintenance').value = p.iceMaint;
+
+  // HEV
+  document.getElementById('hevPrice').value = p.hevPrice;
+  document.getElementById('hevFuelEff').value = p.hevFuelEff;
+  document.getElementById('hevDisplacement').value = p.hevDisp;
+  document.getElementById('hevInsurance').value = p.hevIns;
+  document.getElementById('hevMaintenance').value = p.hevMaint;
+
+  // EV
+  document.getElementById('evPrice').value = p.evPrice;
+  document.getElementById('evSubsidyTotal').value = p.evSubsidy;
+  document.getElementById('evEfficiency').value = p.evEff;
+  document.getElementById('evInsurance').value = p.evIns;
+  document.getElementById('evMaintenance').value = p.evMaint;
+
+  updateTaxPreviews();
+  calculateTCO();
+}
+
+// 4. 슬라이더 & 입력 동기화
+function syncMileageSlider(val) {
+  document.getElementById('annualMileage').value = val;
+  document.getElementById('mileageLabelDisplay').textContent = '연 ' + Number(val).toLocaleString() + ' km';
+  calculateTCO();
+}
+function syncMileageInput(val) {
+  document.getElementById('annualMileageSlider').value = val;
+  document.getElementById('mileageLabelDisplay').textContent = '연 ' + Number(val).toLocaleString() + ' km';
+  calculateTCO();
+}
+
+function syncRatioDisplay(val) {
+  document.getElementById('slowChargingRatioInput').value = val;
+  document.getElementById('slowRatioDisplay').textContent = val + '%';
+  calculateTCO();
+}
+function syncRatioInput(val) {
+  let num = parseInt(val) || 0;
+  if (num < 0) num = 0;
+  if (num > 100) num = 100;
+  document.getElementById('slowChargingRatio').value = num;
+  document.getElementById('slowRatioDisplay').textContent = num + '%';
+  calculateTCO();
+}
+
+// 5. 지자체 보조금 선택 시 반영
+function updateRegionalSubsidy() {
+  const regional = Number(document.getElementById('subsidyRegion').value);
+  const nationalBase = 600; // 평균 국비 기준
+  const total = nationalBase + regional;
+  document.getElementById('evSubsidyTotal').value = total;
+  document.getElementById('subsidyDetailText').textContent = `국비 약 600만 + 지자체 약 ${regional}만원`;
+  calculateTCO();
+}
+
+// 6. 자동차세 계산 공식 (지방세법 제127조)
+function calcEngineTax(cc) {
+  cc = Number(cc);
+  let baseRate = 0;
+  if (cc <= 1000) {
+    baseRate = 80;
+  } else if (cc <= 1600) {
+    baseRate = 140;
+  } else {
+    baseRate = 200;
+  }
+  const tax = cc * baseRate;
+  const eduTax = tax * 0.3; // 지방교육세 30%
+  return Math.round(tax + eduTax);
+}
+
+function updateTaxPreviews() {
+  const iceCc = document.getElementById('iceDisplacement').value;
+  const hevCc = document.getElementById('hevDisplacement').value;
+  
+  const iceTax = calcEngineTax(iceCc);
+  const hevTax = calcEngineTax(hevCc);
+
+  document.getElementById('iceTaxCalcPreview').textContent = `연간 세금 약 ${iceTax.toLocaleString()}원`;
+  document.getElementById('hevTaxCalcPreview').textContent = `연간 세금 약 ${hevTax.toLocaleString()}원`;
+}
+
+// 7. 핵심 TCO & 손익분기점 계산 엔진
+let tcoChartInstance = null;
+
+function calculateTCO() {
+  updateTaxPreviews();
+
+  // 1) 공통 변수
+  const mileage = Number(document.getElementById('annualMileage').value) || 18000;
+  const gasPrice = Number(document.getElementById('gasPrice').value) || 1680;
+  const slowPrice = Number(document.getElementById('slowChargingPrice').value) || 250;
+  const fastPrice = Number(document.getElementById('fastChargingPrice').value) || 380;
+  const slowRatio = (Number(document.getElementById('slowChargingRatio').value) || 70) / 100;
+  const avgChargingPrice = (slowPrice * slowRatio) + (fastPrice * (1 - slowRatio));
+  const tollDiscount = document.getElementById('tollDiscountActive').checked ? 150000 : 0; // 친환경차 연간 톨비/주차비 절감 추정치
+
+  // 2) 가솔린 (ICE)
+  const icePrice = (Number(document.getElementById('icePrice').value) || 0) * 10000;
+  const iceFuelEff = Number(document.getElementById('iceFuelEff').value) || 15.0;
+  const iceCc = Number(document.getElementById('iceDisplacement').value) || 1598;
+  const iceIns = (Number(document.getElementById('iceInsurance').value) || 0) * 10000;
+  const iceMaint = (Number(document.getElementById('iceMaintenance').value) || 0) * 10000;
+  
+  // 가솔린 취등록세 (7%)
+  const iceAcqTax = Math.round(icePrice * 0.07);
+  const iceInitTotal = icePrice + iceAcqTax;
+  
+  // 가솔린 연간 유지비
+  const iceFuelYear = Math.round((mileage / iceFuelEff) * gasPrice);
+  const iceTaxYear = calcEngineTax(iceCc);
+  const iceYearlyMaint = iceFuelYear + iceTaxYear + iceIns + iceMaint;
+
+  // 3) 하이브리드 (HEV)
+  const hevPrice = (Number(document.getElementById('hevPrice').value) || 0) * 10000;
+  const hevFuelEff = Number(document.getElementById('hevFuelEff').value) || 20.0;
+  const hevCc = Number(document.getElementById('hevDisplacement').value) || 1580;
+  const hevIns = (Number(document.getElementById('hevInsurance').value) || 0) * 10000;
+  const hevMaint = (Number(document.getElementById('hevMaintenance').value) || 0) * 10000;
+
+  // 하이브리드 취등록세 (7% - 최대 40만원 감면)
+  let hevAcqTax = Math.round(hevPrice * 0.07) - 400000;
+  if (hevAcqTax < 0) hevAcqTax = 0;
+  const hevInitTotal = hevPrice + hevAcqTax;
+
+  // 하이브리드 연간 유지비
+  const hevFuelYear = Math.round((mileage / hevFuelEff) * gasPrice);
+  const hevTaxYear = calcEngineTax(hevCc);
+  const hevYearlyMaint = hevFuelYear + hevTaxYear + hevIns + hevMaint;
+
+  // 4) 전기차 (EV)
+  const evPrice = (Number(document.getElementById('evPrice').value) || 0) * 10000;
+  const evSubsidy = (Number(document.getElementById('evSubsidyTotal').value) || 0) * 10000;
+  const evEff = Number(document.getElementById('evEfficiency').value) || 5.2;
+  const evIns = (Number(document.getElementById('evInsurance').value) || 0) * 10000;
+  const evMaint = (Number(document.getElementById('evMaintenance').value) || 0) * 10000;
+
+  // 전기차 취등록세 (7% - 최대 140만원 감면)
+  let evAcqTax = Math.round(evPrice * 0.07) - 1400000;
+  if (evAcqTax < 0) evAcqTax = 0;
+  const evInitTotal = (evPrice - evSubsidy) + evAcqTax;
+
+  // 전기차 연간 유지비
+  const evFuelYear = Math.round((mileage / evEff) * avgChargingPrice);
+  const evTaxYear = 130000; // 13만원 정액
+  const evYearlyMaint = evFuelYear + evTaxYear + evIns + evMaint - tollDiscount;
+
+  // 5) 손익분기점 계산 (Break-even Points)
+  // EV vs ICE
+  const diffEvIceInit = evInitTotal - iceInitTotal;
+  const diffEvIceYear = iceYearlyMaint - evYearlyMaint;
+  let beYearsEvIce = 0;
+  let beDistEvIce = 0;
+
+  if (diffEvIceYear > 0) {
+    beYearsEvIce = diffEvIceInit > 0 ? (diffEvIceInit / diffEvIceYear) : 0;
+    beDistEvIce = beYearsEvIce * mileage;
+  } else {
+    beYearsEvIce = -1; // 역전 불가
+  }
+
+  // HEV vs ICE
+  const diffHevIceInit = hevInitTotal - iceInitTotal;
+  const diffHevIceYear = iceYearlyMaint - hevYearlyMaint;
+  let beYearsHevIce = 0;
+  let beDistHevIce = 0;
+
+  if (diffHevIceYear > 0) {
+    beYearsHevIce = diffHevIceInit > 0 ? (diffHevIceInit / diffHevIceYear) : 0;
+    beDistHevIce = beYearsHevIce * mileage;
+  } else {
+    beYearsHevIce = -1;
+  }
+
+  // EV vs HEV
+  const diffEvHevInit = evInitTotal - hevInitTotal;
+  const diffEvHevYear = hevYearlyMaint - evYearlyMaint;
+  let beYearsEvHev = 0;
+  let beDistEvHev = 0;
+
+  if (diffEvHevYear > 0) {
+    beYearsEvHev = diffEvHevInit > 0 ? (diffEvHevInit / diffEvHevYear) : 0;
+    beDistEvHev = beYearsEvHev * mileage;
+  } else {
+    beYearsEvHev = -1;
+  }
+
+  // 6) UI 텍스트 렌더링
+  function formatBeString(years, dist) {
+    if (years === 0) return { text: "초기부터 즉시 이득", sub: "차량 실구매가도 더 저렴함" };
+    if (years < 0) return { text: "손익분기 도달 불가", sub: "유지비 절감액 없음" };
+    
+    const y = Math.floor(years);
+    const m = Math.round((years - y) * 12);
+    const distMan = Math.round(dist / 1000) / 10;
+    return {
+      text: `${y}년 ${m}개월`,
+      sub: `누적 약 ${distMan.toLocaleString()}만 km 주행 시`
+    };
+  }
+
+  const resEvIce = formatBeString(beYearsEvIce, beDistEvIce);
+  document.getElementById('beEvIceYears').textContent = resEvIce.text;
+  document.getElementById('beEvIceDistance').textContent = resEvIce.sub;
+
+  const resHevIce = formatBeString(beYearsHevIce, beDistHevIce);
+  document.getElementById('beHevIceYears').textContent = resHevIce.text;
+  document.getElementById('beHevIceDistance').textContent = resHevIce.sub;
+
+  const resEvHev = formatBeString(beYearsEvHev, beDistEvHev);
+  document.getElementById('beEvHevYears').textContent = resEvHev.text;
+  document.getElementById('beEvHevDistance').textContent = resEvHev.sub;
+
+  // 요약 통계
+  const evSavingYear = Math.max(0, iceFuelYear - evFuelYear);
+  const hevSavingYear = Math.max(0, iceFuelYear - hevFuelYear);
+  document.getElementById('evEnergySavingYear').textContent = `연 약 ${Math.round(evSavingYear / 10000).toLocaleString()}만원`;
+  document.getElementById('hevEnergySavingYear').textContent = `연 약 ${Math.round(hevSavingYear / 10000).toLocaleString()}만원`;
+
+  // 5년/10년 누적 계산
+  const tco5Ice = iceInitTotal + (iceYearlyMaint * 5);
+  const tco5Hev = hevInitTotal + (hevYearlyMaint * 5);
+  const tco5Ev = evInitTotal + (evYearlyMaint * 5);
+
+  const tco10Ice = iceInitTotal + (iceYearlyMaint * 10);
+  const tco10Hev = hevInitTotal + (hevYearlyMaint * 10);
+  const tco10Ev = evInitTotal + (evYearlyMaint * 10);
+
+  // 1위 선정
+  let top5 = "가솔린";
+  if (tco5Hev <= tco5Ice && tco5Hev <= tco5Ev) top5 = "하이브리드";
+  else if (tco5Ev <= tco5Ice && tco5Ev <= tco5Hev) top5 = "전기차";
+  document.getElementById('topRank5Year').textContent = `${top5} (${Math.round(Math.min(tco5Ice, tco5Hev, tco5Ev)/10000).toLocaleString()}만원)`;
+
+  let top10 = "가솔린";
+  if (tco10Hev <= tco10Ice && tco10Hev <= tco10Ev) top10 = "하이브리드";
+  else if (tco10Ev <= tco10Ice && tco10Ev <= tco10Hev) top10 = "전기차";
+  document.getElementById('topRank10Year').textContent = `${top10} (${Math.round(Math.min(tco10Ice, tco10Hev, tco10Ev)/10000).toLocaleString()}만원)`;
+
+  // 메인 판정 문구
+  const mainVerd = document.getElementById('mainVerdictText');
+  const subVerd = document.getElementById('subVerdictText');
+
+  if (top10 === "전기차") {
+    mainVerd.innerHTML = `현재 주행 조건에서는 <span class="accent-blue">전기차(EV)</span>가 장기적으로 가장 경제적입니다!`;
+    subVerd.innerHTML = `연간 ${mileage.toLocaleString()}km 운행 시, 약 <strong>${resEvIce.text}</strong> 이후 가솔린 대비 손익분기점을 돌파하며 10년 보유 시 가솔린보다 약 <strong>${Math.round((tco10Ice - tco10Ev)/10000).toLocaleString()}만원</strong>을 절약할 수 있습니다.`;
+  } else if (top10 === "하이브리드") {
+    mainVerd.innerHTML = `현재 주행 조건에서는 <span class="accent-green">하이브리드(HEV)</span>가 가장 안정적이고 경제적입니다!`;
+    subVerd.innerHTML = `충전 스트레스 없이 약 <strong>${resHevIce.text}</strong> 만에 가솔린 대비 손익분기점에 도달하며, 10년 보유 시 약 <strong>${Math.round((tco10Ice - tco10Hev)/10000).toLocaleString()}만원</strong>을 아낄 수 있습니다.`;
+  } else {
+    mainVerd.innerHTML = `현재 주행 조건에서는 초기 비용이 저렴한 <strong>가솔린 내연기관</strong>이 유리합니다.`;
+    subVerd.innerHTML = `연간 주행거리가 짧아 친환경차의 비싼 차값을 유지비로 회수하는 데 상당한 기간이 소요됩니다.`;
+  }
+
+  // 7) 표(Table) 렌더링
+  document.getElementById('tdIcePrice').textContent = (icePrice / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHevPrice').textContent = (hevPrice / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEvPrice').textContent = (evPrice / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdEvSubsidy').textContent = '- ' + (evSubsidy / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdIceAcqTax').textContent = (iceAcqTax / 10000).toFixed(1) + '만원';
+  document.getElementById('tdHevAcqTax').textContent = (hevAcqTax / 10000).toFixed(1) + '만원';
+  document.getElementById('tdEvAcqTax').textContent = (evAcqTax / 10000).toFixed(1) + '만원';
+
+  document.getElementById('tdIceInitTotal').textContent = Math.round(iceInitTotal / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHevInitTotal').textContent = Math.round(hevInitTotal / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEvInitTotal').textContent = Math.round(evInitTotal / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdIceFuelYear').textContent = Math.round(iceFuelYear / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHevFuelYear').textContent = Math.round(hevFuelYear / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEvFuelYear').textContent = Math.round(evFuelYear / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdIceTaxYear').textContent = Math.round(iceTaxYear / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHevTaxYear').textContent = Math.round(hevTaxYear / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEvTaxYear').textContent = '13만원';
+
+  document.getElementById('tdIceInsYear').textContent = Math.round(iceIns / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHevInsYear').textContent = Math.round(hevIns / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEvInsYear').textContent = Math.round(evIns / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdIceMaintYear').textContent = Math.round(iceMaint / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHevMaintYear').textContent = Math.round(hevMaint / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEvMaintYear').textContent = Math.round(evMaint / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdHevTollYear').textContent = '0원';
+  document.getElementById('tdEvTollYear').textContent = tollDiscount > 0 ? ('- ' + (tollDiscount / 10000).toLocaleString() + '만원') : '0원';
+
+  document.getElementById('tdIceYearlyTotal').textContent = Math.round(iceYearlyMaint / 10000).toLocaleString() + '만원/년';
+  document.getElementById('tdHevYearlyTotal').textContent = Math.round(hevYearlyMaint / 10000).toLocaleString() + '만원/년';
+  document.getElementById('tdEvYearlyTotal').textContent = Math.round(evYearlyMaint / 10000).toLocaleString() + '만원/년';
+
+  // 누적 합계
+  document.getElementById('tdIce3Year').textContent = Math.round((iceInitTotal + iceYearlyMaint * 3) / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHev3Year').textContent = Math.round((hevInitTotal + hevYearlyMaint * 3) / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEv3Year').textContent = Math.round((evInitTotal + evYearlyMaint * 3) / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdIce5Year').textContent = Math.round(tco5Ice / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHev5Year').textContent = Math.round(tco5Hev / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEv5Year').textContent = Math.round(tco5Ev / 10000).toLocaleString() + '만원';
+
+  document.getElementById('tdIce10Year').textContent = Math.round(tco10Ice / 10000).toLocaleString() + '만원';
+  document.getElementById('tdHev10Year').textContent = Math.round(tco10Hev / 10000).toLocaleString() + '만원';
+  document.getElementById('tdEv10Year').textContent = Math.round(tco10Ev / 10000).toLocaleString() + '만원';
+
+  // 8) Canvas 그래프 렌더링
+  renderTcoChart({
+    iceInit: iceInitTotal / 10000,
+    iceYear: iceYearlyMaint / 10000,
+    hevInit: hevInitTotal / 10000,
+    hevYear: hevYearlyMaint / 10000,
+    evInit: evInitTotal / 10000,
+    evYear: evYearlyMaint / 10000
+  });
+}
+
+// 8. 경량 HTML5 Canvas 차트 구현 (라이브러리 없이 초고속 렌더링)
+function renderTcoChart(data) {
+  const canvas = document.getElementById('tcoChartCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  // 디스플레이 픽셀 비율 대응 (Retina 등 선명도 확보)
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr;
+  canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+
+  const w = rect.width;
+  const h = rect.height;
+
+  ctx.clearRect(0, 0, w, h);
+
+  const padLeft = 65;
+  const padRight = 30;
+  const padTop = 30;
+  const padBottom = 40;
+
+  const chartW = w - padLeft - padRight;
+  const chartH = h - padTop - padBottom;
+
+  // 0년(구매 직후)부터 10년까지 데이터 포인트
+  const years = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+  const iceVals = years.map(y => data.iceInit + data.iceYear * y);
+  const hevVals = years.map(y => data.hevInit + data.hevYear * y);
+  const evVals = years.map(y => data.evInit + data.evYear * y);
+
+  const maxVal = Math.max(...iceVals, ...hevVals, ...evVals) * 1.08;
+  const minVal = Math.min(...iceVals, ...hevVals, ...evVals) * 0.85;
+
+  function getX(y) {
+    return padLeft + (y / 10) * chartW;
+  }
+  function getY(v) {
+    return padTop + chartH - ((v - minVal) / (maxVal - minVal)) * chartH;
+  }
+
+  // 배경 가로 격자선 및 Y축 눈금
+  ctx.strokeStyle = '#e2e8f0';
+  ctx.lineWidth = 1;
+  ctx.fillStyle = '#94a3b8';
+  ctx.font = '11px sans-serif';
+  ctx.textAlign = 'right';
+
+  const gridSteps = 5;
+  for (let i = 0; i <= gridSteps; i++) {
+    const v = minVal + ((maxVal - minVal) / gridSteps) * i;
+    const yPos = getY(v);
+    
+    ctx.beginPath();
+    ctx.moveTo(padLeft, yPos);
+    ctx.lineTo(w - padRight, yPos);
+    ctx.stroke();
+
+    ctx.fillText(Math.round(v).toLocaleString() + '만', padLeft - 8, yPos + 4);
+  }
+
+  // X축 눈금 (연도)
+  ctx.textAlign = 'center';
+  years.forEach(y => {
+    if (y % 2 === 0 || y === 1) {
+      const xPos = getX(y);
+      ctx.fillText(y === 0 ? '출고' : y + '년차', xPos, h - 14);
+    }
+  });
+
+  // 선 그리기 함수
+  function drawLine(vals, color, width, isDashed = false) {
+    ctx.beginPath();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = width;
+    if (isDashed) {
+      ctx.setLineDash([5, 4]);
+    } else {
+      ctx.setLineDash([]);
+    }
+
+    vals.forEach((v, idx) => {
+      const x = getX(years[idx]);
+      const y = getY(v);
+      if (idx === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // 점 그리기
+    vals.forEach((v, idx) => {
+      const x = getX(years[idx]);
+      const y = getY(v);
+      ctx.beginPath();
+      ctx.fillStyle = '#ffffff';
+      ctx.arc(x, y, 4, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    });
+  }
+
+  // 1. 가솔린 (회색)
+  drawLine(iceVals, '#64748b', 2.5);
+  // 2. 하이브리드 (그린)
+  drawLine(hevVals, '#059669', 3);
+  // 3. 전기차 (블루)
+  drawLine(evVals, '#0284c7', 3);
+}
+
+// 9. FAQ 토글
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  item.classList.toggle('open');
+}
+
+// 10. 정책 모달 관리
+function openPolicyModal(id) {
+  const modal = document.getElementById(id);
+  if (modal) modal.style.display = 'flex';
+}
+function closePolicyModal(id) {
+  const modal = document.getElementById(id);
+  if (modal) modal.style.display = 'none';
+}
+
+// 11. 환영 모달 전면 광고창 관리
+function checkWelcomeModal() {
+  const hideUntil = localStorage.getItem('hideWelcomeModalUntil');
+  const now = new Date().getTime();
+  if (!hideUntil || now > parseInt(hideUntil, 10)) {
+    setTimeout(() => {
+      document.getElementById('welcome-ad-modal').style.display = 'flex';
+    }, 600);
+  }
+}
+function closeWelcomeModal() {
+  const modal = document.getElementById('welcome-ad-modal');
+  modal.style.display = 'none';
+  if (document.getElementById('welcome-today-hide').checked) {
+    const expireTime = new Date().getTime() + (24 * 60 * 60 * 1000);
+    localStorage.setItem('hideWelcomeModalUntil', expireTime.toString());
+  }
+}
+
+// 12. 모바일 앵커 배너 닫기
+function closeMobileAnchorAd() {
+  document.getElementById('mobile-anchor-ad').style.display = 'none';
+}
+
+// 13. 공유 및 복사
+function copyCurrentShareUrl() {
+  const url = window.location.href;
+  navigator.clipboard.writeText(url).then(() => {
+    alert('계산기 URL 링크가 클립보드에 복사되었습니다. 카카오톡이나 SNS에 공유해 보세요!');
+  }).catch(() => {
+    alert('URL: ' + url);
+  });
+}
+
+function copyResultSummary() {
+  const verdict = document.getElementById('mainVerdictText').innerText.replace(/\s+/g, ' ').trim();
+  const beEv = document.getElementById('beEvIceYears').innerText;
+  const beHev = document.getElementById('beHevIceYears').innerText;
+  const summary = `[전기차·하이브리드 vs 내연기관 유지비 손익분기점]\n• 최종 판정: ${verdict}\n• 전기차 vs 가솔린 손익분기: ${beEv}\n• 하이브리드 vs 가솔린 손익분기: ${beHev}\n자세한 비교는: ${window.location.href}`;
+  
+  navigator.clipboard.writeText(summary).then(() => {
+    alert('계산 결과 요약이 클립보드에 복사되었습니다!');
+  }).catch(() => {
+    alert(summary);
+  });
+}
+
+// Window resize 시 차트 재렌더링
+window.addEventListener('resize', () => {
+  calculateTCO();
+});
+
+// 초기화 실행
+window.addEventListener('DOMContentLoaded', () => {
+  updateDynamicYears();
+  /* disabled for clean UX: checkWelcomeModal(); */
+  calculateTCO();
+  
+  // 구글 애드센스 슬롯 안전 초기화 (가시 상태 width > 0인 슬롯만 개별 호출하여 No slot size 에러 방지)
+  try {
+    const adElements = document.querySelectorAll('.adsbygoogle');
+    adElements.forEach(el => {
+      if (el.offsetWidth > 0 || (el.parentElement && el.parentElement.offsetWidth > 0)) {
+        try {
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        } catch (err) {}
+      }
+    });
+  } catch (e) {}
+});
+</script>
+
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

@@ -1,0 +1,3298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>2026 전월세 전환율 계산기 | 보증금 증감에 따른 월세 유불리 정밀 비교·법정 상한선(기준금리+2%) 산정</title>
+
+<!-- SEO 최적화 메타태그 (구글, 네이버 서치어드바이저, 토스 검색 최적화) -->
+<meta name="description" content="주택임대차보호법 제7조의2 기준 법정 전월세 전환율 상한선(기준금리+2.0%) 및 시중 대출·예금금리, 월세 세액공제(최대 17%)를 정밀 반영한 보증금 증감 시 월세 유불리 비교 계산기. 전세·반전세·월세 전환액 산출 및 지역별 전환율 통계 무료 제공.">
+<meta name="keywords" content="전월세 전환율 계산기, 전월세전환율, 보증금 증감 유불리, 전세 월세 전환, 반전세 계산기, 월세 보증금 전환, 주택임대차보호법 전월세전환율, 전월세전환율 상한선, 전세대출 월세 비교, 월세 세액공제, 아파트 전월세전환율, 2026 전월세전환율, 보증금 올리는게 이득, 월세 계산기">
+<meta name="author" content="부동산 금융 법률 연구 포털">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/rent-conversion-calculator">
+
+<!-- Open Graph (카카오톡, 네이버 블로그/카페, 토스 인앱 브라우저 최적화) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="대한민국 전월세 전환율 종합 계산 포털">
+<meta property="og:title" content="2026 전월세 전환율 계산기 | 보증금 증감에 따른 월세 유불리 정밀 비교">
+<meta property="og:description" content="보증금을 올리고 월세를 깎는 것이 유리할까, 아니면 월세를 유지하는 것이 유리할까? 법정 전환율(기준금리+2%), 대출이자, 예금이자, 월세 세액공제를 종합 분석해 최적의 선택을 찾아드립니다.">
+<meta property="og:url" content="https://yourtools.co.kr/rent-conversion-calculator">
+<meta property="og:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026 전월세 전환율 계산기 - 보증금 증감에 따른 월세 유불리 정밀 비교">
+<meta name="twitter:description" content="주택임대차보호법 기준 법정 전월세전환율 산정 및 세입자·집주인 관점 보증금 증감 유불리 손익분기점(BEP) 무료 시뮬레이션.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80">
+
+<!-- 포털 검색엔진 소유권 확인 태그 슬롯 -->
+<meta name="naver-site-verification" content="naver_rent_conversion_verification_code">
+<meta name="google-site-verification" content="google_rent_conversion_verification_code">
+
+<!-- 구글 애드센스 공식 스크립트 슬롯 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- 구조화된 데이터 1: WebApplication Schema (구글 리치 검색 결과) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 대한민국 전월세 전환율 정밀 계산기 & 보증금 유불리 시뮬레이터",
+  "url": "https://yourtools.co.kr/rent-conversion-calculator",
+  "description": "주택임대차보호법 제7조의2 기준 법정 전월세 전환율 상한선(한국은행 기준금리+2.0% 또는 10% 중 낮은 값)과 시중 대출·예금금리, 월세 세액공제 혜택을 종합 산정하여 보증금 증감에 따른 세입자와 임대인의 월세 손익을 비교하는 온라인 부동산 금융 도구",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- 구조화된 데이터 2: FAQPage Schema (네이버/구글 검색창 아코디언 노출로 상위노출 CTR 극대화) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "전월세 전환율이란 무엇이며 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "전월세 전환율은 전세 보증금을 월세로 전환하거나, 반대로 월세를 전세 보증금으로 바꿀 때 적용하는 연이율입니다. 계산 공식은 [연간 월세액(월세 × 12개월) ÷ 보증금 차액(전세보증금 - 월세보증금)] × 100(%)입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주택임대차보호법상 법정 전월세 전환율 상한선은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주택임대차보호법 제7조의2 및 동법 시행령 제9조에 따라 전월세 전환율은 ① 연 10%와 ② 한국은행 공시 기준금리 + 대통령령으로 정하는 이율(연 2.0%) 중 더 낮은 비율을 초과할 수 없습니다. 예를 들어 기준금리가 3.0%라면 법정 상한선은 연 5.0%가 됩니다. 이를 초과한 약정은 효력이 없으며 초과 지급된 월세는 반환을 청구할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "보증금을 올리고 월세를 깎는 것과 월세를 유지하는 것 중 무엇이 유리한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "임차인의 자금 조달 비용(전세대출 금리 또는 예금 포기이자)과 전월세 전환율을 비교해야 합니다. 전월세 전환율(예: 5.0%)이 본인의 전세대출 금리(예: 4.0%)보다 높다면, 대출이자를 내더라도 월세 절감액이 더 크므로 보증금을 증액하고 월세를 낮추는 것이 유리합니다. 반대로 대출금리가 전환율보다 높다면 월세를 유지하는 것이 유리합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "보증금을 마련할 때 보유 예금을 쓰는 경우와 대출을 받는 경우의 계산 차이는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "보유 예금을 사용할 때는 은행에서 받을 수 있었던 정기예금 이자소득(이자소득세 15.4%를 차감한 세후 수령액)이 기회비용이 됩니다. 반면 전세대출을 받는 경우에는 세전 대출금리 그대로 매달 은행에 납부하는 이자비용이 발생하므로, 본인의 자금 조달 형태에 맞춰 금리를 입력해야 정확한 유불리 판정이 가능합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "월세 세액공제(연말정산)는 유불리 계산에 어떤 영향을 미치나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "무주택 세대주로서 총급여 5,500만 원 이하(종합소득 4,500만 원 이하) 근로자는 월세 지급액(연 1,000만 원 한도)의 17%, 총급여 7,000만 원 이하는 15%를 세액공제받습니다. 월세 세액공제를 받으면 실제 부담하는 체감 월세가 줄어들기 때문에, 보증금을 올려 월세를 깎을 때 절약되는 월세의 실질 가치도 달라집니다. 본 계산기는 세액공제 옵션을 켜서 실부담액 기준으로 유불리를 정밀 비교할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계약 갱신 시 집주인이 법정 상한선을 초과하는 월세를 요구하면 어떻게 해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주택임대차보호법상 법정 전월세 전환율은 강행규정입니다. 임차인은 법정 상한을 초과하는 월세 인상 요구를 거부할 수 있으며, 만약 이미 초과하여 지급한 경우라도 주택임대차보호법 제10조의2에 따라 초과 지급된 차임의 반환을 임대인에게 청구(부당이득반환청구)할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "월세를 전세로 전환할 때도 법정 상한선이 적용되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "현행 주택임대차보호법 제7조의2는 '보증금의 전부 또는 일부를 월 단위의 차임으로 전환하는 경우(전세→월세)'에만 상한선이 법정 제한됩니다. 반대로 월세를 전세로 전환할 때는 법률상 명시적 상한 규정은 없으나, 통상 시장에서 형성된 전월세 전환율 또는 시중 금리를 기준으로 상호 협의하여 결정합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "상가건물 임대차의 전월세 전환율 상한선은 주택과 어떻게 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "상가건물임대차보호법 제12조에 따른 상가 전월세 전환율 상한선은 ① 연 12%와 ② 한국은행 기준금리의 4.5배 중 더 낮은 비율이 적용됩니다. 주택(기준금리 + 2.0%)보다 상가의 전환율 한도가 훨씬 높게 설정되어 있습니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- 구조화된 데이터 3: HowTo Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "전월세 전환율 계산 및 보증금 증감 유불리 판단 4단계 절차",
+  "description": "보증금 변경에 따른 적정 월세액 산출 및 대출이자·기회비용을 비교하여 최적의 임대차 계약 조건을 도출하는 방법",
+  "step": [
+    {"@type": "HowToStep", "name": "기존 계약 조건 및 변경 보증금 입력", "text": "현재의 보증금과 월세, 그리고 변경하고자 하는 희망 보증금을 입력합니다."},
+    {"@type": "HowToStep", "name": "전환율 및 기준금리 설정", "text": "주택임대차보호법상 법정 상한선(기준금리+2.0%) 또는 계약 시 제시된 전환율을 지정합니다."},
+    {"@type": "HowToStep", "name": "자금 조달 금리 및 세액공제 설정", "text": "보증금 증감에 수반되는 전세대출 금리 또는 예금 금리와 연말정산 월세 세액공제 여부를 선택합니다."},
+    {"@type": "HowToStep", "name": "유불리 판정 및 손익분기점 확인", "text": "월세 절감액과 금융비용을 비교하여 도출된 최종 유불리 진단 및 연간 손익 차액을 확인합니다."}
+  ]
+}
+</script>
+
+<!-- 웹폰트: Noto Sans KR -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ─── 디자인 시스템 변수 ─── */
+:root {
+  --primary-navy: #0f172a;
+  --primary-blue: #2563eb;
+  --primary-blue-dark: #1d4ed8;
+  --primary-blue-light: #3b82f6;
+  --primary-subtle: #eff6ff;
+  --accent-emerald: #059669;
+  --accent-emerald-dark: #047857;
+  --accent-emerald-bg: #ecfdf5;
+  --accent-amber: #d97706;
+  --accent-amber-bg: #fffbeb;
+  --accent-red: #e11d48;
+  --accent-red-bg: #fff1f2;
+  --accent-purple: #7c3aed;
+  --accent-purple-bg: #f5f3ff;
+  --bg-slate: #f8fafc;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --border-subtle: #f1f5f9;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-light: #94a3b8;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -1px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.08), 0 4px 6px -2px rgba(0,0,0,0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+}
+
+/* ─── 기본 리셋 및 전역 레이아웃 ─── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-slate);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* ─── 데스크톱 양쪽 스카이스크래퍼 광고 (160x600) ─── */
+.skyscraper-ad-wrapper {
+  position: fixed;
+  top: 90px;
+  width: 160px;
+  height: 600px;
+  z-index: 40;
+  display: block;
+}
+
+.skyscraper-ad-left {
+  left: max(8px, calc((100vw - 1240px) / 2 - 176px));
+}
+
+.skyscraper-ad-right {
+  right: max(8px, calc((100vw - 1240px) / 2 - 176px));
+}
+
+.skyscraper-inner {
+  width: 160px;
+  height: 600px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px 8px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  overflow: hidden;
+}
+
+.ad-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: var(--text-light);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.skyscraper-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 10px 4px;
+}
+
+.skyscraper-placeholder .ad-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.skyscraper-placeholder .ad-text-main {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.skyscraper-placeholder .ad-text-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.skyscraper-placeholder .ad-btn {
+  display: inline-block;
+  padding: 8px 12px;
+  background: var(--primary-blue);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.skyscraper-placeholder .ad-btn:hover {
+  background: var(--primary-blue-dark);
+}
+
+/* 1380px 이하에서는 양쪽 광고를 숨겨 본문 가독성 및 안전 여백 확보 */
+@media (max-width: 1380px) {
+  .skyscraper-ad-wrapper {
+    display: none !important;
+  }
+}
+
+/* ─── 접속 시 창 띄워서 광고보기 (Welcome Interstitial Modal) ─── */
+.welcome-ad-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.welcome-ad-overlay.open {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalPop {
+  from { opacity: 0; transform: scale(0.95) translateY(12px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.welcome-modal-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  position: relative;
+  animation: modalPop 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.welcome-top-bar {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  color: white;
+  padding: 24px 20px 20px;
+  position: relative;
+}
+
+.welcome-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.25);
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.welcome-close-btn:hover {
+  background: rgba(0, 0, 0, 0.45);
+  transform: rotate(90deg);
+}
+
+.welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.welcome-title {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.35;
+  margin-bottom: 6px;
+}
+
+.welcome-desc {
+  font-size: 13px;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.welcome-body {
+  padding: 20px;
+}
+
+.welcome-ad-slot-box {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.welcome-ad-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.welcome-ad-promo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  text-align: left;
+}
+
+.welcome-ad-promo .promo-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--primary-subtle);
+  color: var(--primary-blue);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.welcome-ad-promo h5 {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 3px;
+}
+
+.welcome-ad-promo p {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.welcome-cta-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary-blue);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.welcome-cta-btn:hover {
+  background: var(--primary-blue-dark);
+  transform: translateY(-1px);
+}
+
+.welcome-footer-opts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ─── 상단 글로벌 네비게이션 ─── */
+.top-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.top-navbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--primary-navy);
+}
+
+.brand-logo-icon {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--primary-blue), #1e40af);
+  color: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 900;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+}
+
+.brand-title span {
+  color: var(--primary-blue);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--primary-blue);
+  background: var(--primary-subtle);
+}
+
+.nav-link-highlight {
+  background: var(--primary-subtle);
+  color: var(--primary-blue);
+  font-weight: 700;
+}
+
+/* ─── 상단 헤더 광고 배너 (Responsive 728x90) ─── */
+.ad-banner-top-wrapper {
+  max-width: 1120px;
+  margin: 16px auto 0;
+  padding: 0 16px;
+}
+
+.ad-banner-box {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.ad-banner-placeholder-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 65px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ad-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.ad-banner-left .icon {
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.ad-banner-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.ad-banner-subtitle {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.ad-banner-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--primary-blue);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.ad-banner-btn:hover {
+  background: var(--primary-blue-dark);
+}
+
+/* ─── 메인 히어로 섹션 ─── */
+.hero-section {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  padding: 32px 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--primary-subtle);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: var(--primary-blue-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-size: clamp(22px, 4vw, 32px);
+  font-weight: 900;
+  color: var(--primary-navy);
+  line-height: 1.35;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.hero-title .highlight {
+  color: var(--primary-blue);
+  position: relative;
+  display: inline-block;
+}
+
+.hero-desc {
+  font-size: 14.5px;
+  color: var(--text-muted);
+  max-width: 720px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.metric-item {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.metric-label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.metric-val {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.metric-val.blue { color: var(--primary-blue); }
+.metric-val.emerald { color: var(--accent-emerald); }
+
+/* ─── 메인 컨테이너 레이아웃 ─── */
+.main-wrapper {
+  max-width: 1120px;
+  margin: 24px auto 48px;
+  padding: 0 16px;
+}
+
+/* ─── 탭 네비게이션 ─── */
+.tab-nav-wrapper {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 6px;
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tab-btn {
+  flex: 1;
+  min-width: 140px;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 13.5px;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.tab-btn:hover {
+  color: var(--primary-navy);
+  background: var(--bg-slate);
+}
+
+.tab-btn.active {
+  background: var(--primary-blue);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+/* ─── 계산기 본체 카드 레이아웃 ─── */
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .calc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.calc-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.calc-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.calc-card-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calc-card-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--accent-emerald-bg);
+  color: var(--accent-emerald-dark);
+}
+
+/* ─── 입력 폼 스타일 ─── */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.form-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-tooltip-text {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-field {
+  width: 100%;
+  height: 48px;
+  padding: 10px 48px 10px 14px;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  background: #ffffff;
+  outline: none;
+  transition: all 0.2s;
+  -webkit-appearance: none;
+}
+
+.input-field:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.input-unit {
+  position: absolute;
+  right: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.korean-currency-preview {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-blue);
+  margin-top: 4px;
+  padding-left: 2px;
+  min-height: 18px;
+}
+
+/* ─── 빠른 증감 버튼 그룹 ─── */
+.quick-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.quick-btn {
+  padding: 5px 10px;
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.quick-btn:hover {
+  background: var(--primary-subtle);
+  border-color: var(--primary-blue-light);
+  color: var(--primary-blue);
+}
+
+/* ─── 옵션 라디오 / 셀렉트 그룹 ─── */
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.option-box {
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s;
+  background: #ffffff;
+}
+
+.option-box.selected {
+  border-color: var(--primary-blue);
+  background: var(--primary-subtle);
+}
+
+.option-box input[type="radio"] {
+  accent-color: var(--primary-blue);
+}
+
+.option-text-main {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+}
+
+.option-text-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* ─── 상세 조건 아코디언 토글 ─── */
+.advanced-toggle-box {
+  background: var(--bg-slate);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  margin-top: 14px;
+  margin-bottom: 18px;
+}
+
+.advanced-toggle-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+}
+
+.advanced-toggle-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.advanced-toggle-icon {
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: transform 0.2s;
+}
+
+.advanced-toggle-box.open .advanced-toggle-icon {
+  transform: rotate(180deg);
+}
+
+.advanced-content {
+  display: none;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.advanced-toggle-box.open .advanced-content {
+  display: block;
+}
+
+/* ─── 결과 카드 스타일 ─── */
+.result-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 80px;
+}
+
+.result-verdict-box {
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 20px;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.result-verdict-box.verdict-positive {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 1.5px solid #a7f3d0;
+}
+
+.result-verdict-box.verdict-negative {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+  border: 1.5px solid #fecdd3;
+}
+
+.result-verdict-box.verdict-neutral {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 1.5px solid #bfdbfe;
+}
+
+.verdict-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11.5px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.verdict-positive .verdict-badge {
+  background: #059669;
+  color: #ffffff;
+}
+
+.verdict-negative .verdict-badge {
+  background: #e11d48;
+  color: #ffffff;
+}
+
+.verdict-neutral .verdict-badge {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.verdict-headline {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+
+.verdict-subtext {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ─── 통계 요약 카드 3종 ─── */
+.stat-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.stat-item-box {
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+}
+
+.stat-item-box.full-col {
+  grid-column: span 2;
+  background: var(--primary-subtle);
+  border-color: rgba(37, 99, 235, 0.2);
+}
+
+.stat-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.stat-val-main {
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--primary-navy);
+}
+
+.stat-val-main.blue { color: var(--primary-blue); }
+.stat-val-main.emerald { color: var(--accent-emerald); }
+.stat-val-main.red { color: var(--accent-red); }
+
+/* ─── 시각적 게이지 및 비교 바 ─── */
+.comparison-visual-box {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 18px;
+}
+
+.visual-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.bar-track {
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 9999px;
+  overflow: hidden;
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.bar-fill-save {
+  background: var(--accent-emerald);
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.bar-fill-cost {
+  background: var(--accent-red);
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.visual-legend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legend-dot.emerald { background: var(--accent-emerald); }
+.legend-dot.red { background: var(--accent-red); }
+
+/* ─── 상세 내역 테이블 ─── */
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  margin-bottom: 18px;
+}
+
+.detail-table tr {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.detail-table tr:last-child {
+  border-bottom: none;
+}
+
+.detail-table th {
+  padding: 9px 0;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-align: left;
+}
+
+.detail-table td {
+  padding: 9px 0;
+  font-weight: 700;
+  color: var(--primary-navy);
+  text-align: right;
+}
+
+.detail-table tr.highlight-row {
+  background: var(--bg-slate);
+}
+
+.detail-table tr.highlight-row th,
+.detail-table tr.highlight-row td {
+  padding: 10px 6px;
+  font-weight: 800;
+}
+
+/* ─── 액션 버튼 그룹 ─── */
+.action-btn-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.action-btn {
+  padding: 11px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  color: var(--text-main);
+  transition: all 0.2s;
+}
+
+.action-btn:hover {
+  background: var(--bg-slate);
+}
+
+.action-btn-primary {
+  background: var(--primary-blue);
+  color: #ffffff;
+  border-color: var(--primary-blue);
+}
+
+.action-btn-primary:hover {
+  background: var(--primary-blue-dark);
+}
+
+/* ─── 본문 중간 광고 배너 ─── */
+.in-content-ad-wrapper {
+  margin: 36px 0;
+}
+
+/* ─── 교육용 정보 섹션 (애드센스 규정 충족 & 상위노출 고가치 콘텐츠) ─── */
+.content-section {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 32px 28px;
+  margin-top: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--primary-subtle);
+  color: var(--primary-blue);
+  font-size: 11.5px;
+  font-weight: 800;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--primary-navy);
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+
+.section-desc {
+  font-size: 14.5px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+/* ─── 조견표 반응형 컨테이너 ─── */
+.table-scroll-hint {
+  display: none;
+  font-size: 11.5px;
+  color: var(--primary-blue);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+  .table-scroll-hint {
+    display: block;
+  }
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+}
+
+.data-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+
+.data-table th {
+  background: #f8fafc;
+  padding: 12px 14px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  border-bottom: 1.5px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  white-space: nowrap;
+}
+
+.data-table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.data-table td.numeric {
+  font-weight: 700;
+  font-family: monospace, sans-serif;
+  text-align: right;
+}
+
+/* ─── 가이드 카드 그리드 ─── */
+.guide-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 720px) {
+  .guide-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.guide-card {
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.guide-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.guide-card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--primary-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.guide-card-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.guide-card-body {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* ─── FAQ 아코디언 ─── */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: all 0.2s;
+  background: #ffffff;
+}
+
+.faq-item.open {
+  border-color: var(--primary-blue);
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 20px;
+  background: transparent;
+  border: none;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.faq-icon {
+  font-size: 14px;
+  color: var(--text-light);
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(180deg);
+  color: var(--primary-blue);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 20px 18px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  border-top: 1px solid var(--border-subtle);
+  background: #f8fafc;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+  padding-top: 14px;
+}
+
+/* ─── 푸터 스타일 ─── */
+.site-footer {
+  background: #0f172a;
+  color: #94a3b8;
+  padding: 48px 16px 32px;
+  margin-top: 60px;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.site-footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #1e293b;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-brand h4 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.footer-brand p {
+  max-width: 520px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-link-btn {
+  background: transparent;
+  border: none;
+  color: #cbd5e1;
+  font-size: 12.5px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.footer-link-btn:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-legal-notice {
+  font-size: 11.5px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.footer-copyright {
+  font-size: 11.5px;
+  color: #475569;
+  text-align: center;
+}
+
+/* ─── 정책 팝업 모달 ─── */
+.policy-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.7);
+  z-index: 10000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  backdrop-filter: blur(4px);
+}
+
+.policy-modal-overlay.open {
+  display: flex;
+}
+
+.policy-modal-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 600px;
+  max-height: 85vh;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.policy-modal-header {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.policy-modal-header h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary-navy);
+}
+
+.policy-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.policy-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.policy-modal-body h4 {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+/* ─── 토스트 알림 ─── */
+.toast-notice {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: rgba(15, 23, 42, 0.95);
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 700;
+  z-index: 99999;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.toast-notice.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* ─── 모바일 미세 튜닝 ─── */
+@media (max-width: 640px) {
+  .hero-metrics {
+    grid-template-columns: 1fr;
+  }
+  .calc-card, .result-card {
+    padding: 18px 14px;
+  }
+  .stat-summary-grid {
+    grid-template-columns: 1fr;
+  }
+  .stat-item-box.full-col {
+    grid-column: span 1;
+  }
+  .action-btn-group {
+    grid-template-columns: 1fr;
+  }
+  .option-grid {
+    grid-template-columns: 1fr;
+  }
+  .tab-btn {
+    min-width: 120px;
+    font-size: 12px;
+    padding: 10px 8px;
+  }
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-realestate">부동산·세금</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">전월세 전환율</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── 데스크톱 양쪽 스카이스크래퍼 광고 (160x600) ─── -->
+
+
+
+
+<!-- ─── 접속 시 창 띄워서 광고보기 (Welcome Interstitial Modal) ─── -->
+<div id="welcome-modal" class="welcome-ad-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="welcome-modal-card">
+    <div class="welcome-top-bar">
+      <button class="welcome-close-btn" onclick="closeWelcomeModal()" aria-label="닫기">✕</button>
+      <div class="welcome-badge">
+        <span>📢 <span class="auto-year">2026</span> 주택임대차 금융 가이드</span>
+      </div>
+      <h2 id="welcomeTitle" class="welcome-title">전월세 전환율 & 보증금 유불리<br>계산 포털에 오신 것을 환영합니다</h2>
+      <p class="welcome-desc">주택임대차보호법 법정 상한선(기준금리+2.0%) 및 대출이자·세액공제를 종합 분석합니다.</p>
+    </div>
+
+    <div class="welcome-body">
+      <div class="welcome-ad-slot-box">
+        <div class="welcome-ad-header">
+          <span>SPONSORED ADVERTISEMENT</span>
+          <span>공식 광고 파트너</span>
+        </div>
+        
+        <!-- 구글 애드센스 300x250 반응형 슬롯 -->
+        
+        
+        
+        <!-- 백업 프로모션 배너 -->
+        <div class="welcome-ad-promo">
+          <div class="promo-icon">🏡</div>
+          <div>
+            <h5>1금융권 주택담보·전세자금 최저금리 비교</h5>
+            <p>신용점수 영향 없이 1분 만에 은행별 우대금리 조건 확인</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="welcome-cta-btn" onclick="closeWelcomeModal()">
+        <span>계산기 시작하기</span> →
+      </button>
+
+      <div class="welcome-footer-opts">
+        <label style="cursor:pointer;display:flex;align-items:center;gap:6px;">
+          <input type="checkbox" id="chk-hide-today" style="accent-color: var(--primary-blue);">
+          <span>오늘 하루 다시 보지 않기</span>
+        </label>
+        <span style="cursor:pointer;color:var(--text-light);" onclick="closeWelcomeModal()">닫기 ✕</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 상단 글로벌 네비게이션 ─── -->
+<header class="top-navbar">
+  <div class="top-navbar-inner">
+    <a href="/rent-conversion-calculator" class="brand-area">
+      <div class="brand-logo-icon">율</div>
+      <div>
+        <div class="brand-title">전월세<span>전환율 계산기</span></div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#calc-section" class="nav-link nav-link-highlight">유불리 계산</a>
+      <a href="#stats-table" class="nav-link">지역별 조견표</a>
+      <a href="#guide-section" class="nav-link">법률 가이드</a>
+      <a href="#faq-section" class="nav-link">자주 묻는 질문</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ─── 상단 헤더 반응형 광고 배너 ─── -->
+
+
+<!-- ─── 메인 히어로 섹션 ─── -->
+<section class="hero-section">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span>⚖️ 주택임대차보호법 제7조의2 기준 완벽 반영</span>
+    </div>
+    <h1 class="hero-title">
+      보증금 증감에 따른 <span class="highlight">월세 유불리 비교</span> 및 전월세 전환율 계산기
+    </h1>
+    <p class="hero-desc">
+      보증금을 올리고 월세를 낮추는 것이 이득일까요? 시중 전세대출 금리, 정기예금 기회비용, 국세청 연말정산 월세 세액공제(최대 17%)를 종합 연계하여 1원 단위까지 정밀 진단해 드립니다.
+    </p>
+
+    <div class="hero-metrics">
+      <div class="metric-item">
+        <span class="metric-label"><span class="auto-year">2026</span> 법정 전환율 상한선</span>
+        <span class="metric-val emerald" id="hero-legal-cap">연 5.00%</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-label">한국은행 공시 기준금리</span>
+        <span class="metric-val blue" id="hero-base-rate">연 3.00%</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-label">월세 세액공제 한도</span>
+        <span class="metric-val">연 1,000만원 (17%)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 메인 계산기 래퍼 ─── -->
+<main class="main-wrapper" id="calc-section">
+
+  <!-- 탭 메뉴 -->
+  <div class="tab-nav-wrapper" role="tablist">
+    <button class="tab-btn active" role="tab" aria-selected="true" onclick="switchTab('tab-compare')">
+      <span>⚖️ 보증금 증감 유불리 비교</span>
+    </button>
+    <button class="tab-btn" role="tab" aria-selected="false" onclick="switchTab('tab-jeonse-to-rent')">
+      <span>📉 전세 ➡️ 월세 전환</span>
+    </button>
+    <button class="tab-btn" role="tab" aria-selected="false" onclick="switchTab('tab-rent-to-jeonse')">
+      <span>📈 월세 ➡️ 전세 전환</span>
+    </button>
+    <button class="tab-btn" role="tab" aria-selected="false" onclick="switchTab('tab-reverse-rate')">
+      <span>🔍 내 계약 전환율 역산·검증</span>
+    </button>
+  </div>
+
+  <!-- 계산기 그리드 레이아웃 -->
+  <div class="calc-grid">
+
+    <!-- ─── 좌측: 입력 폼 패널 ─── -->
+    <div class="calc-card">
+
+      <!-- ================= 탭 1: 보증금 증감 유불리 비교 ================= -->
+      <div id="tab-compare" class="tab-content-panel">
+        <div class="calc-card-header">
+          <div class="calc-card-title">
+            <span>보증금 증감에 따른 월세 유불리 정밀 비교</span>
+          </div>
+          <span class="calc-card-badge">핵심 추천 기능</span>
+        </div>
+
+        <!-- 1. 기존 계약 조건 -->
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="cur-deposit">기존 보증금</label>
+            <span class="form-tooltip-text">현재 계약 기준</span>
+          </div>
+          <div class="input-box">
+            <input type="text" id="cur-deposit" class="input-field" value="100,000,000" oninput="handleCurrencyInput(this); runComparison();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="cur-deposit-kr">1억 원</div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="addAmount('cur-deposit', 10000000)">+1천만</button>
+            <button class="quick-btn" onclick="addAmount('cur-deposit', 50000000)">+5천만</button>
+            <button class="quick-btn" onclick="addAmount('cur-deposit', 100000000)">+1억</button>
+            <button class="quick-btn" onclick="setExactAmount('cur-deposit', 50000000)">5천만</button>
+            <button class="quick-btn" onclick="setExactAmount('cur-deposit', 100000000)">1억</button>
+            <button class="quick-btn" onclick="setExactAmount('cur-deposit', 200000000)">2억</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="cur-rent">기존 월세</label>
+            <span class="form-tooltip-text">순수 전세인 경우 0원 입력</span>
+          </div>
+          <div class="input-box">
+            <input type="text" id="cur-rent" class="input-field" value="500,000" oninput="handleCurrencyInput(this); runComparison();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="cur-rent-kr">50만 원</div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="addAmount('cur-rent', 50000)">+5만</button>
+            <button class="quick-btn" onclick="addAmount('cur-rent', 100000)">+10만</button>
+            <button class="quick-btn" onclick="addAmount('cur-rent', 200000)">+20만</button>
+            <button class="quick-btn" onclick="setExactAmount('cur-rent', 0)">0원(순수전세)</button>
+            <button class="quick-btn" onclick="setExactAmount('cur-rent', 500000)">50만</button>
+            <button class="quick-btn" onclick="setExactAmount('cur-rent', 1000000)">100만</button>
+          </div>
+        </div>
+
+        <!-- 2. 변경 희망 제안 조건 -->
+        <div style="margin: 20px 0; border-top: 1px dashed var(--border-color); padding-top: 16px;">
+          <div class="form-group">
+            <div class="form-label-row">
+              <label class="form-label" for="new-deposit" style="color:var(--primary-blue);">변경 제안 보증금</label>
+              <span class="form-tooltip-text" id="deposit-change-badge">5천만 원 증액 (+50,000,000원)</span>
+            </div>
+            <div class="input-box">
+              <input type="text" id="new-deposit" class="input-field" value="150,000,000" oninput="handleCurrencyInput(this); runComparison();">
+              <span class="input-unit">원</span>
+            </div>
+            <div class="korean-currency-preview" id="new-deposit-kr">1억 5,000만 원</div>
+            <div class="quick-btn-group">
+              <button class="quick-btn" onclick="addAmount('new-deposit', 10000000)">+1천만</button>
+              <button class="quick-btn" onclick="addAmount('new-deposit', 30000000)">+3천만</button>
+              <button class="quick-btn" onclick="addAmount('new-deposit', 50000000)">+5천만</button>
+              <button class="quick-btn" onclick="adjustNewDepositByDiff(-30000000)">3천 감액</button>
+              <button class="quick-btn" onclick="adjustNewDepositByDiff(50000000)">5천 증액</button>
+              <button class="quick-btn" onclick="adjustNewDepositByDiff(100000000)">1억 증액</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 전환율 및 금융 금리 설정 -->
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="compare-rate">적용 전월세 전환율</label>
+            <span class="form-tooltip-text" id="legal-rate-desc">법정 상한선: 5.00%</span>
+          </div>
+          <div class="input-box">
+            <input type="number" id="compare-rate" class="input-field" value="5.0" step="0.1" min="1" max="25" oninput="runComparison();">
+            <span class="input-unit">%</span>
+          </div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="setConversionRate(5.0)">법정상한(5.0%)</button>
+            <button class="quick-btn" onclick="setConversionRate(4.5)">4.5%</button>
+            <button class="quick-btn" onclick="setConversionRate(4.8)">4.8%</button>
+            <button class="quick-btn" onclick="setConversionRate(5.5)">5.5%</button>
+            <button class="quick-btn" onclick="setConversionRate(6.0)">6.0%</button>
+          </div>
+        </div>
+
+        <!-- 4. 비교 기준 금융 비용 (대출이자 vs 예금이자) -->
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label">증감 자금의 조달·운용 방식</label>
+          </div>
+          <div class="option-grid">
+            <label class="option-box selected" id="opt-fund-loan-label" onclick="selectFundOption('loan')">
+              <input type="radio" name="fund-source" id="fund-loan" value="loan" checked>
+              <div>
+                <div class="option-text-main">전세대출 활용 (대출이자)</div>
+                <div class="option-text-sub">은행 대출이자 비용과 비교</div>
+              </div>
+            </label>
+            <label class="option-box" id="opt-fund-deposit-label" onclick="selectFundOption('deposit')">
+              <input type="radio" name="fund-source" id="fund-deposit" value="deposit">
+              <div>
+                <div class="option-text-main">보유 예금 활용 (세후이자)</div>
+                <div class="option-text-sub">정기예금 포기이자(15.4% 차감)</div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="finance-rate" id="finance-rate-label">비교 금리 (전세대출 금리)</label>
+            <span class="form-tooltip-text" id="finance-rate-sub">연 이자율 기준</span>
+          </div>
+          <div class="input-box">
+            <input type="number" id="finance-rate" class="input-field" value="4.0" step="0.1" min="0.1" max="20" oninput="runComparison();">
+            <span class="input-unit">%</span>
+          </div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="setFinanceRate(3.5)">3.5%</button>
+            <button class="quick-btn" onclick="setFinanceRate(3.8)">3.8%</button>
+            <button class="quick-btn" onclick="setFinanceRate(4.0)">4.0%</button>
+            <button class="quick-btn" onclick="setFinanceRate(4.5)">4.5%</button>
+            <button class="quick-btn" onclick="setFinanceRate(5.0)">5.0%</button>
+          </div>
+        </div>
+
+        <!-- 5. 상세 고급 옵션 (월세 세액공제 및 관점 설정) -->
+        <div class="advanced-toggle-box" id="advanced-box">
+          <div class="advanced-toggle-header" onclick="toggleAdvancedOptions()">
+            <div class="advanced-toggle-title">
+              <span>⚙️ 추가 절세 조건: 월세 세액공제(연말정산) 반영</span>
+            </div>
+            <span class="advanced-toggle-icon">▼</span>
+          </div>
+          <div class="advanced-content">
+            <div class="form-group" style="margin-bottom:12px;">
+              <label class="form-label" style="font-size:12.5px;">연말정산 월세 세액공제 대상 여부</label>
+              <select id="tax-deduct-select" class="input-field" style="height:40px;font-size:13px;padding:6px 12px;" onchange="runComparison();">
+                <option value="0">세액공제 미적용 (해당 없음 / 임대사업자 등)</option>
+                <option value="17" selected>총급여 5,500만 원 이하 (17% 공제, 연 1천만 한도)</option>
+                <option value="15">총급여 7,000만 원 이하 (15% 공제, 연 1천만 한도)</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label" style="font-size:12.5px;">분석 관점 선택</label>
+              <select id="perspective-select" class="input-field" style="height:40px;font-size:13px;padding:6px 12px;" onchange="runComparison();">
+                <option value="tenant" selected>세입자(임차인) 관점 분석</option>
+                <option value="landlord">집주인(임대인) 관점 분석</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================= 탭 2: 전세 ➡️ 월세 전환 ================= -->
+      <div id="tab-jeonse-to-rent" class="tab-content-panel" style="display:none;">
+        <div class="calc-card-header">
+          <div class="calc-card-title">
+            <span>전세 ➡️ 월세(반전세) 전환 계산기</span>
+          </div>
+          <span class="calc-card-badge">보증금 감액 시</span>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="j2r-deposit">기존 전세 보증금</label>
+          </div>
+          <div class="input-box">
+            <input type="text" id="j2r-deposit" class="input-field" value="200,000,000" oninput="handleCurrencyInput(this); runJeonseToRent();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="j2r-deposit-kr">2억 원</div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="setExactAmount('j2r-deposit', 100000000)">1억</button>
+            <button class="quick-btn" onclick="setExactAmount('j2r-deposit', 200000000)">2억</button>
+            <button class="quick-btn" onclick="setExactAmount('j2r-deposit', 300000000)">3억</button>
+            <button class="quick-btn" onclick="setExactAmount('j2r-deposit', 500000000)">5억</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="j2r-new-deposit">전환 후 희망 보증금 (월세 보증금)</label>
+            <span class="form-tooltip-text" id="j2r-diff-badge">1억 원 감액</span>
+          </div>
+          <div class="input-box">
+            <input type="text" id="j2r-new-deposit" class="input-field" value="100,000,000" oninput="handleCurrencyInput(this); runJeonseToRent();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="j2r-new-deposit-kr">1억 원</div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="setExactAmount('j2r-new-deposit', 30000000)">3천만</button>
+            <button class="quick-btn" onclick="setExactAmount('j2r-new-deposit', 50000000)">5천만</button>
+            <button class="quick-btn" onclick="setExactAmount('j2r-new-deposit', 100000000)">1억</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="j2r-rate">적용 전월세 전환율</label>
+            <span class="form-tooltip-text">법정 상한 5.00%</span>
+          </div>
+          <div class="input-box">
+            <input type="number" id="j2r-rate" class="input-field" value="5.0" step="0.1" min="1" max="25" oninput="runJeonseToRent();">
+            <span class="input-unit">%</span>
+          </div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="document.getElementById('j2r-rate').value=5.0; runJeonseToRent();">법정상한(5.0%)</button>
+            <button class="quick-btn" onclick="document.getElementById('j2r-rate').value=4.5; runJeonseToRent();">4.5%</button>
+            <button class="quick-btn" onclick="document.getElementById('j2r-rate').value=5.5; runJeonseToRent();">5.5%</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 탭 3: 월세 ➡️ 전세 전환 ================= -->
+      <div id="tab-rent-to-jeonse" class="tab-content-panel" style="display:none;">
+        <div class="calc-card-header">
+          <div class="calc-card-title">
+            <span>월세(반전세) ➡️ 전세 전환 계산기</span>
+          </div>
+          <span class="calc-card-badge">보증금 증액 시</span>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="r2j-cur-deposit">현재 보증금</label>
+          </div>
+          <div class="input-box">
+            <input type="text" id="r2j-cur-deposit" class="input-field" value="50,000,000" oninput="handleCurrencyInput(this); runRentToJeonse();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="r2j-cur-deposit-kr">5,000만 원</div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="r2j-cur-rent">현재 월세</label>
+          </div>
+          <div class="input-box">
+            <input type="text" id="r2j-cur-rent" class="input-field" value="700,000" oninput="handleCurrencyInput(this); runRentToJeonse();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="r2j-cur-rent-kr">70만 원</div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="r2j-target-rent">전환 후 희망 월세</label>
+            <span class="form-tooltip-text">순수 전세 희망 시 0원</span>
+          </div>
+          <div class="input-box">
+            <input type="text" id="r2j-target-rent" class="input-field" value="0" oninput="handleCurrencyInput(this); runRentToJeonse();">
+            <span class="input-unit">원</span>
+          </div>
+          <div class="korean-currency-preview" id="r2j-target-rent-kr">0원 (전세 완납)</div>
+          <div class="quick-btn-group">
+            <button class="quick-btn" onclick="setExactAmount('r2j-target-rent', 0)">0원(순수 전세)</button>
+            <button class="quick-btn" onclick="setExactAmount('r2j-target-rent', 200000)">20만 원</button>
+            <button class="quick-btn" onclick="setExactAmount('r2j-target-rent', 400000)">40만 원</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="r2j-rate">적용 전월세 전환율</label>
+          </div>
+          <div class="input-box">
+            <input type="number" id="r2j-rate" class="input-field" value="5.0" step="0.1" min="1" max="25" oninput="runRentToJeonse();">
+            <span class="input-unit">%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 탭 4: 내 계약 전환율 역산 및 검증 ================= -->
+      <div id="tab-reverse-rate" class="tab-content-panel" style="display:none;">
+        <div class="calc-card-header">
+          <div class="calc-card-title">
+            <span>내 계약 전월세 전환율 역산 & 상한선 검증</span>
+          </div>
+          <span class="calc-card-badge">적법성 검증</span>
+        </div>
+
+        <p style="font-size:12.5px;color:var(--text-muted);margin-bottom:16px;">
+          비교 대상인 두 계약 조건(전세금 vs 월세금, 또는 1안 vs 2안)을 입력하면 실제 적용된 연이율(전환율)을 역산하여 법정 상한선(기준금리+2.0%) 초과 여부를 진단합니다.
+        </p>
+
+        <div style="background:var(--bg-slate);padding:14px;border-radius:var(--radius-md);margin-bottom:14px;">
+          <div style="font-weight:700;font-size:13px;color:var(--primary-navy);margin-bottom:8px;">[조건 1] 기준 조건 (예: 순수 전세)</div>
+          <div class="form-group" style="margin-bottom:8px;">
+            <label class="form-label" style="font-size:12px;">보증금 1</label>
+            <div class="input-box">
+              <input type="text" id="rev-dep-1" class="input-field" value="250,000,000" oninput="handleCurrencyInput(this); runReverseRate();">
+              <span class="input-unit">원</span>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" style="font-size:12px;">월세 1</label>
+            <div class="input-box">
+              <input type="text" id="rev-rent-1" class="input-field" value="0" oninput="handleCurrencyInput(this); runReverseRate();">
+              <span class="input-unit">원</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:var(--primary-subtle);padding:14px;border-radius:var(--radius-md);margin-bottom:16px;">
+          <div style="font-weight:700;font-size:13px;color:var(--primary-blue-dark);margin-bottom:8px;">[조건 2] 비교 조건 (예: 반전세 / 월세)</div>
+          <div class="form-group" style="margin-bottom:8px;">
+            <label class="form-label" style="font-size:12px;">보증금 2</label>
+            <div class="input-box">
+              <input type="text" id="rev-dep-2" class="input-field" value="100,000,000" oninput="handleCurrencyInput(this); runReverseRate();">
+              <span class="input-unit">원</span>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" style="font-size:12px;">월세 2</label>
+            <div class="input-box">
+              <input type="text" id="rev-rent-2" class="input-field" value="650,000" oninput="handleCurrencyInput(this); runReverseRate();">
+              <span class="input-unit">원</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ─── 우측: 계산 결과 패널 ─── -->
+    <div class="result-card">
+
+      <!-- 유불리 판정 박스 -->
+      <div id="result-verdict-box" class="result-verdict-box verdict-positive">
+        <span id="verdict-badge" class="verdict-badge">보증금 증액 적극 유리</span>
+        <div id="verdict-headline" class="verdict-headline">보증금을 올리고 월세를 깎는 것이 유리합니다!</div>
+        <div id="verdict-subtext" class="verdict-subtext">
+          월세 절감액이 대출이자 비용보다 커 매월 순절약이 발생합니다.
+        </div>
+      </div>
+
+      <!-- 핵심 수치 3종 요약 -->
+      <div class="stat-summary-grid">
+        <div class="stat-item-box full-col">
+          <div class="stat-label" id="summary-main-label">매월 순 손익 차액 (세입자 기준)</div>
+          <div class="stat-val-main blue" id="summary-monthly-diff">+ 41,667 원 / 월 이득</div>
+        </div>
+        <div class="stat-item-box">
+          <div class="stat-label">연간 환산 누적 손익</div>
+          <div class="stat-val-main emerald" id="summary-annual-diff">+ 500,000 원</div>
+        </div>
+        <div class="stat-item-box">
+          <div class="stat-label">손익분기 금리 (BEP)</div>
+          <div class="stat-val-main" id="summary-bep-rate">연 5.00%</div>
+        </div>
+      </div>
+
+      <!-- 시각적 비교 바 -->
+      <div class="comparison-visual-box" id="visual-box">
+        <div class="visual-header">
+          <span>월별 비용 대비 절감 분석</span>
+          <span id="visual-percent-text" style="color:var(--accent-emerald);">절감 우세</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill-save" id="bar-save" style="width: 60%;"></div>
+          <div class="bar-fill-cost" id="bar-cost" style="width: 40%;"></div>
+        </div>
+        <div class="visual-legend">
+          <div class="legend-item">
+            <span class="legend-dot emerald"></span>
+            <span id="legend-save-label">월세 절감액: 208,333원</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot red"></span>
+            <span id="legend-cost-label">금융비용: 166,667원</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 상세 계산 내역 테이블 -->
+      <table class="detail-table">
+        <tbody>
+          <tr>
+            <th>보증금 변동액</th>
+            <td id="row-deposit-diff">50,000,000 원 증액</td>
+          </tr>
+          <tr>
+            <th>새 계약 예상 월세</th>
+            <td id="row-new-rent">291,667 원 / 월</td>
+          </tr>
+          <tr>
+            <th>월세 변동분</th>
+            <td id="row-rent-diff">- 208,333 원 (절감)</td>
+          </tr>
+          <tr>
+            <th id="row-finance-label">금융 기회비용 (대출이자)</th>
+            <td id="row-finance-val">+ 166,667 원 / 월</td>
+          </tr>
+          <tr id="row-tax-wrapper">
+            <th>월세 세액공제 체감 반영</th>
+            <td id="row-tax-val" style="color:var(--accent-purple);">- 35,417 원 공제</td>
+          </tr>
+          <tr class="highlight-row">
+            <th>최종 실질 체감 차액</th>
+            <td id="row-final-net" style="color:var(--primary-blue);">+ 77,083 원 / 월 이득</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- 하단 액션 버튼 -->
+      <div class="action-btn-group">
+        <button class="action-btn action-btn-primary" onclick="copyResultSummary()">
+          <span>📋 결과 복사하기</span>
+        </button>
+        <button class="action-btn" onclick="shareKakaoOrUrl()">
+          <span>🔗 링크 공유하기</span>
+        </button>
+      </div>
+
+      <!-- 결과 카드 하단 애드센스 슬롯 -->
+      <div style="margin-top:18px;border-top:1px dashed var(--border-color);padding-top:14px;text-align:center;">
+        <div style="font-size:10px;color:var(--text-light);font-weight:700;margin-bottom:8px;">SPONSORED LINKS</div>
+        
+        
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ─── 본문 중간 인피드 광고 배너 ─── -->
+  <div class="in-content-ad-wrapper">
+    <div class="ad-banner-box">
+      
+      
+
+      <div class="ad-banner-placeholder-h">
+        <div class="ad-banner-left">
+          <div class="icon">🔍</div>
+          <div>
+            <div class="ad-banner-title">국토교통부 실거래가 공개시스템 실시간 전월세 시세 조회</div>
+            <div class="ad-banner-subtitle">우리 동네 아파트·오피스텔·빌라 최근 실제 체결된 보증금 및 전환율 확인</div>
+          </div>
+        </div>
+        <a href="https://rt.molit.go.kr" target="_blank" rel="noopener noreferrer" class="ad-banner-btn">국토부 실거래가 보기</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── 2026 주택 유형별 전월세 전환율 통계 조견표 ─── -->
+  <section class="content-section" id="stats-table">
+    <span class="section-badge">한국부동산원 공식 통계 데이터</span>
+    <h2 class="section-title"><span class="auto-year">2026</span> 전국 주택 유형별 전월세 전환율 기준 조견표</h2>
+    <p class="section-desc">
+      한국부동산원이 발표한 주택 유형 및 권역별 평균 전월세 전환율 통계입니다. 본인의 계약 전환율이 지역 평균치보다 높은지 낮은지 객관적인 시장 지표로 비교해 보세요.
+    </p>
+
+    <div class="table-scroll-hint">👉 좌우로 스크롤하여 전체 통계를 확인하세요.</div>
+    <div class="table-responsive">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>구분 및 지역</th>
+            <th>아파트 평균 전환율</th>
+            <th>오피스텔 평균 전환율</th>
+            <th>연립·다세대 (빌라)</th>
+            <th>단독·다가구</th>
+            <th>시장 평가</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>전국 종합</strong></td>
+            <td class="numeric">연 5.0%</td>
+            <td class="numeric">연 5.9%</td>
+            <td class="numeric">연 5.6%</td>
+            <td class="numeric">연 7.4%</td>
+            <td><span style="color:var(--text-muted);font-weight:600;">전국 기준선</span></td>
+          </tr>
+          <tr>
+            <td><strong>수도권 (서울·경기·인천)</strong></td>
+            <td class="numeric">연 4.7%</td>
+            <td class="numeric">연 5.6%</td>
+            <td class="numeric">연 5.3%</td>
+            <td class="numeric">연 6.8%</td>
+            <td><span style="color:var(--primary-blue);font-weight:700;">전세 선호 강세</span></td>
+          </tr>
+          <tr>
+            <td><strong>서울 도심·강남권</strong></td>
+            <td class="numeric">연 4.3% ~ 4.5%</td>
+            <td class="numeric">연 5.2%</td>
+            <td class="numeric">연 5.0%</td>
+            <td class="numeric">연 6.2%</td>
+            <td><span style="color:var(--accent-emerald);font-weight:700;">낮은 전환율(전세 유리)</span></td>
+          </tr>
+          <tr>
+            <td><strong>서울 비강남권 (강북·노도강)</strong></td>
+            <td class="numeric">연 4.6% ~ 4.8%</td>
+            <td class="numeric">연 5.5%</td>
+            <td class="numeric">연 5.3%</td>
+            <td class="numeric">연 6.6%</td>
+            <td><span style="color:var(--primary-blue);font-weight:700;">안정권</span></td>
+          </tr>
+          <tr>
+            <td><strong>경기 주요 신도시 (분당·판교·동탄)</strong></td>
+            <td class="numeric">연 4.6%</td>
+            <td class="numeric">연 5.5%</td>
+            <td class="numeric">연 5.4%</td>
+            <td class="numeric">연 6.7%</td>
+            <td><span style="color:var(--primary-blue);font-weight:700;">평균 수준</span></td>
+          </tr>
+          <tr>
+            <td><strong>지방 5대 광역시</strong></td>
+            <td class="numeric">연 5.4%</td>
+            <td class="numeric">연 6.4%</td>
+            <td class="numeric">연 6.2%</td>
+            <td class="numeric">연 7.9%</td>
+            <td><span style="color:var(--accent-amber);font-weight:700;">월세화 가속</span></td>
+          </tr>
+          <tr>
+            <td><strong>지방 도지역</strong></td>
+            <td class="numeric">연 6.1%</td>
+            <td class="numeric">연 7.2%</td>
+            <td class="numeric">연 6.9%</td>
+            <td class="numeric">연 8.5%</td>
+            <td><span style="color:var(--accent-red);font-weight:700;">높은 전환율(보증금 증액 유리)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ─── 법률 및 금융 가이드 섹션 (애드센스 규정 충족) ─── -->
+  <section class="content-section" id="guide-section">
+    <span class="section-badge">주택임대차 실무 가이드</span>
+    <h2 class="section-title">전월세 전환율의 법적 원리와 현명한 보증금 협상 전략</h2>
+    <p class="section-desc">
+      주택임대차보호법의 법률 규정부터 금리 변동에 따른 세입자와 집주인의 손익 구조, 그리고 계약 갱신 시 체크해야 할 실무 핵심을 정리했습니다.
+    </p>
+
+    <div class="guide-card-grid">
+      <div class="guide-card">
+        <div class="guide-card-header">
+          <div class="guide-card-icon">📜</div>
+          <div class="guide-card-title">주택임대차보호법 제7조의2 법정 상한</div>
+        </div>
+        <div class="guide-card-body">
+          임대차 계약 기간 중 또는 계약갱신요구권 행사 시 보증금을 월세로 전환할 때 임대인이 임의로 높은 월세를 요구할 수 없도록 법률로 상한선을 규정하고 있습니다.
+          기준금리에 연 2.0%를 더한 비율과 연 10% 중 더 낮은 값이 적용되며, 이를 초과한 약정은 무효로서 임차인은 초과 지급한 월세의 반환을 청구할 권리가 있습니다.
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card-header">
+          <div class="guide-card-icon">💡</div>
+          <div class="guide-card-title">유불리 판단의 황금률 (손익분기점 BEP)</div>
+        </div>
+        <div class="guide-card-body">
+          <strong>전월세 전환율 > 자금조달 금리(대출/예금):</strong> 집주인이 월세를 많이 깎아주거나 많이 올려 받는 상태이므로 세입자는 <strong>보증금을 늘리고 월세를 깎는 것이 유리</strong>합니다.<br>
+          <strong>전월세 전환율 < 자금조달 금리:</strong> 은행 대출이자가 월세보다 비싸므로 세입자는 <strong>보증금을 줄이고 월세를 내는 것이 유리</strong>합니다.
+        </div>
+      </div>
+
+      <div class="guide-card" id="insurance-guide">
+        <div class="guide-card-header">
+          <div class="guide-card-icon">🛡️</div>
+          <div class="guide-card-title">보증금 증액 시 깡통전세·보증보험 체크</div>
+        </div>
+        <div class="guide-card-body">
+          수학적으로 보증금을 올리는 것이 월세보다 유리하더라도, 해당 주택의 매매가 대비 전세가율이 70%~80%를 초과하는 경우 보증금 미반환 위험(역전세·깡통전세)이 발생할 수 있습니다.
+          반드시 HUG, HF, SGI의 전세보증금 반환보증보험 가입이 가능한 안전한 물건인지 확인 후 보증금 증액을 결정해야 합니다.
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card-header">
+          <div class="guide-card-icon">💰</div>
+          <div class="guide-card-title">월세 세액공제(연말정산 17%) 혜택</div>
+        </div>
+        <div class="guide-card-body">
+          무주택 세대주로서 총급여 5,500만 원 이하 근로자는 1년 동안 낸 월세(연 1,000만 원 한도)의 17%(최대 170만 원), 총급여 7,000만 원 이하는 15%(최대 150만 원)를 연말정산 시 세액공제로 돌려받습니다.
+          이로 인해 실질 월세 부담이 줄어들므로 순수 이자비용과 비교 시 공제 혜택을 함께 감안해야 합니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 자주 묻는 질문 (FAQ) 아코디언 섹션 ─── -->
+  <section class="content-section" id="faq-section">
+    <span class="section-badge">자주 묻는 질문 FAQ</span>
+    <h2 class="section-title">전월세 전환율 관련 궁금증 완벽 해설</h2>
+    <p class="section-desc">
+      임대차 계약 및 보증금 증감 과정에서 세입자와 임대인이 가장 많이 질의하는 8가지 핵심 사항입니다.
+    </p>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q1. 전월세 전환율의 기본 공식은 무엇인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          전월세 전환율은 [연간 월세액(월세 × 12개월) ÷ 보증금 차액(전세보증금 - 월세보증금)] × 100(%)으로 계산합니다. 예를 들어 전세 2억 원 주택을 보증금 1억 원에 월세 41만 6,667원으로 바꾼다면, 보증금 차액 1억 원에 대한 연간 월세가 500만 원이므로 전월세 전환율은 정확히 연 5.0%가 됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q2. <span class="auto-year">2026</span>년 현재 법정 전월세 전환율 상한선은 몇 %인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          주택임대차보호법 제7조의2 및 동법 시행령 제9조에 따라 전월세 전환율은 ① 연 10%와 ② 한국은행 공시 기준금리 + 대통령령으로 정하는 이율(연 2.0%) 중 더 낮은 비율을 초과할 수 없습니다. 현재 한국은행 기준금리가 연 3.0%라면, 법정 상한선은 연 5.0%(3.0% + 2.0%)가 적용됩니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q3. 보증금을 올리고 월세를 깎는 것과 월세를 유지하는 것 중 무엇이 유리한가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          임차인의 자금 조달 비용(전세대출 금리 또는 예금 포기이자)과 전월세 전환율을 비교해야 합니다. 집주인이 적용하는 전환율(예: 5.0%)이 본인의 전세대출 금리(예: 4.0%)보다 높다면, 대출이자를 내더라도 월세 절감액이 더 크므로 보증금을 증액하고 월세를 낮추는 것이 유리합니다. 반대로 대출금리가 전환율보다 높다면 월세를 유지하는 것이 유리합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q4. 예금을 깰 때와 전세대출을 받을 때 계산 결과가 달라지는 이유는 무엇인가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          보유 예금을 사용할 때는 은행에서 받을 수 있었던 정기예금 이자소득(이자소득세 15.4%를 차감한 세후 수령액)이 기회비용이 됩니다. 반면 전세대출을 받는 경우에는 세전 대출금리 그대로 매달 은행에 납부하는 이자비용이 발생하므로, 본인의 자금 조달 형태에 맞춰 금리를 입력해야 정확한 유불리 판정이 가능합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q5. 월세 세액공제는 유불리 비교에 어떤 영향을 주나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          무주택 세대주로서 총급여 5,500만 원 이하(종합소득 4,500만 원 이하) 근로자는 월세 지급액(연 1,000만 원 한도)의 17%, 총급여 7,000만 원 이하는 15%를 세액공제받습니다. 월세 세액공제를 받으면 실제 부담하는 체감 월세가 줄어들기 때문에, 보증금을 올려 월세를 깎을 때 절약되는 월세의 실질 가치도 달라집니다. 본 계산기는 세액공제 옵션을 켜서 실부담액 기준으로 유불리를 정밀 비교할 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q6. 신규 계약 때도 법정 전월세 전환율 상한선이 반드시 지켜져야 하나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          주택임대차보호법상의 법정 상한 규정은 기존 계약의 존속 중이거나 계약갱신요구권을 행사하여 갱신할 때 보증금을 월세로 전환하는 경우에 법적 강제력이 적용됩니다. 신규 임대차 계약 체결 시에는 시장 자율로 전환율이 결정되지만, 실제 현장에서는 법정 상한선과 지역별 평균 전환율이 협상의 가장 중요한 벤치마크 지표로 작용합니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q7. 집주인이 법정 상한을 초과하여 월세를 받은 경우 돌려받을 수 있나요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          네, 돌려받을 수 있습니다. 주택임대차보호법 제7조의2는 강행규정이므로 법정 전환율 상한을 초과한 약정은 법적으로 무효입니다. 동법 제10조의2(초과 차임 등의 반환청구)에 따라 임차인은 법정 한도를 초과하여 이미 지급한 월세에 대해 부당이득반환청구를 통해 전액 돌려받을 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q8. 상가 임대차의 전월세 전환율은 주택과 어떻게 다른가요?</span>
+          <span class="faq-icon">▼</span>
+        </button>
+        <div class="faq-answer">
+          상가건물임대차보호법 제12조에 따른 상가 전월세 전환율 상한선은 ① 연 12%와 ② 한국은행 기준금리의 4.5배 중 더 낮은 비율이 적용됩니다. 기준금리가 3.0%라면 상가는 3.0% × 4.5 = 13.5%와 12% 중 낮은 값인 연 12.0%가 상한선이 됩니다. 주택(기준금리 + 2.0%)에 비해 상가의 전환율 한도가 훨씬 높게 설정되어 있습니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ─── 사이트 하단 푸터 ─── -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h4>대한민국 전월세 전환율 종합 계산 포털</h4>
+        <p>
+          주택임대차보호법 제7조의2 및 동법 시행령 제9조에 근거한 법정 전환율 산정, 보증금 증감에 따른 세입자·임대인 금융 손익 정밀 비교, 국토교통부 및 한국부동산원 공식 시세 데이터를 제공합니다.
+        </p>
+      </div>
+      <div class="footer-links">
+        <button class="footer-link-btn" onclick="openPolicyModal('modal-terms')">이용약관</button>
+        <button class="footer-link-btn" onclick="openPolicyModal('modal-privacy')">개인정보처리방침</button>
+        <button class="footer-link-btn" onclick="openPolicyModal('modal-disclaimer')">법적 면책공고</button>
+        <button class="footer-link-btn" onclick="openPolicyModal('modal-about')">서비스 소개</button>
+      </div>
+    </div>
+
+    <div class="footer-legal-notice">
+      [면책 고지] 본 계산기의 시뮬레이션 결과는 사용자가 입력한 조건과 주택임대차보호법 시행령 및 일반적인 금융 여건을 바탕으로 산출된 모의 계산 결과이며, 개별 금융기관의 대출 우대금리 조건, 중도상환수수료, 개인 소득별 세액공제 한도 및 실제 임대차 계약 세부 특약에 따라 실제 금액과 차이가 발생할 수 있습니다. 중요한 법률 및 금융 계약 체결 시에는 변호사, 공인중개사, 세무사 또는 취급 금융기관 전문가와 상담하시기 바랍니다.
+    </div>
+
+    <div class="footer-copyright">
+      &copy; <span class="auto-year">2026</span> 대한민국 전월세 전환율 계산기 포털. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- ─── 토스트 알림 ─── -->
+<div id="toast-notice" class="toast-notice">
+  <span id="toast-text">복사되었습니다.</span>
+</div>
+
+<!-- ─── 정책 모달: 이용약관 ─── -->
+<div id="modal-terms" class="policy-modal-overlay">
+  <div class="policy-modal-card">
+    <div class="policy-modal-header">
+      <h3>서비스 이용약관</h3>
+      <button class="policy-modal-close" onclick="closePolicyModal('modal-terms')">✕</button>
+    </div>
+    <div class="policy-modal-body">
+      <h4>제1조 (목적)</h4>
+      <p>본 약관은 본 사이트가 제공하는 전월세 전환율 및 보증금 유불리 계산 서비스(이하 "서비스")의 이용조건 및 절차에 관한 제반 사항을 규정함을 목적으로 합니다.</p>
+      <h4>제2조 (서비스의 내용)</h4>
+      <p>본 사이트는 주택임대차보호법상 법정 전월세 전환율 상한선 산정, 보증금 증감에 따른 월세 변동액 계산, 대출이자 및 예금 기회비용 비교 등의 시뮬레이션 도구를 무료로 제공합니다.</p>
+      <h4>제3조 (면책 조항)</h4>
+      <p>본 서비스의 계산 결과는 참고용 자료이며, 사이트 운영자는 본 결과의 활용으로 인해 발생하는 직접적, 간접적 손해에 대해 어떠한 법적 책임도 부담하지 않습니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 정책 모달: 개인정보처리방침 ─── -->
+<div id="modal-privacy" class="policy-modal-overlay">
+  <div class="policy-modal-card">
+    <div class="policy-modal-header">
+      <h3>개인정보처리방침</h3>
+      <button class="policy-modal-close" onclick="closePolicyModal('modal-privacy')">✕</button>
+    </div>
+    <div class="policy-modal-body">
+      <h4>1. 개인정보 수집 항목 및 방법</h4>
+      <p>본 사이트는 사용자의 회원가입 절차 없이 100% 무로그인으로 운영되며, 계산기에 입력되는 보증금, 월세, 금리 등 모든 금융 수치는 사용자의 웹 브라우저 메모리상에서만 연산 처리되고 서버에 일체 수집되거나 저장되지 않습니다.</p>
+      <h4>2. 제3자 광고 사업자(Google AdSense) 안내</h4>
+      <p>본 사이트는 서비스의 무료 운영을 위해 Google Inc.의 애드센스 광고를 송출합니다. Google은 사용자의 웹사이트 방문 기록 등을 바탕으로 맞춤형 광고를 제공하기 위해 쿠키(Cookie)를 사용할 수 있습니다. 사용자는 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 정책 모달: 면책공고 ─── -->
+<div id="modal-disclaimer" class="policy-modal-overlay">
+  <div class="policy-modal-card">
+    <div class="policy-modal-header">
+      <h3>법적 면책공고</h3>
+      <button class="policy-modal-close" onclick="closePolicyModal('modal-disclaimer')">✕</button>
+    </div>
+    <div class="policy-modal-body">
+      <h4>법적 효력의 제한</h4>
+      <p>본 계산기는 관계 법령(주택임대차보호법 및 소득세법)을 준용하여 제작되었으나, 실제 임대차 분쟁 조정이나 법원 판결, 은행 여신 심사 결과와 상이할 수 있습니다. 특히 임대차 계약 갱신 여부, 묵시적 갱신, 세입자 귀책 사유 등 다양한 변수에 따라 법적 판단이 달라질 수 있으므로 본 계산기 결과만을 근거로 법적 소송이나 금융 계약을 확정하지 마십시오.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 정책 모달: 사이트 소개 ─── -->
+<div id="modal-about" class="policy-modal-overlay">
+  <div class="policy-modal-card">
+    <div class="policy-modal-header">
+      <h3>서비스 소개</h3>
+      <button class="policy-modal-close" onclick="closePolicyModal('modal-about')">✕</button>
+    </div>
+    <div class="policy-modal-body">
+      <h4>국민 주거 안정을 위한 투명한 부동산 금융 플랫폼</h4>
+      <p>전세사기, 역전세, 급격한 월세화 등 불안정한 임대차 시장 환경 속에서 임차인과 임대인 모두가 합리적인 금융 판단을 내릴 수 있도록 돕기 위해 개발된 공익적 금융 시뮬레이션 포털입니다. 최신 기준금리와 세법 개정안을 지속적으로 업데이트하여 신뢰할 수 있는 정보를 제공합니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 핵심 자바스크립트 엔진 ─── -->
+<script>
+/* ─── 시간에 따른 연도 자동 갱신 모듈 ─── */
+const CURRENT_YEAR = new Date().getFullYear();
+const NEXT_YEAR = CURRENT_YEAR + 1;
+
+function applyDynamicYears() {
+  // 1. 모든 .auto-year 및 .auto-year-next 클래스 요소 텍스트 갱신
+  document.querySelectorAll('.auto-year').forEach(el => {
+    el.textContent = CURRENT_YEAR;
+  });
+  document.querySelectorAll('.auto-year-next').forEach(el => {
+    el.textContent = NEXT_YEAR;
+  });
+
+  // 2. 브라우저 document.title 갱신
+  if (document.title) {
+    document.title = document.title.replace(/202[0-9]|203[0-9]/g, CURRENT_YEAR);
+  }
+
+  // 3. 메타태그 동적 갱신 (SEO & SNS 공유 최적화)
+  const metaSelectors = [
+    'meta[name="description"]',
+    'meta[name="keywords"]',
+    'meta[property="og:title"]',
+    'meta[property="og:description"]',
+    'meta[name="twitter:title"]',
+    'meta[name="twitter:description"]'
+  ];
+  metaSelectors.forEach(selector => {
+    const el = document.querySelector(selector);
+    if (el) {
+      const content = el.getAttribute('content');
+      if (content) {
+        el.setAttribute('content', content.replace(/202[0-9]|203[0-9]/g, CURRENT_YEAR));
+      }
+    }
+  });
+
+  // 4. JSON-LD 구조화 데이터 동적 갱신
+  document.querySelectorAll('script[type="application/ld+json"]').forEach(scriptEl => {
+    try {
+      scriptEl.textContent = scriptEl.textContent.replace(/202[0-9]|203[0-9]/g, CURRENT_YEAR);
+    } catch (e) {}
+  });
+}
+
+/* ─── 전역 금융 상수 및 상태 변수 ─── */
+const BASE_RATE = 3.00; // 한국은행 기준금리 (연 3.00%)
+const LEGAL_RATE_ADD = 2.00; // 대통령령 가산이율 (연 2.0%)
+const LEGAL_CAP_RATE = Math.min(10.0, BASE_RATE + LEGAL_RATE_ADD); // 법정 상한 (5.0%)
+
+let currentTab = 'tab-compare';
+let currentFundType = 'loan'; // 'loan' or 'deposit'
+
+/* ─── 통화 포맷 및 한글 금액 표기 함수 ─── */
+function formatNumber(num) {
+  if (isNaN(num)) return '0';
+  return Math.round(num).toLocaleString('ko-KR');
+}
+
+function parseCurrency(str) {
+  if (!str) return 0;
+  const cleaned = String(str).replace(/[^\d.-]/g, '');
+  const parsed = parseFloat(cleaned);
+  return isNaN(parsed) ? 0 : parsed;
+}
+
+function toKoreanCurrency(num) {
+  if (num === 0) return '0원';
+  const isNegative = num < 0;
+  let abs = Math.abs(Math.round(num));
+
+  const eok = Math.floor(abs / 100000000);
+  const man = Math.floor((abs % 100000000) / 10000);
+  const won = abs % 10000;
+
+  let result = '';
+  if (eok > 0) result += `${formatNumber(eok)}억 `;
+  if (man > 0) result += `${formatNumber(man)}만 `;
+  if (won > 0 && eok === 0 && man === 0) result += `${formatNumber(won)}`;
+  result = result.trim() + ' 원';
+
+  return isNegative ? `마이너스 ${result}` : result;
+}
+
+function handleCurrencyInput(inputElem) {
+  const cursorPos = inputElem.selectionStart;
+  const rawValue = parseCurrency(inputElem.value);
+  inputElem.value = formatNumber(rawValue);
+
+  const previewId = inputElem.id + '-kr';
+  const previewElem = document.getElementById(previewId);
+  if (previewElem) {
+    previewElem.textContent = toKoreanCurrency(rawValue);
+  }
+}
+
+function setExactAmount(inputId, amount) {
+  const elem = document.getElementById(inputId);
+  if (elem) {
+    elem.value = formatNumber(amount);
+    handleCurrencyInput(elem);
+    triggerActiveCalculation();
+  }
+}
+
+function addAmount(inputId, delta) {
+  const elem = document.getElementById(inputId);
+  if (elem) {
+    const current = parseCurrency(elem.value);
+    const updated = Math.max(0, current + delta);
+    elem.value = formatNumber(updated);
+    handleCurrencyInput(elem);
+    triggerActiveCalculation();
+  }
+}
+
+function adjustNewDepositByDiff(diff) {
+  const curDep = parseCurrency(document.getElementById('cur-deposit').value);
+  const target = Math.max(0, curDep + diff);
+  setExactAmount('new-deposit', target);
+}
+
+function setConversionRate(rate) {
+  document.getElementById('compare-rate').value = rate;
+  runComparison();
+}
+
+function setFinanceRate(rate) {
+  document.getElementById('finance-rate').value = rate;
+  runComparison();
+}
+
+function selectFundOption(type) {
+  currentFundType = type;
+  const loanLabel = document.getElementById('opt-fund-loan-label');
+  const depositLabel = document.getElementById('opt-fund-deposit-label');
+  const rateLabel = document.getElementById('finance-rate-label');
+  const rateInput = document.getElementById('finance-rate');
+
+  if (type === 'loan') {
+    loanLabel.classList.add('selected');
+    depositLabel.classList.remove('selected');
+    document.getElementById('fund-loan').checked = true;
+    rateLabel.textContent = '비교 금리 (전세대출 금리)';
+    if (rateInput.value === '3.5') rateInput.value = '4.0';
+  } else {
+    depositLabel.classList.add('selected');
+    loanLabel.classList.remove('selected');
+    document.getElementById('fund-deposit').checked = true;
+    rateLabel.textContent = '비교 금리 (정기예금 세전 금리)';
+    if (rateInput.value === '4.0') rateInput.value = '3.5';
+  }
+  runComparison();
+}
+
+function toggleAdvancedOptions() {
+  const box = document.getElementById('advanced-box');
+  box.classList.toggle('open');
+}
+
+/* ─── 탭 전환 로직 ─── */
+function switchTab(tabId) {
+  currentTab = tabId;
+  const tabs = document.querySelectorAll('.tab-btn');
+  const panels = document.querySelectorAll('.tab-content-panel');
+
+  tabs.forEach(btn => {
+    btn.classList.remove('active');
+    btn.setAttribute('aria-selected', 'false');
+  });
+  panels.forEach(panel => {
+    panel.style.display = 'none';
+  });
+
+  const activePanel = document.getElementById(tabId);
+  if (activePanel) activePanel.style.display = 'block';
+
+  // 버튼 active 표시
+  if (tabId === 'tab-compare') tabs[0].classList.add('active');
+  else if (tabId === 'tab-jeonse-to-rent') tabs[1].classList.add('active');
+  else if (tabId === 'tab-rent-to-jeonse') tabs[2].classList.add('active');
+  else if (tabId === 'tab-reverse-rate') tabs[3].classList.add('active');
+
+  triggerActiveCalculation();
+}
+
+function triggerActiveCalculation() {
+  if (currentTab === 'tab-compare') runComparison();
+  else if (currentTab === 'tab-jeonse-to-rent') runJeonseToRent();
+  else if (currentTab === 'tab-rent-to-jeonse') runRentToJeonse();
+  else if (currentTab === 'tab-reverse-rate') runReverseRate();
+}
+
+/* ─── [모드 1] 보증금 증감 유불리 정밀 비교 계산 엔진 ─── */
+function runComparison() {
+  const curDeposit = parseCurrency(document.getElementById('cur-deposit').value);
+  const curRent = parseCurrency(document.getElementById('cur-rent').value);
+  const newDeposit = parseCurrency(document.getElementById('new-deposit').value);
+  const convRate = parseFloat(document.getElementById('compare-rate').value) || 5.0;
+  const financeRate = parseFloat(document.getElementById('finance-rate').value) || 4.0;
+  const taxDeductRate = parseFloat(document.getElementById('tax-deduct-select').value) || 0;
+  const perspective = document.getElementById('perspective-select').value;
+
+  // 1. 보증금 차액
+  const depositDiff = newDeposit - curDeposit; // 양수: 증액, 음수: 감액
+  const absDepositDiff = Math.abs(depositDiff);
+
+  // 2. 월세 변동액 계산
+  // 연간 월세 변동액 = absDepositDiff * (convRate / 100)
+  const annualRentDelta = absDepositDiff * (convRate / 100);
+  const monthlyRentDelta = annualRentDelta / 12;
+
+  let newRent = 0;
+  if (depositDiff >= 0) {
+    // 보증금 증액 시: 월세 감액
+    newRent = Math.max(0, curRent - monthlyRentDelta);
+  } else {
+    // 보증금 감액 시: 월세 증액
+    newRent = curRent + monthlyRentDelta;
+  }
+
+  // 3. 금융 비용 또는 금융 수익 계산
+  // Case A: 대출 활용 시 -> 대출이자 = absDepositDiff * (financeRate / 100) / 12
+  // Case B: 예금 활용 시 -> 세후 예금이자 = absDepositDiff * (financeRate / 100 * (1 - 0.154)) / 12
+  let effectiveMonthlyFinance = 0;
+  if (currentFundType === 'loan') {
+    effectiveMonthlyFinance = (absDepositDiff * (financeRate / 100)) / 12;
+  } else {
+    // 이자소득세 15.4% 차감
+    effectiveMonthlyFinance = (absDepositDiff * ((financeRate / 100) * 0.846)) / 12;
+  }
+
+  // 4. 월세 세액공제 반영 (연 1,000만 원 한도 내 공제율 적용)
+  // 월 한도 = 10,000,000 / 12 = 833,333원
+  const monthlyMaxDeductRent = 10000000 / 12;
+  const curRentDeductible = Math.min(curRent, monthlyMaxDeductRent) * (taxDeductRate / 100);
+  const newRentDeductible = Math.min(newRent, monthlyMaxDeductRent) * (taxDeductRate / 100);
+  const taxDeductDiff = newRentDeductible - curRentDeductible; // 새 계약 시 세액공제 변화분
+
+  // 5. 세입자 기준 순 손익 계산
+  // 기존 월 총비용 = curRent - curRentDeductible
+  // 새 계약 월 총비용:
+  // - 보증금 증액 시: newRent - newRentDeductible + effectiveMonthlyFinance (대출이자 발생 또는 예금이자 포기)
+  // - 보증금 감액 시: newRent - newRentDeductible - effectiveMonthlyFinance (대출이자 절감 또는 예금수익 발생)
+  let curTotalMonthlyCost = curRent - curRentDeductible;
+  let newTotalMonthlyCost = 0;
+
+  if (depositDiff >= 0) {
+    newTotalMonthlyCost = (newRent - newRentDeductible) + effectiveMonthlyFinance;
+  } else {
+    newTotalMonthlyCost = (newRent - newRentDeductible) - effectiveMonthlyFinance;
+  }
+
+  // 월 절약액 (기존 비용 - 새 계약 비용) : 양수면 새 계약이 유리!
+  let monthlyNetBenefit = curTotalMonthlyCost - newTotalMonthlyCost;
+
+  // 집주인 관점인 경우 부호 반전
+  if (perspective === 'landlord') {
+    monthlyNetBenefit = -monthlyNetBenefit;
+  }
+
+  const annualNetBenefit = monthlyNetBenefit * 12;
+
+  // 6. 손익분기 금리 (BEP)
+  // 대출 시: BEP = 전환율 (%)
+  // 예금 시: BEP = 전환율 / 0.846 (%)
+  let bepRate = convRate;
+  if (currentFundType === 'deposit') {
+    bepRate = convRate / 0.846;
+  }
+
+  // ─── UI 렌더링 ───
+  // 보증금 변경 배지 갱신
+  const changeBadge = document.getElementById('deposit-change-badge');
+  if (depositDiff > 0) {
+    changeBadge.textContent = `${toKoreanCurrency(depositDiff)} 증액 (+${formatNumber(depositDiff)}원)`;
+    changeBadge.style.color = 'var(--primary-blue)';
+  } else if (depositDiff < 0) {
+    changeBadge.textContent = `${toKoreanCurrency(absDepositDiff)} 감액 (-${formatNumber(absDepositDiff)}원)`;
+    changeBadge.style.color = 'var(--accent-red)';
+  } else {
+    changeBadge.textContent = '보증금 변동 없음 (동일)';
+    changeBadge.style.color = 'var(--text-muted)';
+  }
+
+  // 판정 박스
+  const verdictBox = document.getElementById('result-verdict-box');
+  const verdictBadge = document.getElementById('verdict-badge');
+  const verdictHeadline = document.getElementById('verdict-headline');
+  const verdictSubtext = document.getElementById('verdict-subtext');
+
+  verdictBox.className = 'result-verdict-box';
+
+  if (depositDiff === 0) {
+    verdictBox.classList.add('verdict-neutral');
+    verdictBadge.textContent = '보증금 변동 없음';
+    verdictHeadline.textContent = '기존 조건과 동일합니다';
+    verdictSubtext.textContent = '보증금 증감 금액을 입력하시면 유불리를 실시간 판정합니다.';
+  } else if (monthlyNetBenefit > 500) {
+    // 새 계약이 유리함
+    verdictBox.classList.add('verdict-positive');
+    if (depositDiff > 0) {
+      verdictBadge.textContent = perspective === 'tenant' ? '보증금 증액 적극 유리' : '보증금 증액 수용 불리';
+      verdictHeadline.textContent = perspective === 'tenant' ? '보증금을 올리고 월세를 깎는 것이 유리합니다!' : '임대인에게는 월세 유지가 더 수익적입니다';
+      verdictSubtext.textContent = perspective === 'tenant'
+        ? `전환율(연 ${convRate}%)이 금융비용(연 ${financeRate}%)보다 높아 매월 순절약이 발생합니다.`
+        : `월세로 받는 이익이 보증금 운용수익보다 큽니다.`;
+    } else {
+      verdictBadge.textContent = perspective === 'tenant' ? '보증금 반환(월세 전환) 유리' : '보증금 반환(월세 전환) 수용 유리';
+      verdictHeadline.textContent = perspective === 'tenant' ? '보증금을 낮추고 월세를 더 내는 것이 유리합니다!' : '임대인에게 월세 전환이 수익적입니다';
+      verdictSubtext.textContent = `반환받은 보증금의 기대 수익/이자 절감이 추가 월세 부담보다 큽니다.`;
+    }
+  } else if (monthlyNetBenefit < -500) {
+    // 기존 계약 유지가 유리함
+    verdictBox.classList.add('verdict-negative');
+    if (depositDiff > 0) {
+      verdictBadge.textContent = perspective === 'tenant' ? '기존 월세 유지 추천' : '보증금 증액 수용 유리';
+      verdictHeadline.textContent = perspective === 'tenant' ? '보증금을 올리지 않고 현재 월세를 유지하는 것이 유리합니다!' : '임대인에게 보증금 증액이 유리합니다';
+      verdictSubtext.textContent = perspective === 'tenant'
+        ? `대출이자 또는 예금 기회비용이 월세 절감액보다 커 오히려 손해입니다.`
+        : `보증금을 받아 운용하거나 대출을 상환하는 것이 더 이득입니다.`;
+    } else {
+      verdictBadge.textContent = perspective === 'tenant' ? '기존 보증금 유지 추천' : '월세 전환 보류 추천';
+      verdictHeadline.textContent = perspective === 'tenant' ? '보증금을 낮추지 않는 것이 경제적입니다!' : '임대인에게 보증금 반환이 불리합니다';
+      verdictSubtext.textContent = `늘어나는 월세 부담이 반환받는 보증금 운용수익보다 큽니다.`;
+    }
+  } else {
+    // 거의 같음 (손익분기점)
+    verdictBox.classList.add('verdict-neutral');
+    verdictBadge.textContent = '손익분기점 (차이 미미)';
+    verdictHeadline.textContent = '양쪽 조건의 경제적 비용이 거의 동일합니다';
+    verdictSubtext.textContent = '금리 변동 가능성 및 보증금 반환 안전성(보증보험 등)을 우선 고려하세요.';
+  }
+
+  // 통계 요약 카드 3종
+  const mainLabel = document.getElementById('summary-main-label');
+  const monthlyDiffElem = document.getElementById('summary-monthly-diff');
+  const annualDiffElem = document.getElementById('summary-annual-diff');
+  const bepRateElem = document.getElementById('summary-bep-rate');
+
+  mainLabel.textContent = `매월 실질 순 손익 (${perspective === 'tenant' ? '세입자' : '임대인'} 기준)`;
+  
+  const sign = monthlyNetBenefit >= 0 ? '+' : '-';
+  const benefitText = monthlyNetBenefit >= 0 ? '이득' : '손해';
+  monthlyDiffElem.textContent = `${sign} ${formatNumber(Math.abs(monthlyNetBenefit))} 원 / 월 ${benefitText}`;
+  monthlyDiffElem.className = 'stat-val-main ' + (monthlyNetBenefit >= 0 ? 'blue' : 'red');
+
+  annualDiffElem.textContent = `${sign} ${formatNumber(Math.abs(annualNetBenefit))} 원 / 연간`;
+  annualDiffElem.className = 'stat-val-main ' + (monthlyNetBenefit >= 0 ? 'emerald' : 'red');
+
+  bepRateElem.textContent = `연 ${bepRate.toFixed(2)}%`;
+
+  // 시각적 비교 바 갱신
+  const barSave = document.getElementById('bar-save');
+  const barCost = document.getElementById('bar-cost');
+  const legendSave = document.getElementById('legend-save-label');
+  const legendCost = document.getElementById('legend-cost-label');
+  const visualPercentText = document.getElementById('visual-percent-text');
+
+  const totalCompareVal = monthlyRentDelta + effectiveMonthlyFinance;
+  let saveRatio = totalCompareVal > 0 ? (monthlyRentDelta / totalCompareVal) * 100 : 50;
+  let costRatio = 100 - saveRatio;
+
+  barSave.style.width = `${saveRatio.toFixed(1)}%`;
+  barCost.style.width = `${costRatio.toFixed(1)}%`;
+
+  if (depositDiff >= 0) {
+    legendSave.textContent = `월세 절감액: ${formatNumber(monthlyRentDelta)}원`;
+    legendCost.textContent = `금융비용: ${formatNumber(effectiveMonthlyFinance)}원`;
+    visualPercentText.textContent = monthlyRentDelta >= effectiveMonthlyFinance ? '월세 절감 우세' : '금융비용 초과';
+    visualPercentText.style.color = monthlyRentDelta >= effectiveMonthlyFinance ? 'var(--accent-emerald)' : 'var(--accent-red)';
+  } else {
+    legendSave.textContent = `금융수익(절감): ${formatNumber(effectiveMonthlyFinance)}원`;
+    legendCost.textContent = `월세 증가액: ${formatNumber(monthlyRentDelta)}원`;
+    visualPercentText.textContent = effectiveMonthlyFinance >= monthlyRentDelta ? '금융수익 우세' : '월세부담 초과';
+    visualPercentText.style.color = effectiveMonthlyFinance >= monthlyRentDelta ? 'var(--accent-emerald)' : 'var(--accent-red)';
+  }
+
+  // 상세 테이블 갱신
+  document.getElementById('row-deposit-diff').textContent = `${formatNumber(absDepositDiff)} 원 (${depositDiff >= 0 ? '증액' : '감액'})`;
+  document.getElementById('row-new-rent').textContent = `${formatNumber(newRent)} 원 / 월`;
+  document.getElementById('row-rent-diff').textContent = `${depositDiff >= 0 ? '-' : '+'} ${formatNumber(monthlyRentDelta)} 원 (${depositDiff >= 0 ? '절감' : '증가'})`;
+  
+  document.getElementById('row-finance-label').textContent = currentFundType === 'loan' ? '대출이자 비용' : '예금 기회비용(세후)';
+  document.getElementById('row-finance-val').textContent = `${formatNumber(effectiveMonthlyFinance)} 원 / 월`;
+
+  const taxWrapper = document.getElementById('row-tax-wrapper');
+  if (taxDeductRate > 0) {
+    taxWrapper.style.display = 'table-row';
+    document.getElementById('row-tax-val').textContent = `${taxDeductDiff >= 0 ? '+' : ''}${formatNumber(taxDeductDiff)} 원 / 월 (세액공제)`;
+  } else {
+    taxWrapper.style.display = 'none';
+  }
+
+  document.getElementById('row-final-net').textContent = `${sign} ${formatNumber(Math.abs(monthlyNetBenefit))} 원 / 월 (${benefitText})`;
+}
+
+/* ─── [모드 2] 전세 ➡️ 월세 전환 계산기 ─── */
+function runJeonseToRent() {
+  const jeonseDeposit = parseCurrency(document.getElementById('j2r-deposit').value);
+  const targetDeposit = parseCurrency(document.getElementById('j2r-new-deposit').value);
+  const rate = parseFloat(document.getElementById('j2r-rate').value) || 5.0;
+
+  const diffDeposit = Math.max(0, jeonseDeposit - targetDeposit);
+  const annualRent = diffDeposit * (rate / 100);
+  const monthlyRent = annualRent / 12;
+
+  document.getElementById('j2r-diff-badge').textContent = `${toKoreanCurrency(diffDeposit)} 감액 (-${formatNumber(diffDeposit)}원)`;
+
+  // 우측 결과창 동기화
+  const verdictBox = document.getElementById('result-verdict-box');
+  verdictBox.className = 'result-verdict-box verdict-neutral';
+  document.getElementById('verdict-badge').textContent = '전세 ➡️ 월세 전환 결과';
+  document.getElementById('verdict-headline').textContent = `변경 월세: 월 ${formatNumber(monthlyRent)} 원`;
+  document.getElementById('verdict-subtext').textContent = `전환 보증금 ${toKoreanCurrency(diffDeposit)}에 전환율 연 ${rate}% 적용 시 산출된 적정 월세입니다.`;
+
+  document.getElementById('summary-main-label').textContent = '산출된 적정 월세액';
+  document.getElementById('summary-monthly-diff').textContent = `${formatNumber(monthlyRent)} 원 / 월`;
+  document.getElementById('summary-monthly-diff').className = 'stat-val-main blue';
+
+  document.getElementById('summary-annual-diff').textContent = `${formatNumber(annualRent)} 원 / 연간`;
+  document.getElementById('summary-annual-diff').className = 'stat-val-main emerald';
+
+  document.getElementById('summary-bep-rate').textContent = `적용 전환율 ${rate.toFixed(2)}%`;
+
+  // 상세 테이블 갱신
+  document.getElementById('row-deposit-diff').textContent = `${formatNumber(diffDeposit)} 원 반환(감액)`;
+  document.getElementById('row-new-rent').textContent = `${formatNumber(monthlyRent)} 원 / 월`;
+  document.getElementById('row-rent-diff').textContent = `+ ${formatNumber(monthlyRent)} 원 (월세 발생)`;
+  document.getElementById('row-finance-label').textContent = '법정 상한(5.0%) 초과 여부';
+  document.getElementById('row-finance-val').textContent = rate > LEGAL_CAP_RATE ? `⚠️ 법정 상한(${LEGAL_CAP_RATE}%) 초과!` : `✅ 적법 범위 내`;
+  document.getElementById('row-tax-wrapper').style.display = 'none';
+  document.getElementById('row-final-net').textContent = `월 ${formatNumber(monthlyRent)} 원`;
+}
+
+/* ─── [모드 3] 월세 ➡️ 전세 전환 계산기 ─── */
+function runRentToJeonse() {
+  const curDeposit = parseCurrency(document.getElementById('r2j-cur-deposit').value);
+  const curRent = parseCurrency(document.getElementById('r2j-cur-rent').value);
+  const targetRent = parseCurrency(document.getElementById('r2j-target-rent').value);
+  const rate = parseFloat(document.getElementById('r2j-rate').value) || 5.0;
+
+  const rentReduction = Math.max(0, curRent - targetRent);
+  // 연간 줄여야 하는 월세 = rentReduction * 12
+  // 필요한 추가 보증금 = (rentReduction * 12) / (rate / 100)
+  const additionalDeposit = (rentReduction * 12) / (rate / 100);
+  const finalTotalJeonse = curDeposit + additionalDeposit;
+
+  // 우측 결과창 동기화
+  const verdictBox = document.getElementById('result-verdict-box');
+  verdictBox.className = 'result-verdict-box verdict-positive';
+  document.getElementById('verdict-badge').textContent = '월세 ➡️ 전세 전환 산출 결과';
+  document.getElementById('verdict-headline').textContent = `필요 추가 보증금: ${toKoreanCurrency(additionalDeposit)}`;
+  document.getElementById('verdict-subtext').textContent = `월세를 ${formatNumber(rentReduction)}원 줄이기 위해 집주인에게 추가로 납부해야 할 보증금입니다.`;
+
+  document.getElementById('summary-main-label').textContent = '총 전환 전세 보증금';
+  document.getElementById('summary-monthly-diff').textContent = `${formatNumber(finalTotalJeonse)} 원`;
+  document.getElementById('summary-monthly-diff').className = 'stat-val-main blue';
+
+  document.getElementById('summary-annual-diff').textContent = `- ${formatNumber(rentReduction * 12)} 원 절약/년`;
+  document.getElementById('summary-annual-diff').className = 'stat-val-main emerald';
+
+  document.getElementById('summary-bep-rate').textContent = `적용 전환율 ${rate.toFixed(2)}%`;
+
+  document.getElementById('row-deposit-diff').textContent = `${formatNumber(additionalDeposit)} 원 추가 납부`;
+  document.getElementById('row-new-rent').textContent = `${formatNumber(targetRent)} 원 / 월`;
+  document.getElementById('row-rent-diff').textContent = `- ${formatNumber(rentReduction)} 원 (월세 감액)`;
+  document.getElementById('row-finance-label').textContent = '총 전세 보증금 환산액';
+  document.getElementById('row-finance-val').textContent = `${formatNumber(finalTotalJeonse)} 원`;
+  document.getElementById('row-tax-wrapper').style.display = 'none';
+  document.getElementById('row-final-net').textContent = `추가 필요액 ${toKoreanCurrency(additionalDeposit)}`;
+}
+
+/* ─── [모드 4] 내 계약 전환율 역산 및 검증 ─── */
+function runReverseRate() {
+  const dep1 = parseCurrency(document.getElementById('rev-dep-1').value);
+  const rent1 = parseCurrency(document.getElementById('rev-rent-1').value);
+  const dep2 = parseCurrency(document.getElementById('rev-dep-2').value);
+  const rent2 = parseCurrency(document.getElementById('rev-rent-2').value);
+
+  const depDiff = Math.abs(dep1 - dep2);
+  const rentDiff = Math.abs(rent1 - rent2);
+
+  if (depDiff === 0) {
+    alert('두 조건의 보증금이 동일하면 전환율을 계산할 수 없습니다.');
+    return;
+  }
+
+  // 전환율(%) = [ (월세차액 * 12) / 보증금차액 ] * 100
+  const calculatedRate = ((rentDiff * 12) / depDiff) * 100;
+  const isIllegal = calculatedRate > LEGAL_CAP_RATE;
+
+  const verdictBox = document.getElementById('result-verdict-box');
+  verdictBox.className = 'result-verdict-box ' + (isIllegal ? 'verdict-negative' : 'verdict-positive');
+
+  document.getElementById('verdict-badge').textContent = isIllegal ? '법정 상한선 초과 계약' : '적법한 전월세전환율';
+  document.getElementById('verdict-headline').textContent = `적용 전환율: 연 ${calculatedRate.toFixed(2)}%`;
+  document.getElementById('verdict-subtext').textContent = isIllegal
+    ? `법정 상한선(연 ${LEGAL_CAP_RATE.toFixed(2)}%)보다 ${(calculatedRate - LEGAL_CAP_RATE).toFixed(2)}%p 높습니다. 초과분은 무효이며 부당이득 반환청구 대상입니다.`
+    : `주택임대차보호법 법정 상한선(연 ${LEGAL_CAP_RATE.toFixed(2)}%) 이내의 정상적인 임대차 계약 조건입니다.`;
+
+  document.getElementById('summary-main-label').textContent = '계약에 적용된 전월세 전환율';
+  document.getElementById('summary-monthly-diff').textContent = `연 ${calculatedRate.toFixed(2)} %`;
+  document.getElementById('summary-monthly-diff').className = 'stat-val-main ' + (isIllegal ? 'red' : 'emerald');
+
+  document.getElementById('summary-annual-diff').textContent = isIllegal ? `+${(calculatedRate - LEGAL_CAP_RATE).toFixed(2)}%p 초과` : `안전 범위`;
+  document.getElementById('summary-annual-diff').className = 'stat-val-main ' + (isIllegal ? 'red' : 'emerald');
+
+  document.getElementById('summary-bep-rate').textContent = `법정 상한 ${LEGAL_CAP_RATE.toFixed(2)}%`;
+
+  document.getElementById('row-deposit-diff').textContent = `${formatNumber(depDiff)} 원 차이`;
+  document.getElementById('row-new-rent').textContent = `월세 차액: ${formatNumber(rentDiff)} 원`;
+  document.getElementById('row-rent-diff').textContent = `연간 월세 총액: ${formatNumber(rentDiff * 12)} 원`;
+  document.getElementById('row-finance-label').textContent = '법정 상한 위반 여부';
+  document.getElementById('row-finance-val').textContent = isIllegal ? '위반 (초과 무효)' : '적법 (정상)';
+  document.getElementById('row-tax-wrapper').style.display = 'none';
+  document.getElementById('row-final-net').textContent = `연 ${calculatedRate.toFixed(2)}%`;
+}
+
+/* ─── 결과 복사하기 ─── */
+function copyResultSummary() {
+  const headline = document.getElementById('verdict-headline').textContent;
+  const subtext = document.getElementById('verdict-subtext').textContent;
+  const monthly = document.getElementById('summary-monthly-diff').textContent;
+  const annual = document.getElementById('summary-annual-diff').textContent;
+  const bep = document.getElementById('summary-bep-rate').textContent;
+
+  const text = `[${CURRENT_YEAR} 전월세 전환율 및 보증금 유불리 계산 결과]
+■ 최종 진단: ${headline}
+■ 상세 해설: ${subtext}
+■ 매월 손익 차액: ${monthly}
+■ 연간 누적 손익: ${annual}
+■ 손익분기 금리(BEP): ${bep}
+----------------------------------------
+* 기준: 주택임대차보호법 제7조의2 법정 상한(연 5.0%)
+* 출처: ${CURRENT_YEAR} 전월세 전환율 정밀 계산기 (rent-conversion-calculator.html)`;
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(() => {
+      showToast('계산 결과가 클립보드에 복사되었습니다.');
+    }).catch(() => {
+      fallbackCopyText(text);
+    });
+  } else {
+    fallbackCopyText(text);
+  }
+}
+
+function fallbackCopyText(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.top = '-9999px';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  try {
+    document.execCommand('copy');
+    showToast('계산 결과가 클립보드에 복사되었습니다.');
+  } catch (err) {
+    alert('복사에 실패했습니다.');
+  }
+  document.body.removeChild(ta);
+}
+
+function shareKakaoOrUrl() {
+  if (navigator.share) {
+    navigator.share({
+      title: `${CURRENT_YEAR} 전월세 전환율 & 보증금 유불리 계산기`,
+      text: '보증금을 올리고 월세를 깎는 게 이득일까? 법정 전환율과 대출이자·세액공제 정밀 비교',
+      url: window.location.href
+    }).catch(() => {});
+  } else {
+    copyResultSummary();
+  }
+}
+
+/* ─── 토스트 알림 ─── */
+let toastTimeout = null;
+function showToast(msg) {
+  const toast = document.getElementById('toast-notice');
+  const text = document.getElementById('toast-text');
+  if (!toast || !text) return;
+  text.textContent = msg;
+  toast.classList.add('show');
+  if (toastTimeout) clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(() => {
+    toast.classList.remove('show');
+  }, 2500);
+}
+
+/* ─── 접속 시 환영 모달 광고 ─── */
+function checkWelcomeModal() {
+  const hideDate = localStorage.getItem('rent_calc_hide_welcome_modal');
+  const today = new Date().toISOString().slice(0, 10);
+  if (hideDate === today) return;
+
+  setTimeout(() => {
+    const modal = document.getElementById('welcome-modal');
+    if (modal) modal.classList.add('open');
+  }, 500);
+}
+
+function closeWelcomeModal() {
+  const modal = document.getElementById('welcome-modal');
+  if (modal) modal.classList.remove('open');
+
+  const chk = document.getElementById('chk-hide-today');
+  if (chk && chk.checked) {
+    const today = new Date().toISOString().slice(0, 10);
+    localStorage.setItem('rent_calc_hide_welcome_modal', today);
+  }
+}
+
+/* ─── 정책 모달 열기/닫기 ─── */
+function openPolicyModal(id) {
+  const m = document.getElementById(id);
+  if (m) m.classList.add('open');
+}
+
+function closePolicyModal(id) {
+  const m = document.getElementById(id);
+  if (m) m.classList.remove('open');
+}
+
+/* ─── FAQ 아코디언 토글 ─── */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  item.classList.toggle('open');
+}
+
+// 모달 바깥 배경 클릭 시 닫기
+window.addEventListener('click', (e) => {
+  if (e.target.classList.contains('policy-modal-overlay')) {
+    e.target.classList.remove('open');
+  }
+  if (e.target.classList.contains('welcome-ad-overlay')) {
+    closeWelcomeModal();
+  }
+});
+
+/* ─── 페이지 초기화 ─── */
+document.addEventListener('DOMContentLoaded', () => {
+  // 0. 시간에 따른 연도 자동 갱신
+  applyDynamicYears();
+
+  // 1. 초기 통화 미리보기 초기화
+  handleCurrencyInput(document.getElementById('cur-deposit'));
+  handleCurrencyInput(document.getElementById('cur-rent'));
+  handleCurrencyInput(document.getElementById('new-deposit'));
+  handleCurrencyInput(document.getElementById('j2r-deposit'));
+  handleCurrencyInput(document.getElementById('j2r-new-deposit'));
+  handleCurrencyInput(document.getElementById('r2j-cur-deposit'));
+  handleCurrencyInput(document.getElementById('r2j-cur-rent'));
+  handleCurrencyInput(document.getElementById('r2j-target-rent'));
+  handleCurrencyInput(document.getElementById('rev-dep-1'));
+  handleCurrencyInput(document.getElementById('rev-rent-1'));
+  handleCurrencyInput(document.getElementById('rev-dep-2'));
+  handleCurrencyInput(document.getElementById('rev-rent-2'));
+
+  // 2. 초기 계산 수행
+  runComparison();
+
+  // 3. 접속 모달 체크
+  /* disabled for clean UX: checkWelcomeModal(); */
+
+  // 4. 애드센스 광고 초기화 호출
+  try {
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  } catch (e) {}
+});
+</script>
+
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

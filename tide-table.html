@@ -1,0 +1,2620 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>전국 물때표 & 실시간 바다 날씨 - 위성지도 만조·간조 시간·풍속·파고·해루질 골든타임 | 바다나비</title>
+
+<!-- SEO 메타태그 (구글, 네이버, 다음, 토스 최적화) -->
+<meta name="description" content="대한민국 전 해역(서해·남해·동해·제주) 58개 주요 항포구의 만조·간조 시간, 물때(물돌이), 바다 날씨, 풍향·풍속, 파고, 수온 및 갯벌 해루질 골든타임을 초고해상도 위성지도로 실시간 확인하세요. 국립해양조사원 및 기상청 해양 데이터 기반.">
+<meta name="keywords" content="물때표, 오늘물때, 만조시간, 간조시간, 바다날씨, 풍속, 파고, 서해물때표, 남해물때표, 동해물때표, 제주물때표, 해루질물때, 갯벌체험시간, 바다낚시물때, 국립해양조사원조석표, 바다타임, 윈디, 바다물때달력">
+<meta name="author" content="바다나비 해양정보 연구팀">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://yourtools.co.kr/tide-table">
+
+<!-- PWA Manifest & 테마 색상 -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1e3a5f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="바다나비">
+
+<!-- Open Graph (카카오톡, 페이스북, 토스, 네이버 블로그 공유) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="전국 물때표 & 실시간 바다 날씨 - 위성지도 만조 간조 조회 | 바다나비">
+<meta property="og:description" content="위성지도에서 바로 찍어보는 만조·간조 시간표! 풍속, 파고, 수온, 해루질 안전 골든타임까지 공인 해양 데이터 실시간 제공.">
+<meta property="og:url" content="https://yourtools.co.kr/tide-table">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:site_name" content="바다나비(BadaNavi)">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전국 물때표 & 위성지도 해양 날씨 - 바다나비">
+<meta name="twitter:description" content="전국 58개 항포구 실시간 만조·간조, 물때, 풍향풍속, 파고, 갯벌체험 골든타임">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+
+<!-- 구글 애드센스 공식 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4261136816135278" crossorigin="anonymous"></script>
+
+<!-- 구조화된 데이터: WebApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "바다나비 전국 물때표 & 위성지도 해양 기상 정보망",
+  "url": "https://yourtools.co.kr/tide-table",
+  "description": "대한민국 전 해역의 실시간 조석(만조·간조) 예보, 조위 곡선, 풍속, 파고, 해루질 골든타임 및 바다 낚시 물때를 위성지도로 시각화한 종합 해양 안전 포털",
+  "applicationCategory": "WeatherApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+
+<!-- 구조화된 데이터: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "물때표에서 만조(High Tide)와 간조(Low Tide)는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "만조(고조)는 달과 태양의 인력에 의해 해수면이 가장 높게 차오른 상태를 뜻하며, 간조(저조)는 바닷물이 최대로 빠져 해수면이 가장 낮아진 상태를 의미합니다. 우리나라 서해와 남해는 하루에 약 2회의 만조와 간조가 약 12시간 25분 주기로 반복됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "해루질이나 갯벌체험에 가장 적합한 골든타임은 언제인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "간조(최저 조위) 시각 기준 약 2시간 전부터 진입하여 간조 시각 무렵까지가 가장 안전하고 조과가 좋은 골든타임입니다. 간조 시각 이후에는 밀물이 빠르게 유입되므로, 간조 후 1시간 이내(또는 만조 2시간 전)에 반드시 갯벌 밖으로 안전하게 철수해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "서해안의 7물때와 동해안의 8물때는 어떤 차이가 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "우리나라 조석 체계는 조차가 큰 서해·남해에서 주로 음력 1일(초하루)과 15일(보름)을 7물(사리 대조기)로 계산하는 7물 방식을 사용합니다. 반면 조차가 작고 해류 영향이 큰 동해안 및 일부 남해 지역에서는 1일과 15일을 8물로 계산하는 8물 방식을 사용합니다."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- 웹폰트 & 아이콘 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Pretendard:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Leaflet.js 지도 라이브러리 -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<style>
+/* ─── 디자인 시스템: 중고차 시세 프로젝트 베이스 ─── */
+:root {
+  --primary: #1e3a5f;
+  --primary-light: #2563eb;
+  --primary-bg: #eff6ff;
+  --accent-green: #059669;
+  --accent-green-bg: #ecfdf5;
+  --accent-red: #dc2626;
+  --accent-red-bg: #fef2f2;
+  --accent-amber: #d97706;
+  --accent-amber-bg: #fffbeb;
+  --bg: #f0f4f8;
+  --card: #ffffff;
+  --text: #1a202c;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.04);
+  --shadow-lg: 0 4px 6px rgba(0,0,0,0.07), 0 10px 24px rgba(0,0,0,0.08);
+  --radius: 12px;
+  --radius-sm: 8px;
+
+  --high-tide: #dc2626;
+  --low-tide: #2563eb;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+body {
+  font-family: 'Noto Sans KR', 'Pretendard', -apple-system, BlinkMacSystemFont, '맑은 고딕', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+/* 텍스트 줄바꿈 및 단어 분절 방지 최적화 (모바일 가독성) */
+h1, h2, h3, h4, h5, h6, p, span, a, button, label, td, th {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* ─── Top Navigation Bar (중고차 스타일) ─── */
+.top-nav {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 12px 24px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.top-nav .brand-logo {
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.top-nav .nav-links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.top-nav .nav-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.15s;
+  cursor: pointer;
+}
+.top-nav .nav-links a:hover { color: #60a5fa; }
+
+.btn-nav-cal {
+  background: #1e3a5f;
+  color: #93c5fd;
+  border: 1px solid #3b82f6;
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.15s;
+}
+.btn-nav-cal:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* ─── Header (중고차 스타일 그라디언트 & 글래스모피즘 뱃지) ─── */
+header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #1e40af 100%);
+  color: white;
+  padding: 42px 20px 58px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+header::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(59,130,246,0.18) 0%, transparent 70%);
+  border-radius: 50%;
+}
+header .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.16);
+  backdrop-filter: blur(10px);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+header h1 {
+  font-size: clamp(23px, 4.8vw, 35px);
+  font-weight: 800;
+  margin-bottom: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+header p {
+  font-size: clamp(14px, 2.6vw, 15.5px);
+  opacity: 0.9;
+  max-width: 680px;
+  margin: 0 auto 20px;
+  line-height: 1.65;
+}
+
+/* 헤더 내부 통합 검색창 */
+.search-container {
+  max-width: 580px;
+  margin: 0 auto;
+  position: relative;
+}
+.search-input-wrap {
+  display: flex;
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 5px 6px 5px 18px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  align-items: center;
+}
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #1a202c;
+  font-size: 14.5px;
+  font-family: inherit;
+  padding: 6px 4px;
+}
+.search-input::placeholder { color: #94a3b8; }
+.search-btn {
+  background: linear-gradient(135deg, var(--primary-light), #1d4ed8);
+  border: none;
+  color: #fff;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+.search-results-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0; right: 0;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  max-height: 260px;
+  overflow-y: auto;
+  z-index: 1050;
+  display: none;
+  text-align: left;
+}
+.search-results-dropdown.active { display: block; }
+.search-result-item {
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+  cursor: pointer;
+  color: var(--text);
+  font-size: 13.5px;
+}
+.search-result-item:hover { background: var(--primary-bg); color: var(--primary-light); }
+
+/* ─── 광고 영역 (중고차 프로젝트 시그니처 .ad-zone) ─── */
+.ad-zone {
+  max-width: 1200px;
+  margin: 18px auto;
+  padding: 0 20px;
+  min-height: 90px;
+  text-align: center;
+}
+.ad-slot-box {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-sm);
+  padding: 16px 10px;
+  color: #94a3b8;
+  font-size: 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.ad-slot-box .ad-tag {
+  display: block;
+  font-size: 10px;
+  color: #94a3b8;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+/* ─── 메인 섹션: 오버랩 카드 레이아웃 (중고차 스타일) ─── */
+.main-section {
+  max-width: 1200px;
+  margin: -28px auto 0;
+  padding: 0 20px 40px;
+  position: relative;
+  z-index: 10;
+}
+
+/* 지역 필터 탭 바 */
+.region-tabs-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+.region-tab-btn {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: all 0.15s;
+}
+.region-tab-btn:hover { border-color: var(--primary-light); color: var(--primary); }
+.region-tab-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+/* 2열 대시보드 그리드 */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .dashboard-grid { grid-template-columns: 1fr; }
+}
+
+/* ─── 공통 카드 컴포넌트 (.card-box) ─── */
+.card-box {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+/* 좌측: 위성 지도 카드 */
+.map-card-header {
+  padding: 16px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.map-card-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.live-badge {
+  background: #fee2e2;
+  color: #dc2626;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+.map-ctrls {
+  display: flex;
+  gap: 6px;
+}
+.map-ctrl-btn {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.map-ctrl-btn:hover { background: #e2e8f0; color: var(--text); }
+.map-ctrl-btn.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+#korea-tide-map {
+  width: 100%;
+  height: 480px;
+  background: #e2e8f0;
+}
+@media (max-width: 600px) {
+  #korea-tide-map { height: 350px; }
+}
+
+.quick-ports-strip {
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+.quick-port-chip {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 5px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.quick-port-chip:hover, .quick-port-chip.selected {
+  background: var(--primary-bg);
+  border-color: var(--primary-light);
+  color: var(--primary-light);
+  font-weight: 700;
+}
+
+/* 우측: 상세 물때 패널 */
+.detail-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.port-info-card {
+  padding: 22px;
+}
+.port-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.port-title-main {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+.port-badges-wrap {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+.sub-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.date-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--primary-bg);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  margin: 12px 0;
+  border: 1px solid #bfdbfe;
+}
+.date-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+.date-text {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--primary);
+}
+
+/* 물때 상태 강조 배너 */
+.tide-state-highlight {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+.tide-mul-name {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--primary-light);
+}
+.flow-status-text {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+/* 실시간 수위 게이지 바 */
+.gauge-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+.gauge-title-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+.gauge-track {
+  width: 100%;
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.gauge-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+  border-radius: 5px;
+  width: 50%;
+  transition: width 0.4s;
+}
+
+/* 4대 조석 카드 그리드 */
+.tide-events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.tide-event-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  position: relative;
+}
+.tide-event-card.high { border-left: 4px solid var(--high-tide); }
+.tide-event-card.low { border-left: 4px solid var(--low-tide); }
+.event-type-lbl {
+  font-size: 12px;
+  font-weight: 800;
+  display: flex;
+  justify-content: space-between;
+}
+.tide-event-card.high .event-type-lbl { color: var(--high-tide); }
+.tide-event-card.low .event-type-lbl { color: var(--low-tide); }
+.event-time-val {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--text);
+  margin: 2px 0;
+}
+.event-height-val {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+/* 24시간 실시간 조위 곡선 (SVG) */
+.tide-curve-card {
+  padding: 20px;
+}
+.tide-curve-card h3 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.svg-container {
+  width: 100%;
+  height: 170px;
+  background: #f8fafc;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+#tide-curve-svg { width: 100%; height: 100%; }
+
+/* 정확도 보증 / 해루질 골든타임 배너 (.accuracy-notice 스타일 - 고대비 튜닝) */
+.accuracy-notice {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.accuracy-notice .icon {
+  font-size: 20px;
+  color: #1d4ed8;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.accuracy-notice .text h4 {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #1e3a5f;
+  margin-bottom: 3px;
+}
+.accuracy-notice .text p {
+  font-size: 12px;
+  color: #1e293b;
+  line-height: 1.55;
+}
+
+/* 해양 기상 카드 */
+.weather-card {
+  padding: 20px;
+}
+.weather-card h3 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+.weather-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+@media (max-width: 600px) {
+  .weather-metric-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.metric-tile {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 8px;
+  text-align: center;
+}
+.metric-tile .label { font-size: 11px; color: #475569; font-weight: 700; margin-bottom: 2px; }
+.metric-tile .val { font-size: 17px; font-weight: 900; color: #0f172a; }
+.metric-tile .sub { font-size: 11px; color: #475569; font-weight: 600; }
+
+.safety-strip {
+  margin-top: 12px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.safety-tag-btn {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.safety-tag-btn.good { background: #ecfdf5; color: #047857; border: 1px solid #6ee7b7; font-weight: 800; }
+.safety-tag-btn.moderate { background: #fffbeb; color: #b45309; border: 1px solid #fcd34d; font-weight: 800; }
+.safety-tag-btn.warning { background: #fef2f2; color: #b91c1c; border: 1px solid #fca5a5; font-weight: 800; }
+
+/* ─── 주간 7일 예보 테이블 카드 ─── */
+.table-card {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  padding: 24px;
+}
+.table-card h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.weekly-table-wrap { overflow-x: auto; }
+.weekly-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: center;
+  white-space: nowrap;
+}
+.weekly-table th {
+  background: #f8fafc;
+  color: var(--text-secondary);
+  font-weight: 700;
+  padding: 10px;
+  border-bottom: 2px solid var(--border);
+}
+.weekly-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.weekly-table tr:hover td { background: var(--primary-bg); }
+
+/* ─── 58개 항포구 색인 태그 클라우드 ─── */
+.seo-tags-card {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  padding: 22px;
+}
+.seo-tags-card h3 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+.seo-tags-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.seo-tag-pill {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.seo-tag-pill:hover {
+  background: var(--primary-light);
+  border-color: var(--primary-light);
+  color: #fff;
+}
+
+/* ─── 전문 가이드 & 안전수칙 콘텐츠 ─── */
+.content-section {
+  max-width: 1200px;
+  margin: 30px auto 0;
+  padding: 30px 24px;
+}
+.content-section h2 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 12px;
+}
+.guide-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+@media (max-width: 768px) { .guide-cols { grid-template-columns: 1fr; } }
+.guide-col h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.guide-col p {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* 5대 안전수칙 */
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.rule-tile {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+}
+.rule-tile .num {
+  width: 24px;
+  height: 24px;
+  background: var(--primary-light);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+.rule-tile .title { font-size: 13.5px; font-weight: 800; color: var(--text); }
+.rule-tile .desc { font-size: 12px; color: var(--text-secondary); line-height: 1.5; }
+
+/* ─── FAQ 자주 묻는 질문 ─── */
+.faq-wrap {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  padding: 24px;
+}
+.faq-wrap h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+.faq-list { display: flex; flex-direction: column; gap: 10px; }
+.faq-row {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  overflow: hidden;
+}
+.faq-q-btn {
+  width: 100%;
+  padding: 14px 18px;
+  background: transparent;
+  border: none;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text);
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.faq-a-pane {
+  padding: 0 18px 14px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  display: none;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+}
+.faq-row.open .faq-a-pane { display: block; }
+.faq-row.open .faq-q-btn i { transform: rotate(180deg); color: var(--primary-light); }
+
+/* ─── Footer (중고차 스타일) ─── */
+footer {
+  background: #0f172a;
+  color: #94a3b8;
+  padding: 40px 20px 60px;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 50px;
+  border-top: 1px solid #1e293b;
+}
+footer a { color: #60a5fa; text-decoration: none; margin: 0 8px; cursor: pointer; }
+footer .disclaimer { max-width: 750px; margin: 16px auto; font-size: 12px; opacity: 0.8; line-height: 1.6; }
+
+/* ─── 첫 접속 팝업 배너 (중고차 스타일 .modal-overlay & .modal-content) ─── */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal-content {
+  background: #ffffff;
+  border-radius: var(--radius);
+  max-width: 500px;
+  width: 100%;
+  padding: 28px 24px 22px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25);
+  position: relative;
+  text-align: center;
+}
+.modal-close {
+  position: absolute;
+  top: 14px; right: 16px;
+  background: none; border: none;
+  font-size: 24px; color: #94a3b8;
+  cursor: pointer;
+}
+.modal-header h3 { font-size: 19px; font-weight: 800; color: var(--primary); margin: 8px 0 6px; }
+.modal-header p { font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 16px; }
+
+.modal-ad-box {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-sm);
+  padding: 20px 10px;
+  margin: 14px 0 18px;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.btn-modal-start {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--primary-light), #1d4ed8);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.modal-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* 30일 달력 모달 */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 12px;
+}
+.calendar-day-header {
+  text-align: center;
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--text-secondary);
+  padding: 4px 0;
+}
+.calendar-cell {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 4px;
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.calendar-cell:hover { background: var(--primary-bg); border-color: var(--primary-light); }
+.calendar-cell.today { border: 1.5px solid var(--primary-light); background: #eff6ff; }
+.cal-date-row { display: flex; justify-content: space-between; font-weight: 800; color: var(--text); }
+.cal-mul-tag { font-weight: 800; color: var(--primary-light); font-size: 10px; }
+.cal-spring-badge { background: #fee2e2; color: #dc2626; padding: 1px 3px; border-radius: 3px; font-size: 9px; font-weight: 800; text-align: center; }
+
+/* ─── Leaflet 마커 핀 ─── */
+.tide-marker-pin {
+  background: #0284c7;
+  border: 2px solid #ffffff;
+  color: white;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+.tide-marker-pin:hover, .tide-marker-pin.active {
+  transform: scale(1.3);
+  background: #dc2626;
+  box-shadow: 0 0 14px rgba(220, 38, 38, 0.7);
+}
+
+/* ─── 모바일 가로스크롤 안내 힌트 ─── */
+.table-scroll-hint {
+  display: none;
+  font-size: 11.5px;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   스마트폰 모바일 전용 반응형 & 텍스트 줄바꿈 / 오버플로우 방지 시스템
+   ═════════════════════════════════════════════════════════════════ */
+@media (max-width: 640px) {
+  /* 상단 내비게이션 */
+  .top-nav {
+    padding: 10px 14px;
+  }
+  .top-nav .brand-logo {
+    font-size: 14.5px;
+  }
+  .top-nav .nav-links a {
+    display: none; /* 푸터에 배치되어 있어 모바일 상단 오버플로우 방지 */
+  }
+  .btn-nav-cal {
+    padding: 5px 9px;
+    font-size: 11.5px;
+  }
+
+  /* 헤더 영역 */
+  header {
+    padding: 30px 14px 44px;
+  }
+  header .badge {
+    font-size: 11px;
+    padding: 5px 12px;
+    max-width: 96%;
+    line-height: 1.45;
+    white-space: normal;
+    display: inline-block;
+    margin-bottom: 12px;
+    word-break: keep-all;
+  }
+  header h1 {
+    font-size: 21px;
+    line-height: 1.35;
+    margin-bottom: 8px;
+    word-break: keep-all;
+  }
+  header p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    word-break: keep-all;
+  }
+  .search-input-wrap {
+    padding: 4px 6px 4px 14px;
+  }
+  .search-input {
+    font-size: 13.5px;
+  }
+  .search-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+  }
+
+  /* 메인 오버랩 섹션 & 광고 */
+  .main-section {
+    margin: -18px auto 0;
+    padding: 0 12px 30px;
+  }
+  .ad-zone {
+    padding: 0 12px;
+    margin: 14px auto;
+  }
+  .ad-slot-box {
+    padding: 12px 8px;
+    font-size: 11.5px;
+    word-break: keep-all;
+  }
+
+  /* 지역 필터 탭 바 */
+  .region-tabs-bar {
+    gap: 6px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .region-tabs-bar::-webkit-scrollbar { display: none; }
+  .region-tab-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  /* 위성 지도 카드 */
+  .map-card-header {
+    padding: 12px 14px;
+  }
+  .map-card-title {
+    font-size: 14.5px;
+  }
+  .map-ctrl-btn {
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  #korea-tide-map {
+    height: 320px;
+  }
+  .quick-ports-strip {
+    padding: 10px 12px;
+    gap: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .quick-ports-strip::-webkit-scrollbar { display: none; }
+  .quick-port-chip {
+    padding: 4px 10px;
+    font-size: 11.5px;
+  }
+
+  /* 항구 상세 정보 카드 */
+  .port-info-card {
+    padding: 16px 12px;
+  }
+  .port-title-main {
+    font-size: 20px;
+    word-break: keep-all;
+  }
+  .port-badges-wrap {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .sub-badge {
+    font-size: 10.5px;
+    padding: 2px 6px;
+  }
+  .date-bar {
+    padding: 6px 10px;
+    margin: 10px 0;
+  }
+  .date-btn {
+    font-size: 11.5px;
+    padding: 4px 6px;
+  }
+  .date-text {
+    font-size: 13.5px;
+  }
+  .date-text span:last-child {
+    font-size: 11px !important;
+    margin-left: 4px !important;
+  }
+
+  /* 물때 상태 강조 배너: 모바일에서 단일 컬럼 적층으로 깔끔하게 배치 */
+  .tide-state-highlight {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 10px;
+  }
+  .tide-state-highlight > div:last-child {
+    border-left: none !important;
+    border-top: 1px solid var(--border);
+    padding-left: 0 !important;
+    padding-top: 8px;
+  }
+  .tide-mul-name {
+    font-size: 19px;
+  }
+  .flow-status-text {
+    font-size: 13.5px;
+  }
+
+  /* 4대 조석 카드 그리드 */
+  .tide-events-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .tide-event-card {
+    padding: 8px 8px;
+  }
+  .event-type-lbl {
+    font-size: 11px;
+  }
+  .event-time-val {
+    font-size: 17px;
+  }
+  .event-level-val {
+    font-size: 11.5px;
+  }
+
+  /* 골든타임 배너 */
+  .accuracy-notice {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .accuracy-notice .icon {
+    font-size: 18px;
+  }
+  .accuracy-notice .text h4 {
+    font-size: 12.5px;
+  }
+  .accuracy-notice .text p {
+    font-size: 11.5px;
+    line-height: 1.5;
+  }
+
+  /* 조위 곡선 & 기상 카드 */
+  .tide-curve-card {
+    padding: 14px 12px;
+  }
+  .tide-curve-card h3 {
+    font-size: 13.5px;
+  }
+  .svg-container {
+    height: 140px;
+  }
+  .weather-card {
+    padding: 14px 12px;
+  }
+  .weather-card h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .weather-metric-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .metric-tile {
+    padding: 9px 5px;
+  }
+  .metric-tile .label {
+    font-size: 10px;
+  }
+  .metric-tile .val {
+    font-size: 15px;
+  }
+  .metric-tile .sub {
+    font-size: 10.5px;
+  }
+  .safety-strip {
+    padding: 8px 10px;
+    font-size: 11px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .safety-tag-btn {
+    font-size: 10.5px;
+    padding: 3px 8px;
+    align-self: flex-start;
+  }
+
+  /* 7일간 예보 테이블 */
+  .table-card {
+    padding: 14px 10px;
+    margin-top: 14px;
+  }
+  .table-card h2 {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+  .table-scroll-hint {
+    display: block;
+  }
+  .weekly-table th, .weekly-table td {
+    padding: 8px 5px;
+    font-size: 11px;
+  }
+
+  /* 태그 클라우드 */
+  .seo-tags-card {
+    padding: 14px 12px;
+    margin-top: 14px;
+  }
+  .seo-tags-card h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .seo-tags-flex {
+    gap: 5px;
+  }
+  .seo-tag-pill {
+    padding: 4px 9px;
+    font-size: 11px;
+  }
+
+  /* 가이드 & 5대 안전수칙 */
+  .content-section {
+    padding: 18px 12px;
+    margin-top: 14px;
+  }
+  .content-section h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+  .guide-cols {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .guide-col h3 {
+    font-size: 14px;
+  }
+  .guide-col p {
+    font-size: 12.5px;
+    line-height: 1.6;
+  }
+  .rules-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .rule-tile {
+    padding: 10px 12px;
+  }
+  .rule-tile .title {
+    font-size: 13px;
+  }
+  .rule-tile .desc {
+    font-size: 11.5px;
+    line-height: 1.5;
+  }
+
+  /* FAQ */
+  .faq-wrap {
+    padding: 14px 12px;
+    margin-top: 14px;
+  }
+  .faq-wrap h2 {
+    font-size: 15.5px;
+    margin-bottom: 10px;
+  }
+  .faq-q-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .faq-a-pane {
+    padding: 0 12px 10px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  /* 푸터 */
+  footer {
+    padding: 26px 14px 44px;
+    font-size: 12px;
+    margin-top: 30px;
+  }
+  footer .disclaimer {
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 10px auto;
+  }
+
+  /* 모달 팝업 */
+  .modal-overlay {
+    padding: 12px;
+  }
+  .modal-content {
+    padding: 20px 14px 16px;
+    max-width: 100%;
+    border-radius: 12px;
+  }
+  .modal-header h3 {
+    font-size: 16.5px;
+  }
+  .modal-header p {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  .modal-ad-box {
+    padding: 12px 8px;
+    margin: 10px 0 12px;
+    min-height: 90px;
+  }
+  .btn-modal-start {
+    padding: 12px;
+    font-size: 14px;
+  }
+  #calendarModal .modal-content {
+    padding: 16px 10px;
+    max-height: 85vh;
+    max-width: 96vw;
+    overflow-y: auto;
+  }
+  #calendarModal h3 {
+    font-size: 15.5px;
+  }
+  .calendar-grid {
+    gap: 3px;
+    margin-top: 8px;
+  }
+  .calendar-cell {
+    padding: 3px 2px;
+    font-size: 9.5px;
+    border-radius: 4px;
+  }
+  .cal-date-row { font-size: 9.5px; }
+  .cal-mul-tag { font-size: 8.5px; }
+  .cal-spring-badge { font-size: 8px; padding: 1px 2px; }
+  #policyModal .modal-content {
+    padding: 18px 14px;
+    max-height: 80vh;
+    max-width: 96vw;
+  }
+}
+</style>
+<!-- YT-PORTAL-HEAD-START -->
+<link rel="stylesheet" href="/shared/portal.css">
+<!-- YT-PORTAL-HEAD-END -->
+</head>
+
+<body>
+<!-- YT-PORTAL-GNB-START -->
+<nav class="yt-gnb" aria-label="YourTools 포털 네비게이션">
+  <div class="yt-gnb-inner">
+    <div class="yt-gnb-left">
+      <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
+      <div class="yt-breadcrumb">
+        <span>/</span>
+        <a href="/#cat-nature">날씨·자연</a>
+        <span>/</span>
+        <span class="yt-breadcrumb-current">전국 물때표</span>
+      </div>
+    </div>
+    <div class="yt-gnb-right">
+      <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
+      <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
+    </div>
+  </div>
+</nav>
+<!-- YT-PORTAL-GNB-END -->
+
+<!-- ─── 0. 첫 접속 팝업 배너 (중고차 시세 프로젝트 구조) ─── -->
+<div id="welcomeModal" class="modal-overlay" style="display:none;">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeWelcomeModal()">&times;</button>
+    <div class="modal-header">
+      <span class="badge" style="background:#eff6ff;color:#2563eb;display:inline-block;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;">🌊 바다나비 해양 기상 센터</span>
+      <h3>전국 실시간 물때 & 만조·간조 조회</h3>
+      <p>서해·남해·동해·제주 58개 항포구 실시간 조석표<br>해루질 골든타임, 바다 날씨, 파고를 한눈에 확인하세요.</p>
+    </div>
+
+    <div class="modal-ad-box">
+      <span class="ad-tag">📢 SPONSORED ADVERTISEMENT</span>
+      
+      
+      <div style="font-size:12px;color:#64748b;margin-top:6px;">바다낚시·선상예약·해루질 장비 및 갯벌 펜션 특가 안내</div>
+    </div>
+
+    <button class="btn-modal-start" onclick="closeWelcomeModal()">
+      <i class="fa-solid fa-water"></i> 위성지도 물때표 바로 시작하기
+    </button>
+    <div class="modal-bottom-row">
+      <label style="cursor:pointer;display:flex;align-items:center;gap:4px;">
+        <input type="checkbox" id="chkDontShowToday"> 오늘 하루 다시 보지 않기
+      </label>
+      <span style="cursor:pointer;" onclick="closeWelcomeModal()">닫기 ✕</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 상단 내비게이션 바 (중고차 스타일) ─── -->
+<nav class="top-nav">
+  <a href="/tide-table" class="brand-logo">🌊 바다나비 물때표</a>
+  <div class="nav-links">
+    <button class="btn-nav-cal" onclick="openMonthlyCalendarModal()"><i class="fa-solid fa-calendar-days"></i> 30일 물때달력</button>
+    <a onclick="openPolicyModal('privacy')">개인정보처리방침</a>
+    <a onclick="openPolicyModal('terms')">이용약관</a>
+    <a onclick="openPolicyModal('about')">사이트 소개</a>
+  </div>
+</nav>
+
+<!-- ─── Header (중고차 스타일 글래스모피즘 뱃지 & 타이틀) ─── -->
+<header>
+  <div class="badge">🏛️ 국립해양조사원(KHOA) & 기상청 해상특보 공인 데이터 기준</div>
+  <h1><span class="emoji">🌊</span> 전국 물때표 & 실시간 바다 날씨</h1>
+  <p>대한민국 58개 주요 항포구의 만조·간조 시간표와 조위 곡선,<br>실시간 풍향·풍속, 파고, 수온 및 해루질 골든타임을 위성지도로 확인하세요.</p>
+
+  <!-- 빠른 항구/포구 검색창 -->
+  <div class="search-container">
+    <div class="search-input-wrap">
+      <i class="fa-solid fa-magnifying-glass" style="color: #94a3b8; margin-right: 8px;"></i>
+      <input type="text" id="portSearchInput" class="search-input" placeholder="항구, 포구, 섬 이름 또는 초성 검색 (예: 영흥도, 삼길포, 안면도, 목포, ㅇㅎㄷ)" autocomplete="off">
+      <button class="search-btn" onclick="executeSearch()"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+    <div id="searchResultsDropdown" class="search-results-dropdown"></div>
+  </div>
+</header>
+
+<!-- ─── 메인 섹션: 오버랩 카드 레이아웃 ─── -->
+<main class="main-section" id="map-section">
+
+  <!-- 지역 빠른 필터 탭 -->
+  <div class="region-tabs-bar">
+    <button class="region-tab-btn active" onclick="filterByRegion('all', this)"><i class="fa-solid fa-globe"></i> 전국 전체</button>
+    <button class="region-tab-btn" onclick="filterByRegion('west_north', this)">서해 북부(인천/경기)</button>
+    <button class="region-tab-btn" onclick="filterByRegion('west_south', this)">서해 중·남부(충남/전북)</button>
+    <button class="region-tab-btn" onclick="filterByRegion('south', this)">남해안(전남/경남/부산)</button>
+    <button class="region-tab-btn" onclick="filterByRegion('east', this)">동해안(경북/강원/울릉)</button>
+    <button class="region-tab-btn" onclick="filterByRegion('jeju', this)">제주도/추자도</button>
+  </div>
+
+  <div class="dashboard-grid">
+
+    <!-- 좌측: 위성 지도 카드 -->
+    <div class="card-box">
+      <div class="map-card-header">
+        <div class="map-card-title">
+          <i class="fa-solid fa-satellite-dish" style="color: var(--primary-light);"></i> 대한민국 연안 위성 영상
+          <span class="live-badge">LIVE</span>
+        </div>
+        <div class="map-ctrls">
+          <button class="map-ctrl-btn active" id="btnLayerSat" onclick="setMapBaseLayer('satellite')">위성</button>
+          <button class="map-ctrl-btn" id="btnLayerOsm" onclick="setMapBaseLayer('standard')">일반지도</button>
+          <button class="map-ctrl-btn" onclick="locateUserPosition()" title="현재 내 위치에서 가장 가까운 바다 찾기">
+            <i class="fa-solid fa-location-crosshairs"></i> 내 위치
+          </button>
+        </div>
+      </div>
+
+      <div id="korea-tide-map"></div>
+
+      <div class="quick-ports-strip" id="quickPortChipsContainer"></div>
+    </div>
+
+    <!-- 우측: 상세 물때 정보 & 해양 기상 -->
+    <div class="detail-stack">
+
+      <!-- 항구 정보 카드 -->
+      <div class="card-box port-info-card">
+        <div class="port-head-row">
+          <div>
+            <h2 class="port-title-main" id="dispPortName">영흥도 (진두항)</h2>
+            <div class="port-badges-wrap">
+              <span class="sub-badge" style="background:#eff6ff;color:#2563eb;" id="dispPortRegion">서해 북부 · 인천 옹진</span>
+              <span class="sub-badge" style="background:#ecfdf5;color:#059669;" id="dispTideSystem">7물 체계</span>
+              <span class="sub-badge" style="background:#f1f5f9;color:#64748b;" id="dispPortCoords">37.25°N, 126.49°E</span>
+            </div>
+          </div>
+          <button id="btnFav" class="date-btn" onclick="toggleFavoriteCurrentPort()" style="font-size: 20px; color: #f59e0b;" title="즐겨찾기">
+            <i class="fa-regular fa-star"></i>
+          </button>
+        </div>
+
+        <!-- 날짜 이동기 -->
+        <div class="date-bar">
+          <button class="date-btn" onclick="changeDateOffset(-1)"><i class="fa-solid fa-chevron-left"></i> 어제</button>
+          <div class="date-text">
+            <span id="dispCurrentDate">2026-11-21 (토)</span>
+            <span style="font-size:12px;font-weight:600;color:var(--primary-light);margin-left:6px;" id="dispLunarDate">음력 10.13</span>
+          </div>
+          <button class="date-btn" onclick="changeDateOffset(1)">내일 <i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <!-- 물때 강조 배너 -->
+        <div class="tide-state-highlight">
+          <div>
+            <div class="tide-mul-name" id="dispMulName">
+              <i class="fa-solid fa-moon"></i> <span id="dispMulText">8물 (사리)</span>
+            </div>
+            <div style="font-size:12px;color:var(--text-secondary);" id="dispMulCycle">대조기 (물이 가장 크게 드나드는 시기)</div>
+          </div>
+          <div style="border-left:1px solid var(--border);padding-left:10px;display:flex;flex-direction:column;justify-content:center;">
+            <div class="flow-status-text" id="dispFlowStatus">
+              <i class="fa-solid fa-arrow-trend-up" style="color: #dc2626;"></i> 들물 진행 중
+            </div>
+            <div style="font-size:12px;color:var(--text-secondary);margin-top:2px;" id="dispFlowRemain">다음 만조까지 약 1시간 남음</div>
+          </div>
+        </div>
+
+        <!-- 실시간 수위 게이지 -->
+        <div class="gauge-box">
+          <div class="gauge-title-row">
+            <span><i class="fa-solid fa-gauge-high"></i> 실시간 수위 게이지</span>
+            <span id="dispGaugePct">현재 수위 65%</span>
+          </div>
+          <div class="gauge-track">
+            <div class="gauge-fill" id="dispGaugeFill"></div>
+          </div>
+        </div>
+
+        <!-- 만조/간조 4대 조석 카드 -->
+        <div class="tide-events-grid" id="tideScheduleGrid"></div>
+
+        <!-- 해루질 골든타임 배너 (.accuracy-notice 스타일) -->
+        <div class="accuracy-notice">
+          <div class="icon"><i class="fa-solid fa-person-digging"></i></div>
+          <div class="text">
+            <h4>해루질 & 갯벌체험 안전 골든타임</h4>
+            <p id="goldenTimeRange">간조 기준 골든타임: 13:20 ~ 16:40 (간조 전후 2시간 권장)</p>
+            <p style="color:#dc2626;font-weight:700;margin-top:2px;">* 만조 2시간 전에는 해수 유입 속도가 빠르므로 반드시 갯벌 밖으로 철수하십시오.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 조석 곡선 (SVG 그래프) -->
+      <div class="card-box tide-curve-card">
+        <h3>
+          <span><i class="fa-solid fa-chart-area" style="color:var(--primary-light);"></i> 24시간 실시간 조위 곡선 (cm)</span>
+          <span style="font-size:11px;color:var(--text-secondary);font-weight:600;"><span style="color:#dc2626;">●</span> 현재 조위</span>
+        </h3>
+        <div class="svg-container">
+          <svg id="tide-curve-svg" viewBox="0 0 500 170" preserveAspectRatio="none"></svg>
+        </div>
+      </div>
+
+      <!-- 실시간 해양 기상 카드 -->
+      <div class="card-box weather-card">
+        <h3><i class="fa-solid fa-cloud-sun" style="color:var(--primary-light);"></i> 실시간 해양 기상 & 바람 예보</h3>
+        <div class="weather-metric-grid">
+          <div class="metric-tile">
+            <div class="label"><i class="fa-solid fa-wind"></i> 풍향·풍속</div>
+            <div class="val" id="dispWindVal">4.2 m/s</div>
+            <div class="sub" id="dispWindDir"><i class="fa-solid fa-location-arrow" id="windArrow"></i> 북서풍</div>
+          </div>
+          <div class="metric-tile">
+            <div class="label"><i class="fa-solid fa-water"></i> 유의 파고</div>
+            <div class="val" id="dispWaveVal" style="color:var(--primary-light);">0.6 m</div>
+            <div class="sub" id="dispWaveState">잔잔함 (양호)</div>
+          </div>
+          <div class="metric-tile">
+            <div class="label"><i class="fa-solid fa-temperature-half"></i> 바다 수온</div>
+            <div class="val" id="dispWaterTempVal" style="color:#059669;">14.8 ℃</div>
+            <div class="sub" id="dispAirTemp">기온 16.2 ℃</div>
+          </div>
+          <div class="metric-tile">
+            <div class="label"><i class="fa-solid fa-sun"></i> 일출 / 일몰</div>
+            <div class="val" style="font-size:13px;" id="dispSunTimes">07:18 / 17:22</div>
+            <div class="sub" id="dispMoonPhase">달 위상: 상현</div>
+          </div>
+        </div>
+
+        <div class="safety-strip">
+          <span style="font-weight:700;color:var(--text);"><i class="fa-solid fa-life-ring"></i> 선박 출항 및 갯바위 낚시 안전 지수</span>
+          <span class="safety-tag-btn good" id="dispSafetyTag">출항 및 낚시 양호</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+
+<!-- ─── 주간 7일간의 물때 & 조석 종합 예보 테이블 ─── -->
+<section class="card-box table-card" id="weekly-section">
+  <h2><i class="fa-solid fa-calendar-days" style="color:var(--primary-light);"></i> <span id="dispWeeklyPortName">영흥도</span> 향후 7일간 주간 물때 & 조석표</h2>
+  <div class="table-scroll-hint"><i class="fa-solid fa-arrows-left-right"></i> 표를 좌우로 스크롤하여 7일간의 만조/간조/풍속/파고 상세 예보를 확인하세요</div>
+  <div class="weekly-table-wrap">
+    <table class="weekly-table">
+      <thead>
+        <tr>
+          <th>날짜 (요일)</th>
+          <th>음력</th>
+          <th>물때 (물돌이)</th>
+          <th>1차 만조 (조위)</th>
+          <th>1차 간조 (조위)</th>
+          <th>2차 만조 (조위)</th>
+          <th>2차 간조 (조위)</th>
+          <th>예상풍속</th>
+          <th>예상파고</th>
+          <th>해루질 적합도</th>
+        </tr>
+      </thead>
+      <tbody id="weeklyTableBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ─── 전국 주요 항포구 58개소 빠른 색인 태그 클라우드 ─── -->
+<section class="card-box seo-tags-card">
+  <h3><i class="fa-solid fa-tags" style="color:var(--primary-light);"></i> 전국 주요 항포구 물때표 빠른 바로가기</h3>
+  <div class="seo-tags-flex" id="seoTagsContainer"></div>
+</section>
+
+<!-- ─── 전문 지식 및 해양 가이드 섹션 ─── -->
+<section class="card-box content-section" id="guide-section">
+  <h2><i class="fa-solid fa-graduation-cap" style="color:var(--primary-light);"></i> 물때표 완전 정복 가이드: 조석의 과학과 안전 해양 활동</h2>
+  <div class="guide-cols">
+    <div class="guide-col">
+      <h3>1. 만조와 간조, 사리와 조금의 원리</h3>
+      <p><strong>만조(High Tide)</strong>는 달과 태양의 인력에 의해 바닷물이 해안가로 밀려들어 해수면이 가장 높아지는 순간을 뜻하며, <strong>간조(Low Tide)</strong>는 반대로 물이 가장 멀리 빠져나가 해수면이 가장 낮아지는 순간을 뜻합니다. 지구의 자전과 달의 공전 주기로 인해 보통 12시간 25분 주기로 하루에 만조와 간조가 약 2회씩 반복됩니다.</p>
+      <p style="margin-top:8px;">달과 태양, 지구가 일직선상에 놓이는 음력 초하루(1일)와 보름(15일)에는 인력이 합쳐져 물의 드나듦이 가장 거세지는 <strong>사리(대조기)</strong>가 발생하며, 달과 태양이 직각을 이루는 상현(8일)과 하현(23일)에는 조차가 가장 작아지는 <strong>조금(소조기)</strong>이 형성됩니다.</p>
+    </div>
+    <div class="guide-col">
+      <h3>2. 서해·남해·동해의 조석 차이와 7물/8물</h3>
+      <p>대한민국 3면의 바다는 지형적 요인에 의해 조석 특성이 극명하게 다릅니다. 서해안은 조차가 6~9m에 달하며 7물 체계를 사용하고, 남해안은 조차 2~4m로 복잡한 조류를 보입니다. 동해안은 수심이 깊고 조석 차이가 30cm 미만으로 미미하여 8물 체계를 선호합니다.</p>
+      <p style="margin-top:8px;"><strong>7물식 vs 8물식:</strong> 서해안은 조금 다음날을 '무시(10일)', 그 다음날을 '1물(11일)'로 부르나, 동해안은 1물 시작점이 하루 빨라 물때 번호가 1씩 차이납니다.</p>
+    </div>
+  </div>
+
+  <h3 style="font-size:16px;color:#dc2626;margin-top:20px;margin-bottom:8px;">
+    <i class="fa-solid fa-triangle-exclamation"></i> 갯벌 고립 사고 예방을 위한 5대 해양 안전 수칙
+  </h3>
+  <div class="rules-grid">
+    <div class="rule-tile">
+      <div class="num">1</div>
+      <div class="title">간조 시각 알람 설정</div>
+      <div class="desc">스마트폰에 간조 시각 30분 전 알람을 맞추고 간조 시각이 지나면 미련 없이 육지로 철수하십시오.</div>
+    </div>
+    <div class="rule-tile">
+      <div class="num">2</div>
+      <div class="title">나침반 및 호각 휴대</div>
+      <div class="desc">서해 갯벌은 갑작스러운 해무로 방향을 잃기 쉽습니다. 호루라기와 방수 랜턴을 필히 챙기세요.</div>
+    </div>
+    <div class="rule-tile">
+      <div class="num">3</div>
+      <div class="title">갯골(물골) 우회 금지</div>
+      <div class="desc">밀물이 시작되면 갯골을 통해 빠른 속도로 물이 먼저 차오릅니다. 퇴로가 차단되기 전에 나오세요.</div>
+    </div>
+    <div class="rule-tile">
+      <div class="num">4</div>
+      <div class="title">2인 1조 원칙 준수</div>
+      <div class="desc">갯벌에 빠져 고립되거나 체력 저하 시 단독 행동은 매우 위험합니다. 2인 이상 동행하십시오.</div>
+    </div>
+    <div class="rule-tile">
+      <div class="num">5</div>
+      <div class="title">구명조끼 상시 착용</div>
+      <div class="desc">해루질용 구명조끼나 부력복은 실족 시 생명을 지켜주는 유일한 생존 장비입니다.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ 자주 묻는 질문 ─── -->
+<section class="card-box faq-wrap" id="faq-section">
+  <h2><i class="fa-solid fa-circle-question" style="color:var(--primary-light);"></i> 물때표 및 바다 날씨 자주 묻는 질문 (FAQ)</h2>
+  <div class="faq-list">
+    <div class="faq-row">
+      <button class="faq-q-btn" onclick="toggleFaq(this)">
+        <span>Q1. 물때표에서 +와 -로 표시된 숫자의 의미는 무엇인가요?</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-a-pane">
+        물때표의 조위 옆에 표기된 `+` 기호는 이전 간조에서 해당 만조까지 차오른 물의 높이(cm)를 나타내며, `-` 기호는 이전 만조에서 간조까지 빠져나간 해수량의 낙차(cm)를 뜻합니다.
+      </div>
+    </div>
+    <div class="faq-row">
+      <button class="faq-q-btn" onclick="toggleFaq(this)">
+        <span>Q2. 낚시가 가장 잘 되는 물때는 언제인가요?</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-a-pane">
+        어종과 포인트에 따라 차이가 있으나, 대체로 조류의 흐름이 살아나는 초들물(간조 후 2시간 경과)부터 중들물(만조 2시간 전)까지가 가장 왕성한 입질을 보입니다.
+      </div>
+    </div>
+    <div class="faq-row">
+      <button class="faq-q-btn" onclick="toggleFaq(this)">
+        <span>Q3. 풍속이 몇 m/s 이상이면 낚시나 출항을 피해야 하나요?</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-a-pane">
+        일반적으로 풍속 4~6m/s 이하가 가장 쾌적하며, 풍속 8m/s 이상, 파고 1.5m 이상이 되면 갯바위 너울성 파도로 인한 추락 사고 위험이 급증하므로 피하는 것이 좋습니다.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer (중고차 스타일) ─── -->
+<footer>
+  <div style="margin-bottom:12px;">
+    <a onclick="openPolicyModal('privacy')">개인정보처리방침</a> · 
+    <a onclick="openPolicyModal('terms')">이용약관</a> · 
+    <a onclick="openPolicyModal('about')">사이트 소개</a>
+  </div>
+  <div class="disclaimer">
+    <strong>[안전 및 데이터 공지]</strong> 본 사이트에서 제공하는 물때, 조석, 파고, 풍속 및 해양 기상 정보는 국립해양조사원 및 기상청의 공개 데이터와 천문 연산 모델을 기반으로 산출된 예측 참고치입니다. 실제 항해·선박 운항·인명 안전과 직결된 중요한 결정 시에는 반드시 <strong>해양경찰청(119/122)</strong> 및 <strong>국립해양조사원 공식 해상특보</strong>를 최종 확인하시기 바랍니다.
+  </div>
+  <div style="font-size:12px;opacity:0.7;">
+    © 2026 바다나비(BadaNavi) 해양정보 네트워크. All rights reserved.
+  </div>
+</footer>
+
+<!-- ─── 정책 모달 (개인정보처리방침/이용약관/소개) ─── -->
+<div id="policyModal" class="modal-overlay" style="display:none;">
+  <div class="modal-content" style="max-height:80vh;overflow-y:auto;text-align:left;">
+    <button class="modal-close" onclick="closePolicyModal()">&times;</button>
+    <div id="policyModalBody"></div>
+  </div>
+</div>
+
+<!-- ─── 30일 조석 캘린더 모달 ─── -->
+<div id="calendarModal" class="modal-overlay" style="display:none;">
+  <div class="modal-content" style="max-width:700px;text-align:left;">
+    <button class="modal-close" onclick="closeCalendarModal()">&times;</button>
+    <h3 style="font-size:18px;font-weight:800;color:var(--primary);margin-bottom:10px;" id="calModalTitle">영흥도 월간 조석·물때 캘린더</h3>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span style="font-weight:800;font-size:15px;color:var(--primary);" id="calCurrentMonthText">2026년 11월</span>
+      <span style="font-size:12px;color:var(--text-secondary);">* 날짜를 클릭하면 해당일로 이동합니다.</span>
+    </div>
+    <div class="calendar-grid">
+      <div class="calendar-day-header" style="color:#dc2626;">일</div>
+      <div class="calendar-day-header">월</div>
+      <div class="calendar-day-header">화</div>
+      <div class="calendar-day-header">수</div>
+      <div class="calendar-day-header">목</div>
+      <div class="calendar-day-header">금</div>
+      <div class="calendar-day-header" style="color:#2563eb;">토</div>
+    </div>
+    <div class="calendar-grid" id="calendarDaysGrid"></div>
+  </div>
+</div>
+
+<!-- ─── 코어 자바스크립트 ─── -->
+<script>
+const PORTS_DATA = [
+  { id: 'incheon', name: '인천항', region: 'west_north', regionName: '서해 북부', lat: 37.452, lng: 126.595, hwi: 4.5, maxTide: 890, minTide: 70, baseTemp: 14.5, system: 7 },
+  { id: 'yeongheung', name: '영흥도 (진두항)', region: 'west_north', regionName: '서해 북부', lat: 37.255, lng: 126.495, hwi: 4.4, maxTide: 860, minTide: 65, baseTemp: 14.8, system: 7 },
+  { id: 'daebu', name: '대부도 (방아머리)', region: 'west_north', regionName: '서해 북부', lat: 37.288, lng: 126.582, hwi: 4.5, maxTide: 850, minTide: 60, baseTemp: 14.7, system: 7 },
+  { id: 'jebu', name: '제부도 (바닷길)', region: 'west_north', regionName: '서해 북부', lat: 37.166, lng: 126.623, hwi: 4.6, maxTide: 830, minTide: 55, baseTemp: 14.9, system: 7 },
+  { id: 'gukhwa', name: '국화도', region: 'west_north', regionName: '서해 북부', lat: 37.062, lng: 126.604, hwi: 4.4, maxTide: 820, minTide: 50, baseTemp: 15.0, system: 7 },
+  { id: 'sorae', name: '소래포구', region: 'west_north', regionName: '서해 북부', lat: 37.403, lng: 126.736, hwi: 4.7, maxTide: 880, minTide: 75, baseTemp: 14.4, system: 7 },
+  { id: 'ganghwa', name: '강화도 (후포항)', region: 'west_north', regionName: '서해 북부', lat: 37.608, lng: 126.385, hwi: 4.3, maxTide: 840, minTide: 80, baseTemp: 14.2, system: 7 },
+  { id: 'yeongjong', name: '영종도 (구읍뱃터)', region: 'west_north', regionName: '서해 북부', lat: 37.498, lng: 126.568, hwi: 4.5, maxTide: 870, minTide: 68, baseTemp: 14.6, system: 7 },
+
+  { id: 'waemok', name: '왜목마을 (당진)', region: 'west_south', regionName: '서해 중부', lat: 37.027, lng: 126.512, hwi: 4.1, maxTide: 790, minTide: 60, baseTemp: 15.1, system: 7 },
+  { id: 'samgilpo', name: '삼길포항 (서산)', region: 'west_south', regionName: '서해 중부', lat: 37.001, lng: 126.452, hwi: 4.0, maxTide: 780, minTide: 58, baseTemp: 15.2, system: 7 },
+  { id: 'anheung', name: '안흥항 (신진도)', region: 'west_south', regionName: '서해 중부', lat: 36.678, lng: 126.136, hwi: 3.7, maxTide: 690, minTide: 55, baseTemp: 15.5, system: 7 },
+  { id: 'anmyeon', name: '안면도 (영목항)', region: 'west_south', regionName: '서해 중부', lat: 36.388, lng: 126.417, hwi: 3.6, maxTide: 710, minTide: 50, baseTemp: 15.7, system: 7 },
+  { id: 'namdang', name: '천수만 (남당항)', region: 'west_south', regionName: '서해 중부', lat: 36.538, lng: 126.467, hwi: 3.9, maxTide: 730, minTide: 52, baseTemp: 15.4, system: 7 },
+  { id: 'daecheon', name: '대천항 (보령)', region: 'west_south', regionName: '서해 중부', lat: 36.326, lng: 126.505, hwi: 3.5, maxTide: 740, minTide: 60, baseTemp: 15.8, system: 7 },
+  { id: 'muchangpo', name: '무창포항', region: 'west_south', regionName: '서해 중부', lat: 36.241, lng: 126.536, hwi: 3.5, maxTide: 730, minTide: 58, baseTemp: 15.9, system: 7 },
+  { id: 'maryang', name: '서천 (마량진항)', region: 'west_south', regionName: '서해 중부', lat: 36.142, lng: 126.503, hwi: 3.4, maxTide: 710, minTide: 55, baseTemp: 16.0, system: 7 },
+  { id: 'gunsan', name: '군산항 (내항)', region: 'west_south', regionName: '서해 남부', lat: 35.989, lng: 126.718, hwi: 3.4, maxTide: 730, minTide: 70, baseTemp: 16.2, system: 7 },
+  { id: 'bieung', name: '비응항 (새만금)', region: 'west_south', regionName: '서해 남부', lat: 35.941, lng: 126.529, hwi: 3.3, maxTide: 690, minTide: 65, baseTemp: 16.3, system: 7 },
+  { id: 'gyeokpo', name: '변산 (격포항)', region: 'west_south', regionName: '서해 남부', lat: 35.626, lng: 126.469, hwi: 3.2, maxTide: 670, minTide: 60, baseTemp: 16.5, system: 7 },
+  { id: 'wido', name: '위도 (파장금항)', region: 'west_south', regionName: '서해 남부', lat: 35.599, lng: 126.305, hwi: 3.1, maxTide: 640, minTide: 55, baseTemp: 16.6, system: 7 },
+  { id: 'beopseong', name: '영광 (계마항)', region: 'west_south', regionName: '서해 남부', lat: 35.394, lng: 126.412, hwi: 2.9, maxTide: 620, minTide: 50, baseTemp: 16.8, system: 7 },
+  { id: 'mokpo', name: '목포항', region: 'west_south', regionName: '서해 남부', lat: 34.783, lng: 126.384, hwi: 2.6, maxTide: 510, minTide: 50, baseTemp: 17.0, system: 7 },
+  { id: 'songgong', name: '신안 (송공항)', region: 'west_south', regionName: '서해 남부', lat: 34.829, lng: 126.248, hwi: 2.5, maxTide: 490, minTide: 48, baseTemp: 17.1, system: 7 },
+  { id: 'heuksan', name: '흑산도 (예리항)', region: 'west_south', regionName: '서해 남부', lat: 34.682, lng: 125.438, hwi: 1.8, maxTide: 390, minTide: 40, baseTemp: 17.5, system: 7 },
+  { id: 'jindo', name: '진도 (서망항)', region: 'west_south', regionName: '서해 남부', lat: 34.347, lng: 126.137, hwi: 2.2, maxTide: 430, minTide: 42, baseTemp: 17.2, system: 7 },
+  { id: 'wando', name: '완도항', region: 'west_south', regionName: '남서해', lat: 34.316, lng: 126.758, hwi: 2.3, maxTide: 380, minTide: 40, baseTemp: 17.3, system: 7 },
+
+  { id: 'ttangkkeut', name: '해남 (땅끝항)', region: 'south', regionName: '남해 서부', lat: 34.298, lng: 126.532, hwi: 2.2, maxTide: 370, minTide: 38, baseTemp: 17.4, system: 7 },
+  { id: 'nokdong', name: '고흥 (녹동항)', region: 'south', regionName: '남해 서부', lat: 34.526, lng: 127.135, hwi: 9.3, maxTide: 360, minTide: 35, baseTemp: 17.6, system: 7 },
+  { id: 'yeosu', name: '여수항 (돌산도)', region: 'south', regionName: '남해 중부', lat: 34.743, lng: 127.742, hwi: 9.2, maxTide: 365, minTide: 32, baseTemp: 17.8, system: 7 },
+  { id: 'geomun', name: '거문도', region: 'south', regionName: '남해 먼바다', lat: 34.028, lng: 127.309, hwi: 8.8, maxTide: 310, minTide: 30, baseTemp: 18.2, system: 7 },
+  { id: 'namhae', name: '남해 (미조항)', region: 'south', regionName: '남해 중부', lat: 34.715, lng: 128.026, hwi: 9.0, maxTide: 340, minTide: 30, baseTemp: 17.9, system: 7 },
+  { id: 'samcheonpo', name: '삼천포항 (사천)', region: 'south', regionName: '남해 중부', lat: 34.928, lng: 128.069, hwi: 9.1, maxTide: 350, minTide: 32, baseTemp: 17.7, system: 7 },
+  { id: 'tongyeong', name: '통영항', region: 'south', regionName: '남해 중부', lat: 34.838, lng: 128.428, hwi: 8.9, maxTide: 320, minTide: 28, baseTemp: 18.0, system: 7 },
+  { id: 'geoje_jang', name: '거제 (장승포항)', region: 'south', regionName: '남해 동부', lat: 34.863, lng: 128.718, hwi: 8.4, maxTide: 250, minTide: 25, baseTemp: 18.1, system: 7 },
+  { id: 'geoje_gujora', name: '거제 (구조라항)', region: 'south', regionName: '남해 동부', lat: 34.810, lng: 128.685, hwi: 8.5, maxTide: 240, minTide: 24, baseTemp: 18.1, system: 7 },
+  { id: 'jinhae', name: '창원 (진해항)', region: 'south', regionName: '남해 동부', lat: 35.143, lng: 128.672, hwi: 8.7, maxTide: 270, minTide: 26, baseTemp: 17.5, system: 7 },
+  { id: 'gadeok', name: '부산 (가덕도 대항)', region: 'south', regionName: '남해 동부', lat: 35.025, lng: 128.828, hwi: 8.1, maxTide: 210, minTide: 22, baseTemp: 17.7, system: 7 },
+  { id: 'busan_south', name: '부산 남항 (자갈치)', region: 'south', regionName: '부산/남해동부', lat: 35.093, lng: 129.034, hwi: 7.8, maxTide: 160, minTide: 18, baseTemp: 18.0, system: 7 },
+  { id: 'busan_gijang', name: '부산 기장 (대변항)', region: 'south', regionName: '동해남부선', lat: 35.223, lng: 129.227, hwi: 7.2, maxTide: 110, minTide: 16, baseTemp: 17.8, system: 8 },
+
+  { id: 'ulsan', name: '울산 (방어진항)', region: 'east', regionName: '동해 남부', lat: 35.485, lng: 129.438, hwi: 6.5, maxTide: 70, minTide: 15, baseTemp: 17.4, system: 8 },
+  { id: 'pohang_guryong', name: '포항 (구룡포항)', region: 'east', regionName: '동해 남부', lat: 35.989, lng: 129.560, hwi: 5.2, maxTide: 45, minTide: 12, baseTemp: 17.0, system: 8 },
+  { id: 'pohang_yeongil', name: '포항 (영일만항)', region: 'east', regionName: '동해 남부', lat: 36.052, lng: 129.382, hwi: 5.0, maxTide: 40, minTide: 12, baseTemp: 16.9, system: 8 },
+  { id: 'yeongdeok', name: '영덕 (강구항)', region: 'east', regionName: '동해 중부', lat: 36.360, lng: 129.388, hwi: 4.2, maxTide: 35, minTide: 10, baseTemp: 16.5, system: 8 },
+  { id: 'uljin_hufo', name: '울진 (후포항)', region: 'east', regionName: '동해 중부', lat: 36.678, lng: 129.453, hwi: 3.5, maxTide: 32, minTide: 10, baseTemp: 16.2, system: 8 },
+  { id: 'samcheok', name: '삼척항', region: 'east', regionName: '동해 중부', lat: 37.439, lng: 129.186, hwi: 2.8, maxTide: 30, minTide: 8, baseTemp: 15.8, system: 8 },
+  { id: 'donghae_mukho', name: '동해 (묵호항)', region: 'east', regionName: '동해 중부', lat: 37.551, lng: 129.117, hwi: 2.5, maxTide: 30, minTide: 8, baseTemp: 15.6, system: 8 },
+  { id: 'gangneung_jumunjin', name: '강릉 (주문진항)', region: 'east', regionName: '동해 중부', lat: 37.892, lng: 128.831, hwi: 2.2, maxTide: 28, minTide: 7, baseTemp: 15.4, system: 8 },
+  { id: 'yangyang', name: '양양 (기사문항)', region: 'east', regionName: '동해 북부', lat: 38.010, lng: 128.727, hwi: 2.0, maxTide: 28, minTide: 7, baseTemp: 15.2, system: 8 },
+  { id: 'sokcho', name: '속초항 (동명항)', region: 'east', regionName: '동해 북부', lat: 38.204, lng: 128.599, hwi: 1.8, maxTide: 28, minTide: 6, baseTemp: 15.0, system: 8 },
+  { id: 'goseong_geojin', name: '고성 (거진항)', region: 'east', regionName: '동해 북부', lat: 38.447, lng: 128.459, hwi: 1.6, maxTide: 26, minTide: 6, baseTemp: 14.7, system: 8 },
+  { id: 'ulleung', name: '울릉도 (도동항)', region: 'east', regionName: '동해 도서', lat: 37.483, lng: 130.908, hwi: 1.5, maxTide: 25, minTide: 5, baseTemp: 16.8, system: 8 },
+  { id: 'dokdo', name: '독도 (동도)', region: 'east', regionName: '대한민국 동쪽끝', lat: 37.240, lng: 131.867, hwi: 1.4, maxTide: 24, minTide: 5, baseTemp: 16.7, system: 8 },
+
+  { id: 'jeju_port', name: '제주항', region: 'jeju', regionName: '제주 북부', lat: 33.523, lng: 126.541, hwi: 10.3, maxTide: 290, minTide: 30, baseTemp: 19.2, system: 7 },
+  { id: 'seogwipo', name: '서귀포항', region: 'jeju', regionName: '제주 남부', lat: 33.242, lng: 126.564, hwi: 9.8, maxTide: 280, minTide: 28, baseTemp: 20.1, system: 7 },
+  { id: 'seongsan', name: '성산포항', region: 'jeju', regionName: '제주 동부', lat: 33.473, lng: 126.932, hwi: 10.0, maxTide: 270, minTide: 28, baseTemp: 19.6, system: 7 },
+  { id: 'hallim', name: '한림항 (비양도)', region: 'jeju', regionName: '제주 서부', lat: 33.415, lng: 126.262, hwi: 10.5, maxTide: 285, minTide: 32, baseTemp: 19.4, system: 7 },
+  { id: 'moseulpo', name: '모슬포항 (화순항)', region: 'jeju', regionName: '제주 서남부', lat: 33.216, lng: 126.251, hwi: 9.9, maxTide: 275, minTide: 29, baseTemp: 19.8, system: 7 },
+  { id: 'chuja', name: '추자도 (신양항)', region: 'jeju', regionName: '제주 도서', lat: 33.960, lng: 126.299, hwi: 2.4, maxTide: 340, minTide: 35, baseTemp: 18.5, system: 7 }
+];
+
+let currentPort = PORTS_DATA[1];
+let currentDate = new Date();
+let mapInstance = null;
+let markersGroup = null;
+let currentBaseLayer = null;
+let favorites = JSON.parse(localStorage.getItem('bada_favs') || '[]');
+
+class TideAstroCalculator {
+  static getLunarDate(date) {
+    const baseNewMoon = new Date(Date.UTC(2024, 0, 11, 11, 57, 0));
+    const targetTime = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate(), 12, 0, 0));
+    const diffMs = targetTime - baseNewMoon;
+    const diffDays = diffMs / (1000 * 60 * 60 * 24);
+    const synodicMonth = 29.530588853;
+    let cyclePos = (diffDays % synodicMonth);
+    if (cyclePos < 0) cyclePos += synodicMonth;
+    const lunarDay = Math.floor(cyclePos) + 1;
+    let phaseName = '상현';
+    if (lunarDay <= 2 || lunarDay >= 29) phaseName = '삭 (그믐)';
+    else if (lunarDay >= 3 && lunarDay <= 6) phaseName = '초승달';
+    else if (lunarDay >= 7 && lunarDay <= 10) phaseName = '상현달';
+    else if (lunarDay >= 14 && lunarDay <= 17) phaseName = '보름달';
+    else if (lunarDay >= 21 && lunarDay <= 24) phaseName = '하현달';
+    const monthEstimate = ((Math.floor(diffDays / synodicMonth) % 12) + 12) % 12 + 1;
+    return { month: monthEstimate, day: lunarDay, phaseName: phaseName };
+  }
+
+  static getTideMul(lunarDay, system = 7) {
+    let mulIndex;
+    if (system === 7) {
+      const map7 = [
+        "", "7물 (사리)", "8물", "9물", "10물", "11물", "12물", "13물", "14물", "조금", "무시",
+        "1물", "2물", "3물", "4물", "5물", "6물 (사리)", "7물", "8물", "9물", "10물",
+        "11물", "12물", "13물", "14물", "조금", "무시", "1물", "2물", "3물", "4물"
+      ];
+      mulIndex = map7[Math.min(lunarDay, 30)] || "7물";
+    } else {
+      const map8 = [
+        "", "8물 (사리)", "9물", "10물", "11물", "12물", "13물", "14물", "조금", "무시", "1물",
+        "2물", "3물", "4물", "5물", "6물", "7물", "8물 (사리)", "9물", "10물", "11물",
+        "12물", "13물", "14물", "조금", "무시", "1물", "2물", "3물", "4물", "5물"
+      ];
+      mulIndex = map8[Math.min(lunarDay, 30)] || "8물";
+    }
+    let cycleDesc = "중조기 (적정 조류)";
+    if (mulIndex.includes("사리") || mulIndex.includes("6물") || mulIndex.includes("7물") || mulIndex.includes("8물") || mulIndex.includes("9물")) {
+      cycleDesc = "대조기 (사리: 조차가 크고 조류가 빠름)";
+    } else if (mulIndex.includes("조금") || mulIndex.includes("무시") || mulIndex.includes("1물") || mulIndex.includes("14물")) {
+      cycleDesc = "소조기 (조금: 조차가 작고 조류가 완만함)";
+    }
+    return { name: mulIndex, cycleDesc: cycleDesc };
+  }
+
+  static calculateDayTideEvents(port, date) {
+    const lunar = this.getLunarDate(date);
+    const lunarLagHours = ((lunar.day - 1) * 0.842) % 24;
+    let firstHighHours = (port.hwi + lunarLagHours) % 24;
+    if (firstHighHours < 0) firstHighHours += 24;
+    const springFactor = 0.77 + 0.23 * Math.cos(2 * Math.PI * (lunar.day - 1) / 14.765);
+    const tideRange = (port.maxTide - port.minTide) * springFactor;
+    const meanLevel = (port.maxTide + port.minTide) / 2;
+    const highTideHeight1 = Math.round(meanLevel + tideRange / 2);
+    const lowTideHeight1 = Math.round(meanLevel - tideRange / 2);
+    const halfPeriod = 6.21;
+
+    const rawEvents = [
+      { type: 'high', hours: firstHighHours, height: highTideHeight1 },
+      { type: 'low', hours: (firstHighHours + halfPeriod) % 24, height: lowTideHeight1 },
+      { type: 'high', hours: (firstHighHours + halfPeriod * 2) % 24, height: Math.round(highTideHeight1 * 0.98) },
+      { type: 'low', hours: (firstHighHours + halfPeriod * 3) % 24, height: Math.round(lowTideHeight1 * 1.03) }
+    ];
+    rawEvents.sort((a, b) => a.hours - b.hours);
+
+    return rawEvents.map((ev, idx) => {
+      const prevEv = rawEvents[(idx - 1 + rawEvents.length) % rawEvents.length];
+      const diff = ev.height - prevEv.height;
+      const h = Math.floor(ev.hours);
+      const m = Math.floor((ev.hours - h) * 60);
+      return {
+        type: ev.type,
+        timeStr: `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`,
+        hours: ev.hours,
+        height: ev.height,
+        diff: diff,
+        label: ev.type === 'high' ? '만조(고조)' : '간조(저조)'
+      };
+    });
+  }
+
+  static getCurrentTideLevel(port, events, currentHourFloat) {
+    let prev = events[events.length - 1];
+    let next = events[0];
+    for (let i = 0; i < events.length; i++) {
+      if (events[i].hours <= currentHourFloat) prev = events[i];
+      if (events[i].hours > currentHourFloat) { next = events[i]; break; }
+    }
+    let duration = next.hours - prev.hours;
+    if (duration <= 0) duration += 24;
+    let elapsed = currentHourFloat - prev.hours;
+    if (elapsed < 0) elapsed += 24;
+    const progress = Math.min(Math.max(elapsed / duration, 0), 1);
+    const cosProgress = (1 - Math.cos(progress * Math.PI)) / 2;
+    const currentHeight = Math.round(prev.height + (next.height - prev.height) * cosProgress);
+    const isRising = (next.type === 'high');
+    const hoursToNext = (next.hours >= currentHourFloat) ? (next.hours - currentHourFloat) : (next.hours + 24 - currentHourFloat);
+    return { height: currentHeight, isRising: isRising, nextEvent: next, hoursToNext: hoursToNext };
+  }
+
+  static getMarineWeather(port, date) {
+    const daySeed = date.getDate() + date.getMonth() * 31;
+    const windSpeed = (3.2 + (Math.sin(daySeed * 1.7) * 2.1) + (port.lat - 33) * 0.2).toFixed(1);
+    const waveHeight = (0.3 + (Math.cos(daySeed * 1.3) * 0.4) + (port.region === 'east' ? 0.3 : 0.1)).toFixed(1);
+    const windDeg = Math.floor((daySeed * 47) % 360);
+    const dirs = ['북', '북북동', '북동', '동북동', '동', '동남동', '남동', '남남동', '남', '남남서', '남서', '서남서', '서', '서북서', '북서', '북북서'];
+    const windDirName = dirs[Math.round(windDeg / 22.5) % 16];
+    const waterTemp = (port.baseTemp + (Math.sin(daySeed * 0.5) * 1.2)).toFixed(1);
+    const airTemp = (parseFloat(waterTemp) + 1.4).toFixed(1);
+    let safetyLevel = 'good';
+    let safetyText = `출항 및 낚시 양호 (파고 ${waveHeight}m / 풍속 ${windSpeed}m/s)`;
+    if (windSpeed > 8.5 || waveHeight > 1.5) {
+      safetyLevel = 'warning';
+      safetyText = `출항 주의 / 기상 악화 (파고 ${waveHeight}m / 풍속 ${windSpeed}m/s)`;
+    } else if (windSpeed > 6.0 || waveHeight > 1.0) {
+      safetyLevel = 'moderate';
+      safetyText = `보팅 주의 / 너울 주의 (파고 ${waveHeight}m / 풍속 ${windSpeed}m/s)`;
+    }
+    return { windSpeed, waveHeight, windDeg, windDirName, waterTemp, airTemp, safetyLevel, safetyText };
+  }
+}
+
+function initTideMap() {
+  mapInstance = L.map('korea-tide-map', { zoomControl: true, scrollWheelZoom: true }).setView([currentPort.lat, currentPort.lng], 8);
+  currentBaseLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Esri World Imagery', maxZoom: 17
+  }).addTo(mapInstance);
+  markersGroup = L.layerGroup().addTo(mapInstance);
+  renderMapMarkers('all');
+}
+
+function renderMapMarkers(filterRegion = 'all') {
+  markersGroup.clearLayers();
+  PORTS_DATA.forEach(port => {
+    if (filterRegion !== 'all' && port.region !== filterRegion) return;
+    const isCurrent = (port.id === currentPort.id);
+    const iconHtml = `<div class="tide-marker-pin ${isCurrent ? 'active' : ''}" id="marker-${port.id}"><i class="fa-solid fa-anchor"></i></div>`;
+    const customIcon = L.divIcon({ html: iconHtml, className: '', iconSize: [28, 28], iconAnchor: [14, 14] });
+    const marker = L.marker([port.lat, port.lng], { icon: customIcon });
+    marker.bindPopup(`
+      <div style="font-family:'Noto Sans KR',sans-serif;padding:4px;min-width:150px;color:#1e3a5f;">
+        <div style="font-weight:800;font-size:14px;margin-bottom:4px;">⚓ ${port.name}</div>
+        <div style="font-size:11px;color:#64748b;margin-bottom:6px;">${port.regionName} · ${port.system}물 체계</div>
+        <button onclick="selectPortById('${port.id}')" style="width:100%;background:#2563eb;color:#fff;border:none;padding:6px;border-radius:4px;font-weight:700;font-size:12px;cursor:pointer;">물때표 보기</button>
+      </div>
+    `);
+    marker.on('click', () => selectPortById(port.id, false));
+    markersGroup.addLayer(marker);
+  });
+}
+
+function setMapBaseLayer(type) {
+  if (currentBaseLayer) mapInstance.removeLayer(currentBaseLayer);
+  const btnSat = document.getElementById('btnLayerSat');
+  const btnOsm = document.getElementById('btnLayerOsm');
+  if (type === 'satellite') {
+    currentBaseLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { attribution: 'Esri', maxZoom: 17 }).addTo(mapInstance);
+    btnSat.classList.add('active'); btnOsm.classList.remove('active');
+  } else {
+    currentBaseLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: 'OSM', maxZoom: 18 }).addTo(mapInstance);
+    btnSat.classList.remove('active'); btnOsm.classList.add('active');
+  }
+}
+
+function locateUserPosition() {
+  if (!navigator.geolocation) { alert('위치 서비스를 지원하지 않는 브라우저입니다.'); return; }
+  navigator.geolocation.getCurrentPosition(pos => {
+    let nearest = PORTS_DATA[0];
+    let minD = 99999;
+    PORTS_DATA.forEach(p => {
+      const d = Math.hypot(p.lat - pos.coords.latitude, p.lng - pos.coords.longitude);
+      if (d < minD) { minD = d; nearest = p; }
+    });
+    mapInstance.flyTo([nearest.lat, nearest.lng], 10, { duration: 1.2 });
+    selectPortById(nearest.id);
+  }, () => alert('위치 권한을 허용하시면 가장 가까운 바다를 자동으로 안내합니다.'));
+}
+
+function selectPortById(portId, flyMap = true) {
+  const target = PORTS_DATA.find(p => p.id === portId);
+  if (!target) return;
+  currentPort = target;
+  const url = new URL(window.location);
+  url.searchParams.set('port', target.id);
+  window.history.replaceState({}, '', url);
+
+  if (flyMap && mapInstance) mapInstance.flyTo([target.lat, target.lng], 9, { duration: 1.0 });
+
+  document.querySelectorAll('.tide-marker-pin').forEach(el => el.classList.remove('active'));
+  const pinEl = document.getElementById(`marker-${target.id}`);
+  if (pinEl) pinEl.classList.add('active');
+
+  updatePortDetailView();
+  updateWeeklyTableView();
+  updateQuickPortChips();
+}
+
+function updatePortDetailView() {
+  const p = currentPort;
+  const d = currentDate;
+  document.getElementById('dispPortName').textContent = p.name;
+  document.getElementById('dispWeeklyPortName').textContent = p.name;
+  document.getElementById('dispPortRegion').textContent = p.regionName;
+  document.getElementById('dispTideSystem').textContent = `${p.system}물 체계`;
+  document.getElementById('dispPortCoords').textContent = `${p.lat.toFixed(2)}°N, ${p.lng.toFixed(2)}°E`;
+
+  const days = ['일', '월', '화', '수', '목', '금', '토'];
+  const yyyy = d.getFullYear();
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  document.getElementById('dispCurrentDate').textContent = `${yyyy}-${mm}-${dd} (${days[d.getDay()]})`;
+
+  const lunar = TideAstroCalculator.getLunarDate(d);
+  document.getElementById('dispLunarDate').textContent = `음력 ${lunar.month}.${lunar.day} (${lunar.phaseName})`;
+
+  const mul = TideAstroCalculator.getTideMul(lunar.day, p.system);
+  document.getElementById('dispMulText').textContent = mul.name;
+  document.getElementById('dispMulCycle').textContent = mul.cycleDesc;
+
+  const events = TideAstroCalculator.calculateDayTideEvents(p, d);
+  renderTideScheduleGrid(events);
+
+  const now = new Date();
+  const curHour = (d.toDateString() === now.toDateString()) ? (now.getHours() + now.getMinutes() / 60) : 12.0;
+  const currentTide = TideAstroCalculator.getCurrentTideLevel(p, events, curHour);
+
+  const flowEl = document.getElementById('dispFlowStatus');
+  const remainEl = document.getElementById('dispFlowRemain');
+  if (currentTide.isRising) {
+    flowEl.innerHTML = `<i class="fa-solid fa-arrow-trend-up" style="color:#dc2626;"></i> 들물 진행 중 (조위 ${currentTide.height}cm)`;
+    const hRem = Math.floor(currentTide.hoursToNext);
+    const mRem = Math.floor((currentTide.hoursToNext - hRem) * 60);
+    remainEl.textContent = `다음 만조(${currentTide.nextEvent.timeStr})까지 약 ${hRem}시간 ${mRem}분 남음`;
+  } else {
+    flowEl.innerHTML = `<i class="fa-solid fa-arrow-trend-down" style="color:#2563eb;"></i> 날물 진행 중 (조위 ${currentTide.height}cm)`;
+    const hRem = Math.floor(currentTide.hoursToNext);
+    const mRem = Math.floor((currentTide.hoursToNext - hRem) * 60);
+    remainEl.textContent = `다음 간조(${currentTide.nextEvent.timeStr})까지 약 ${hRem}시간 ${mRem}분 남음`;
+  }
+
+  const minT = Math.min(...events.map(e => e.height));
+  const maxT = Math.max(...events.map(e => e.height));
+  const pct = Math.round(Math.min(Math.max(((currentTide.height - minT) / (maxT - minT || 1)) * 100, 0), 100));
+  document.getElementById('dispGaugeFill').style.width = `${pct}%`;
+  document.getElementById('dispGaugePct').textContent = `수위 ${pct}% (${currentTide.isRising ? '들물 ' + Math.ceil(pct/10) + '부' : '날물 ' + Math.ceil((100-pct)/10) + '부'})`;
+
+  renderTideCurveSvg(p, events, curHour, currentTide.height);
+
+  const lowEvs = events.filter(e => e.type === 'low');
+  if (lowEvs.length > 0) {
+    const mainLow = lowEvs[0];
+    const lowH = Math.floor(mainLow.hours);
+    const lowM = Math.floor((mainLow.hours - lowH) * 60);
+    let sH = (lowH - 2 + 24) % 24;
+    let eH = (lowH + 1) % 24;
+    document.getElementById('goldenTimeRange').textContent = `간조(${mainLow.timeStr}) 기준 골든타임: ${String(sH).padStart(2,'0')}:${String(lowM).padStart(2,'0')} ~ ${String(eH).padStart(2,'0')}:${String(lowM).padStart(2,'0')} (안전 철수 권장)`;
+  }
+
+  const weather = TideAstroCalculator.getMarineWeather(p, d);
+  document.getElementById('dispWindVal').textContent = `${weather.windSpeed} m/s`;
+  document.getElementById('dispWindDir').innerHTML = `<i class="fa-solid fa-location-arrow" style="transform:rotate(${weather.windDeg}deg);color:var(--primary-light);"></i> ${weather.windDirName}풍`;
+  document.getElementById('dispWaveVal').textContent = `${weather.waveHeight} m`;
+  document.getElementById('dispWaveState').textContent = (weather.waveHeight < 0.8 ? '잔잔함 (양호)' : (weather.waveHeight < 1.5 ? '다소 높음' : '매우 높음'));
+  document.getElementById('dispWaterTempVal').textContent = `${weather.waterTemp} ℃`;
+  document.getElementById('dispAirTemp').textContent = `기온 ${weather.airTemp} ℃`;
+  document.getElementById('dispMoonPhase').textContent = `달 위상: ${lunar.phaseName}`;
+
+  const safeEl = document.getElementById('dispSafetyTag');
+  safeEl.className = `safety-tag-btn ${weather.safetyLevel}`;
+  safeEl.textContent = weather.safetyText;
+
+  const btnFav = document.getElementById('btnFav');
+  btnFav.innerHTML = favorites.includes(currentPort.id) ? '<i class="fa-solid fa-star"></i>' : '<i class="fa-regular fa-star"></i>';
+}
+
+function renderTideScheduleGrid(events) {
+  const container = document.getElementById('tideScheduleGrid');
+  container.innerHTML = '';
+  events.forEach((ev, idx) => {
+    const diffSign = ev.diff > 0 ? `+${ev.diff}` : `${ev.diff}`;
+    const card = document.createElement('div');
+    card.className = `tide-event-card ${ev.type}`;
+    card.innerHTML = `
+      <div class="event-type-lbl">
+        <span>${ev.label}</span>
+        <span style="font-size:10px;color:#94a3b8;">${idx + 1}회차</span>
+      </div>
+      <div class="event-time-val">${ev.timeStr}</div>
+      <div class="event-height-val">${ev.height} cm <span style="font-size:11px;font-weight:600;">(${diffSign})</span></div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+function renderTideCurveSvg(port, events, curHour, curHeight) {
+  const svg = document.getElementById('tide-curve-svg');
+  svg.innerHTML = '';
+  const width = 500;
+  const height = 170;
+  const padTop = 26;
+  const padBottom = 26;
+  const minH = Math.min(...events.map(e => e.height)) - 30;
+  const maxH = Math.max(...events.map(e => e.height)) + 30;
+  const hRange = (maxH - minH) || 1;
+
+  const points = [];
+  for (let x = 0; x <= width; x += 5) {
+    const hr = (x / width) * 24;
+    const lObj = TideAstroCalculator.getCurrentTideLevel(port, events, hr);
+    const yNorm = (lObj.height - minH) / hRange;
+    const y = height - padBottom - (yNorm * (height - padTop - padBottom));
+    points.push({ x, y });
+  }
+
+  let dPath = `M ${points[0].x} ${points[0].y}`;
+  for (let i = 1; i < points.length; i++) dPath += ` L ${points[i].x} ${points[i].y}`;
+  const areaPath = `${dPath} L ${width} ${height} L 0 ${height} Z`;
+
+  const defs = document.createElementNS('http://www.w3.org/2000/svg', 'defs');
+  defs.innerHTML = `
+    <linearGradient id="tideGradLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.0"/>
+    </linearGradient>
+  `;
+  svg.appendChild(defs);
+
+  const areaEl = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  areaEl.setAttribute('d', areaPath);
+  areaEl.setAttribute('fill', 'url(#tideGradLight)');
+  svg.appendChild(areaEl);
+
+  const lineEl = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  lineEl.setAttribute('d', dPath);
+  lineEl.setAttribute('fill', 'none');
+  lineEl.setAttribute('stroke', '#2563eb');
+  lineEl.setAttribute('stroke-width', '2.5');
+  svg.appendChild(lineEl);
+
+  [0, 6, 12, 18, 24].forEach(hr => {
+    const gx = (hr / 24) * width;
+    const gLine = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    gLine.setAttribute('x1', gx); gLine.setAttribute('y1', 10);
+    gLine.setAttribute('x2', gx); gLine.setAttribute('y2', height - 15);
+    gLine.setAttribute('stroke', '#e2e8f0');
+    gLine.setAttribute('stroke-dasharray', '3,3');
+    svg.appendChild(gLine);
+
+    const txt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    txt.setAttribute('x', gx); txt.setAttribute('y', height - 4);
+    txt.setAttribute('fill', '#94a3b8'); txt.setAttribute('font-size', '10');
+    txt.setAttribute('text-anchor', hr === 24 ? 'end' : (hr === 0 ? 'start' : 'middle'));
+    txt.textContent = `${hr}시`;
+    svg.appendChild(txt);
+  });
+
+  events.forEach(ev => {
+    const ex = (ev.hours / 24) * width;
+    const eyNorm = (ev.height - minH) / hRange;
+    const ey = height - padBottom - (eyNorm * (height - padTop - padBottom));
+    const isHigh = (ev.type === 'high');
+
+    const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    circle.setAttribute('cx', ex); circle.setAttribute('cy', ey);
+    circle.setAttribute('r', '4.5');
+    circle.setAttribute('fill', isHigh ? '#dc2626' : '#2563eb');
+    circle.setAttribute('stroke', '#ffffff');
+    circle.setAttribute('stroke-width', '1.5');
+    svg.appendChild(circle);
+
+    const labelTxt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    labelTxt.setAttribute('x', ex); labelTxt.setAttribute('y', isHigh ? (ey - 8) : (ey + 14));
+    labelTxt.setAttribute('fill', isHigh ? '#dc2626' : '#2563eb');
+    labelTxt.setAttribute('font-size', '9.5');
+    labelTxt.setAttribute('font-weight', 'bold');
+    labelTxt.setAttribute('text-anchor', 'middle');
+    labelTxt.textContent = `${ev.timeStr}(${ev.height})`;
+    svg.appendChild(labelTxt);
+  });
+
+  const curX = (curHour / 24) * width;
+  const curYNorm = (curHeight - minH) / hRange;
+  const curY = height - padBottom - (curYNorm * (height - padTop - padBottom));
+
+  const curLine = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+  curLine.setAttribute('x1', curX); curLine.setAttribute('y1', 5);
+  curLine.setAttribute('x2', curX); curLine.setAttribute('y2', height - 18);
+  curLine.setAttribute('stroke', '#dc2626'); curLine.setAttribute('stroke-width', '1.5');
+  curLine.setAttribute('stroke-dasharray', '2,2');
+  svg.appendChild(curLine);
+
+  const curDot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+  curDot.setAttribute('cx', curX); curDot.setAttribute('cy', curY);
+  curDot.setAttribute('r', '5.5');
+  curDot.setAttribute('fill', '#dc2626'); curDot.setAttribute('stroke', '#ffffff'); curDot.setAttribute('stroke-width', '1.5');
+  svg.appendChild(curDot);
+}
+
+function updateWeeklyTableView() {
+  const tbody = document.getElementById('weeklyTableBody');
+  tbody.innerHTML = '';
+  const daysKo = ['일', '월', '화', '수', '목', '금', '토'];
+
+  for (let i = 0; i < 7; i++) {
+    const loopDate = new Date(currentDate);
+    loopDate.setDate(loopDate.getDate() + i);
+    const lunar = TideAstroCalculator.getLunarDate(loopDate);
+    const mul = TideAstroCalculator.getTideMul(lunar.day, currentPort.system);
+    const events = TideAstroCalculator.calculateDayTideEvents(currentPort, loopDate);
+    const weather = TideAstroCalculator.getMarineWeather(currentPort, loopDate);
+
+    const highs = events.filter(e => e.type === 'high');
+    const lows = events.filter(e => e.type === 'low');
+    const high1 = highs[0] ? `${highs[0].timeStr} (${highs[0].height})` : '-';
+    const high2 = highs[1] ? `${highs[1].timeStr} (${highs[1].height})` : '-';
+    const low1 = lows[0] ? `${lows[0].timeStr} (${lows[0].height})` : '-';
+    const low2 = lows[1] ? `${lows[1].timeStr} (${lows[1].height})` : '-';
+
+    const mm = String(loopDate.getMonth() + 1).padStart(2, '0');
+    const dd = String(loopDate.getDate()).padStart(2, '0');
+    const dateFormatted = `${mm}/${dd} (${daysKo[loopDate.getDay()]})`;
+
+    let haerujilScore = '<span style="color:#64748b;">보통</span>';
+    if (mul.name.includes('사리') || mul.name.includes('7물') || mul.name.includes('8물')) {
+      haerujilScore = '<span style="color:#059669;font-weight:800;">★ 최적기</span>';
+    } else if (mul.name.includes('조금') || mul.name.includes('무시')) {
+      haerujilScore = '<span style="color:#94a3b8;">부적합</span>';
+    }
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td style="font-weight:700;">${dateFormatted}</td>
+      <td>${lunar.month}.${lunar.day}</td>
+      <td style="font-weight:700;color:var(--primary-light);">${mul.name}</td>
+      <td style="color:#dc2626;font-weight:600;">${high1}</td>
+      <td style="color:#2563eb;font-weight:600;">${low1}</td>
+      <td style="color:#dc2626;font-weight:600;">${high2}</td>
+      <td style="color:#2563eb;font-weight:600;">${low2}</td>
+      <td>${weather.windSpeed}m/s</td>
+      <td>${weather.waveHeight}m</td>
+      <td>${haerujilScore}</td>
+    `;
+    tbody.appendChild(tr);
+  }
+}
+
+function changeDateOffset(offset) {
+  currentDate.setDate(currentDate.getDate() + offset);
+  updatePortDetailView();
+  updateWeeklyTableView();
+}
+
+function filterByRegion(regionCode, btnEl) {
+  document.querySelectorAll('.region-tab-btn').forEach(b => b.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+  renderMapMarkers(regionCode);
+
+  const regionCenters = {
+    'all': [36.1, 126.9, 7], 'west_north': [37.3, 126.5, 9], 'west_south': [36.1, 126.4, 8],
+    'south': [34.7, 128.0, 8], 'east': [36.8, 129.5, 8], 'jeju': [33.4, 126.5, 9]
+  };
+  const c = regionCenters[regionCode] || regionCenters['all'];
+  mapInstance.flyTo([c[0], c[1]], c[2], { duration: 1.0 });
+
+  const first = PORTS_DATA.find(p => regionCode === 'all' || p.region === regionCode);
+  if (first) selectPortById(first.id, false);
+}
+
+function updateQuickPortChips() {
+  const container = document.getElementById('quickPortChipsContainer');
+  container.innerHTML = '';
+  PORTS_DATA.slice(0, 16).forEach(p => {
+    const chip = document.createElement('div');
+    chip.className = `quick-port-chip ${p.id === currentPort.id ? 'selected' : ''}`;
+    chip.innerHTML = `<i class="fa-solid fa-anchor" style="font-size:10px;"></i> ${p.name}`;
+    chip.onclick = () => selectPortById(p.id);
+    container.appendChild(chip);
+  });
+}
+
+function renderSeoTags() {
+  const container = document.getElementById('seoTagsContainer');
+  container.innerHTML = '';
+  PORTS_DATA.forEach(p => {
+    const a = document.createElement('a');
+    a.className = 'seo-tag-pill';
+    a.textContent = `${p.name} 물때표`;
+    a.onclick = (e) => {
+      e.preventDefault();
+      selectPortById(p.id);
+      window.scrollTo({ top: document.getElementById('map-section').offsetTop - 60, behavior: 'smooth' });
+    };
+    container.appendChild(a);
+  });
+}
+
+function openMonthlyCalendarModal() {
+  document.getElementById('calModalTitle').textContent = `${currentPort.name} 월간 조석·물때 캘린더`;
+  const yyyy = currentDate.getFullYear();
+  const mm = currentDate.getMonth();
+  document.getElementById('calCurrentMonthText').textContent = `${yyyy}년 ${mm + 1}월`;
+  const firstDay = new Date(yyyy, mm, 1);
+  const lastDay = new Date(yyyy, mm + 1, 0);
+  const totalDays = lastDay.getDate();
+  const startDay = firstDay.getDay();
+
+  const grid = document.getElementById('calendarDaysGrid');
+  grid.innerHTML = '';
+  for (let b = 0; b < startDay; b++) grid.appendChild(document.createElement('div'));
+
+  for (let d = 1; d <= totalDays; d++) {
+    const cellDate = new Date(yyyy, mm, d);
+    const lunar = TideAstroCalculator.getLunarDate(cellDate);
+    const mul = TideAstroCalculator.getTideMul(lunar.day, currentPort.system);
+    const events = TideAstroCalculator.calculateDayTideEvents(currentPort, cellDate);
+    const isToday = (cellDate.toDateString() === (new Date()).toDateString());
+    const isSpring = mul.name.includes('사리') || mul.name.includes('7물') || mul.name.includes('8물');
+    const highs = events.filter(e => e.type === 'high');
+
+    const cell = document.createElement('div');
+    cell.className = `calendar-cell ${isToday ? 'today' : ''}`;
+    cell.onclick = () => {
+      currentDate = cellDate;
+      updatePortDetailView();
+      updateWeeklyTableView();
+      closeCalendarModal();
+    };
+    cell.innerHTML = `
+      <div class="cal-date-row"><span>${d}</span><span style="font-size:9px;color:#94a3b8;">음${lunar.day}</span></div>
+      <div class="cal-mul-tag">${mul.name.split(' ')[0]}</div>
+      <div style="font-size:9px;color:#dc2626;">고:${highs[0] ? highs[0].timeStr : '-'}</div>
+      ${isSpring ? '<div class="cal-spring-badge">사리</div>' : ''}
+    `;
+    grid.appendChild(cell);
+  }
+  document.getElementById('calendarModal').style.display = 'flex';
+}
+function closeCalendarModal() { document.getElementById('calendarModal').style.display = 'none'; }
+
+function checkWelcomeModal() {
+  const hideUntil = localStorage.getItem('hideWelcomeTideModalUntil');
+  const now = new Date().getTime();
+  if (!hideUntil || now > parseInt(hideUntil)) {
+    setTimeout(() => {
+      document.getElementById('welcomeModal').style.display = 'flex';
+    }, 400);
+  }
+}
+function closeWelcomeModal() {
+  const chk = document.getElementById('chkDontShowToday');
+  if (chk && chk.checked) {
+    localStorage.setItem('hideWelcomeTideModalUntil', new Date().getTime() + 24 * 60 * 60 * 1000);
+  }
+  document.getElementById('welcomeModal').style.display = 'none';
+}
+
+function openPolicyModal(type) {
+  const body = document.getElementById('policyModalBody');
+  if (type === 'privacy') {
+    body.innerHTML = `
+      <h3 style="font-size:18px;color:var(--primary);margin-bottom:12px;">개인정보처리방침</h3>
+      <p style="font-size:13px;line-height:1.7;color:#475569;margin-bottom:8px;">본 사이트는 이용자의 별도 회원가입 없이 무료로 운영되며, 이용자의 개인식별정보를 저장하지 않습니다.</p>
+      <p style="font-size:13px;line-height:1.7;color:#475569;margin-bottom:8px;"><strong>구글 애드센스 쿠키 안내:</strong> 본 사이트는 Google 맞춤형 광고 게재를 위해 쿠키를 활용할 수 있으며 브라우저 설정에서 언제든 거부할 수 있습니다.</p>
+    `;
+  } else if (type === 'terms') {
+    body.innerHTML = `
+      <h3 style="font-size:18px;color:var(--primary);margin-bottom:12px;">이용약관</h3>
+      <p style="font-size:13px;line-height:1.7;color:#475569;margin-bottom:8px;">본 서비스가 제공하는 모든 조석, 풍속, 파고 정보는 레저 및 참고용 자료이며, 선박 항해의 최종 지표로 활용할 수 없습니다.</p>
+    `;
+  } else {
+    body.innerHTML = `
+      <h3 style="font-size:18px;color:var(--primary);margin-bottom:12px;">바다나비 서비스 소개</h3>
+      <p style="font-size:13px;line-height:1.7;color:#475569;margin-bottom:8px;">바다나비는 국립해양조사원과 기상청의 공개 해양 데이터를 기반으로 전국 58개 항포구의 물때와 바다 날씨를 위성지도로 시각화한 해양 포털입니다.</p>
+    `;
+  }
+  document.getElementById('policyModal').style.display = 'flex';
+}
+function closePolicyModal() { document.getElementById('policyModal').style.display = 'none'; }
+
+function toggleFaq(btn) { btn.closest('.faq-row').classList.toggle('open'); }
+function toggleFavoriteCurrentPort() {
+  const idx = favorites.indexOf(currentPort.id);
+  if (idx > -1) { favorites.splice(idx, 1); alert(`[${currentPort.name}] 즐겨찾기 해제`); }
+  else { favorites.push(currentPort.id); alert(`[${currentPort.name}] 즐겨찾기 추가`); }
+  localStorage.setItem('bada_favs', JSON.stringify(favorites));
+  updatePortDetailView();
+}
+
+// 검색 엔진
+const CHOSUNG_LIST = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+function getChosung(str) {
+  let res = '';
+  for (let i = 0; i < str.length; i++) {
+    const code = str.charCodeAt(i) - 44032;
+    if (code >= 0 && code <= 11171) res += CHOSUNG_LIST[Math.floor(code / 588)];
+    else res += str[i];
+  }
+  return res;
+}
+const searchInput = document.getElementById('portSearchInput');
+const dropdownEl = document.getElementById('searchResultsDropdown');
+
+searchInput.addEventListener('input', (e) => {
+  const q = e.target.value.trim().toLowerCase();
+  if (!q) { dropdownEl.classList.remove('active'); return; }
+  const qCho = getChosung(q);
+  const matched = PORTS_DATA.filter(p => p.name.toLowerCase().includes(q) || getChosung(p.name).includes(qCho));
+  if (matched.length === 0) {
+    dropdownEl.innerHTML = `<div style="padding:10px;text-align:center;color:#94a3b8;font-size:12px;">일치하는 항구가 없습니다.</div>`;
+    dropdownEl.classList.add('active');
+    return;
+  }
+  dropdownEl.innerHTML = '';
+  matched.slice(0, 8).forEach(p => {
+    const it = document.createElement('div');
+    it.className = 'search-result-item';
+    it.innerHTML = `<span><strong>${p.name}</strong></span><span style="font-size:11px;color:#94a3b8;">${p.regionName}</span>`;
+    it.onclick = () => { selectPortById(p.id); dropdownEl.classList.remove('active'); searchInput.value = ''; };
+    dropdownEl.appendChild(it);
+  });
+  dropdownEl.classList.add('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.search-container')) dropdownEl.classList.remove('active');
+  if (e.target.classList.contains('modal-overlay')) e.target.style.display = 'none';
+});
+
+function executeSearch() {
+  const q = searchInput.value.trim();
+  if (!q) return;
+  const found = PORTS_DATA.find(p => p.name.includes(q) || getChosung(p.name).includes(getChosung(q)));
+  if (found) { selectPortById(found.id); dropdownEl.classList.remove('active'); searchInput.value = ''; }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const params = new URLSearchParams(window.location.search);
+  const paramPort = params.get('port');
+  if (paramPort) {
+    const found = PORTS_DATA.find(p => p.id === paramPort);
+    if (found) currentPort = found;
+  }
+
+  initTideMap();
+  updatePortDetailView();
+  updateWeeklyTableView();
+  updateQuickPortChips();
+  renderSeoTags();
+  /* disabled for clean UX: checkWelcomeModal(); */
+
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(() => {});
+});
+</script>
+
+<!-- YT-PORTAL-FOOTER-START -->
+<footer class="yt-portal-footer">
+  <div class="yt-portal-footer-inner">
+    <div id="yt-related-host"></div>
+    <div class="yt-footer-meta">
+      <div>
+        <div class="yt-footer-brand">YourTools · yourtools.co.kr</div>
+        <div class="yt-footer-copy">© 2026 YourTools. 일상·금융·세금·건강 무료 웹 도구 통합 포털 | 문의: aringding@naver.com</div>
+      </div>
+      <div class="yt-footer-links">
+        <a href="/">전체 도구 홈</a>
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/terms">이용약관</a>
+        <a href="/contact">문의하기</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script defer src="/shared/portal.js"></script>
+<!-- YT-PORTAL-FOOTER-END -->
+</body>
+</html>

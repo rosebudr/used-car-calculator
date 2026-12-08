@@ -1,9 +1,9 @@
 {
-  "name": "스마트카 중고차 감가상각 & 세금 계산기",
-  "short_name": "스마트카",
+  "name": "YourTools - 생활·금융·세금·건강 무료 웹 도구 포털",
+  "short_name": "YourTools",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f0f4f8",
-  "theme_color": "#1e3a5f",
-  "description": "국산차·수입차 전 차종 세대별 실거래 시세 및 법정 취등록세 무료 계산기"
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "description": "연봉 실수령액, 중고차 시세·취등록세, 부동산 세금, 대출 DSR, 건강 자가진단, 전국 물때표 등 31가지 무료 웹 도구 포털"
 }
