@@ -268,7 +268,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/shared/portal.css">
 <style>
 :root {
@@ -278,11 +278,12 @@
   --ink: #0f172a;
   --ink-secondary: #475569;
   --ink-muted: #64748b;
-  --hairline: rgba(15, 23, 42, 0.09);
-  --hairline-strong: rgba(15, 23, 42, 0.16);
-  --accent: #1d4ed8;
-  --accent-dark: #1e40af;
+  --hairline: #e2e8f0;
+  --hairline-strong: #cbd5e1;
+  --navy: #1e3a5f;
+  --accent: #2563eb;
   --accent-soft: #eff6ff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 *, *::before, *::after {
@@ -294,10 +295,17 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   word-break: keep-all;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .hub-container {
@@ -306,36 +314,24 @@ body {
   padding: 0 20px;
 }
 
-/* Hero Section */
+/* Swiss Utility Hero (no kicker, no stat boxes, real interactive controls) */
 .hub-hero {
   background: var(--surface);
   border-bottom: 1px solid var(--hairline);
-  padding: 48px 0 40px;
+  padding: 40px 0 32px;
 }
 
 .hub-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
   gap: 32px;
-  align-items: end;
-}
-
-.hub-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12.5px;
-  font-weight: 600;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 4px 10px;
-  border-radius: 6px;
-  margin-bottom: 14px;
+  align-items: start;
 }
 
 .hub-title {
   margin: 0 0 12px;
-  font-size: clamp(28px, 4vw, 38px);
+  font-family: 'Outfit', 'Pretendard', 'Noto Sans KR', sans-serif;
+  font-size: clamp(28px, 3.6vw, 38px);
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.22;
@@ -343,47 +339,11 @@ body {
 }
 
 .hub-subtitle {
-  margin: 0;
+  margin: 0 0 24px;
   font-size: 15.5px;
   line-height: 1.65;
   color: var(--ink-secondary);
-  max-width: 580px;
-}
-
-.hub-stats-box {
-  background: var(--bg);
-  border: 1px solid var(--hairline);
-  border-radius: 12px;
-  padding: 18px 20px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-}
-
-.hub-stat-item {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.hub-stat-val {
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.hub-stat-label {
-  font-size: 12px;
-  color: var(--ink-muted);
-}
-
-/* Search & Category Filter Bar */
-.hub-controls {
-  margin-top: 28px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  max-width: 60ch;
 }
 
 .hub-search-row {
@@ -403,7 +363,7 @@ body {
 .hub-search-input {
   width: 100%;
   height: 46px;
-  padding: 0 92px 0 42px;
+  padding: 0 88px 0 42px;
   border-radius: 10px;
   border: 1px solid var(--hairline-strong);
   background: var(--surface);
@@ -411,12 +371,12 @@ body {
   font-family: inherit;
   font-size: 14.5px;
   outline: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
 .hub-search-input:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
 .hub-search-kbd {
@@ -429,9 +389,120 @@ body {
   border-radius: 5px;
   padding: 2px 7px;
   pointer-events: none;
+  font-variant-numeric: tabular-nums;
 }
 
+/* Quick-Launch Swiss Panel */
+.quick-panel {
+  background: var(--bg);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.quick-panel-head {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+}
+
+.quick-panel-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.quick-panel-sub {
+  font-size: 12px;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.quick-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.quick-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: inherit;
+  border-bottom: 1px solid var(--hairline);
+  transition: background-color 140ms ease, transform 140ms var(--ease-out);
+}
+
+.quick-row:last-child {
+  border-bottom: 0;
+}
+
+.quick-row:hover {
+  background: var(--surface);
+}
+
+.quick-row:active {
+  transform: scale(0.99);
+}
+
+.quick-row-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.quick-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quick-row-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quick-row-meta {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.row-chevron {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: transform 150ms var(--ease-out), color 150ms ease;
+}
+
+.quick-row:hover .row-chevron,
+.tool-card:hover .row-chevron {
+  color: var(--accent);
+  transform: translateX(2px);
+}
+
+/* Category Tabs */
 .hub-tabs {
+  margin-top: 22px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -441,8 +512,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 34px;
-  padding: 0 12px;
+  height: 36px;
+  padding: 0 13px;
   border-radius: 8px;
   border: 1px solid var(--hairline);
   background: var(--surface);
@@ -451,7 +522,8 @@ body {
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms var(--ease-out);
 }
 
 .hub-tab:hover {
@@ -459,126 +531,24 @@ body {
   color: var(--ink);
 }
 
+.hub-tab:active {
+  transform: scale(0.97);
+}
+
 .hub-tab.is-active {
-  background: var(--ink);
+  background: var(--navy);
   color: #ffffff;
-  border-color: var(--ink);
+  border-color: var(--navy);
 }
 
 .hub-tab-count {
   font-size: 11.5px;
-  opacity: 0.78;
-  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
 }
 
 /* Main Content */
 .hub-main {
-  padding: 36px 0 64px;
-}
-
-.section-heading {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 0 0 16px;
-}
-
-.section-heading h2 {
-  margin: 0;
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-
-.section-heading span {
-  font-size: 13px;
-  color: var(--ink-muted);
-}
-
-/* Featured 6 Grid */
-.featured-section {
-  margin-bottom: 44px;
-}
-
-.featured-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.feat-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 18px 20px;
-  background: var(--surface);
-  border: 1px solid var(--hairline);
-  border-radius: 12px;
-  text-decoration: none;
-  color: inherit;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.feat-card:hover {
-  border-color: var(--accent);
-  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
-}
-
-.feat-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.tool-cat-tag {
-  font-size: 11.5px;
-  font-weight: 600;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 3px 8px;
-  border-radius: 5px;
-}
-
-.tool-basis-tag {
-  font-size: 11.5px;
-  color: var(--ink-muted);
-}
-
-.feat-title {
-  margin: 0 0 6px;
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.35;
-}
-
-.feat-desc {
-  margin: 0 0 14px;
-  font-size: 13.5px;
-  color: var(--ink-secondary);
-  line-height: 1.55;
-}
-
-.feat-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 10px;
-  border-top: 1px solid var(--hairline);
-  font-size: 12px;
-}
-
-.feat-url {
-  color: var(--ink-muted);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-
-.feat-arrow {
-  color: var(--accent);
-  font-weight: 600;
+  padding: 32px 0 64px;
 }
 
 /* Category Sections */
@@ -596,28 +566,43 @@ body {
   border-bottom: 1px solid var(--hairline);
 }
 
-.cat-title {
-  margin: 0 0 4px;
-  font-size: 18px;
-  font-weight: 700;
+.cat-title-row {
   display: flex;
   align-items: center;
   gap: 8px;
+  margin-bottom: 4px;
+}
+
+.cat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--navy);
+}
+
+.cat-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
 }
 
 .cat-count {
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
-  color: var(--ink-muted);
-  background: var(--surface-raised);
+  color: var(--navy);
+  background: var(--accent-soft);
   padding: 2px 8px;
   border-radius: 999px;
+  font-variant-numeric: tabular-nums;
 }
 
 .cat-desc {
   margin: 0;
   font-size: 13.5px;
   color: var(--ink-muted);
+  max-width: 65ch;
 }
 
 .tool-grid {
@@ -636,7 +621,7 @@ body {
   border-radius: 10px;
   text-decoration: none;
   color: inherit;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms var(--ease-out);
 }
 
 .tool-card.is-hidden {
@@ -645,7 +630,12 @@ body {
 
 .tool-card:hover {
   border-color: var(--accent);
-  background: #fcfdff;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  transform: translateY(-2px);
+}
+
+.tool-card:active {
+  transform: scale(0.985);
 }
 
 .tool-card-top {
@@ -668,7 +658,7 @@ body {
   flex-shrink: 0;
   font-size: 11px;
   font-weight: 600;
-  color: var(--ink-secondary);
+  color: var(--navy);
   background: var(--surface-raised);
   padding: 2px 7px;
   border-radius: 5px;
@@ -693,12 +683,6 @@ body {
   border-top: 1px solid var(--hairline);
 }
 
-.tool-card-go {
-  color: var(--accent);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
 .hub-empty {
   display: none;
   text-align: center;
@@ -706,7 +690,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--hairline);
   border-radius: 12px;
-  color: var(--ink-muted);
+  color: var(--ink-secondary);
   margin-bottom: 36px;
 }
 
@@ -714,9 +698,32 @@ body {
   display: block;
 }
 
+.hub-empty-reset {
+  margin-top: 12px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, transform 140ms var(--ease-out);
+}
+
+.hub-empty-reset:hover {
+  background: var(--surface-raised);
+}
+
+.hub-empty-reset:active {
+  transform: scale(0.97);
+}
+
 /* Editorial Guide Section */
 .guide-section {
-  margin-top: 48px;
+  margin-top: 44px;
   background: var(--surface);
   border: 1px solid var(--hairline);
   border-radius: 14px;
@@ -727,12 +734,14 @@ body {
   margin: 0 0 8px;
   font-size: 20px;
   font-weight: 700;
+  letter-spacing: -0.015em;
 }
 
 .guide-lead {
   margin: 0 0 24px;
   color: var(--ink-secondary);
   font-size: 14.5px;
+  max-width: 65ch;
 }
 
 .guide-grid {
@@ -760,6 +769,7 @@ body {
   font-size: 13.5px;
   color: var(--ink-secondary);
   line-height: 1.65;
+  max-width: 65ch;
 }
 
 .faq-list {
@@ -789,14 +799,14 @@ body {
   font-size: 13.5px;
   color: var(--ink-secondary);
   line-height: 1.6;
+  max-width: 65ch;
 }
 
 @media (max-width: 960px) {
   .hub-hero-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 24px;
   }
-  .featured-grid,
   .tool-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -806,7 +816,6 @@ body {
   .hub-hero {
     padding: 28px 0 24px;
   }
-  .featured-grid,
   .tool-grid,
   .guide-grid {
     grid-template-columns: 1fr;
@@ -820,6 +829,18 @@ body {
   .guide-section {
     padding: 22px 16px;
   }
+  .quick-row-meta {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quick-row,
+  .tool-card,
+  .hub-tab,
+  .row-chevron {
+    transition: none !important;
+  }
 }
 </style>
 </head>
@@ -830,7 +851,7 @@ body {
     <div class="yt-gnb-left">
       <a href="/" class="yt-brand"><span class="yt-brand-mark">Y</span>YourTools</a>
       <div class="yt-breadcrumb">
-        <span>·</span>
+        <span>/</span>
         <span class="yt-breadcrumb-current">yourtools.co.kr</span>
       </div>
     </div>
@@ -847,36 +868,19 @@ body {
   <div class="hub-container">
     <div class="hub-hero-grid">
       <div>
-        <div class="hub-kicker">대한민국 생활·금융·세금 통합 웹 도구 포털</div>
-        <h1 class="hub-title">필요한 계산과 조회를 한곳에서 바로 확인하세요</h1>
-        <p class="hub-subtitle">연봉 실수령액, 중고차 감가상각·취등록세, 부동산 세금, 대출 DSR, 건강 자가진단, 전국 물때표까지 31가지 도구를 회원가입 없이 브라우저에서 즉시 사용할 수 있습니다.</p>
-      </div>
-      <div class="hub-stats-box" aria-label="포털 현황">
-        <div class="hub-stat-item">
-          <span class="hub-stat-val">31종</span>
-          <span class="hub-stat-label">통합 제공 도구</span>
-        </div>
-        <div class="hub-stat-item">
-          <span class="hub-stat-val">8개</span>
-          <span class="hub-stat-label">전문 카테고리</span>
-        </div>
-        <div class="hub-stat-item">
-          <span class="hub-stat-val">0원</span>
-          <span class="hub-stat-label">무료·비저장 연산</span>
-        </div>
-      </div>
-    </div>
+        <h1 class="hub-title">일상과 재테크에 필요한 31가지 웹 도구</h1>
+        <p class="hub-subtitle">연봉 실수령액, 중고차 시세·취등록세, 부동산 세금, 대출 DSR, 건강 자가진단, 전국 물때표까지 회원가입이나 설치 없이 브라우저에서 즉시 계산하고 조회할 수 있습니다.</p>
 
-    <div class="hub-controls">
-      <div class="hub-search-row">
-        <span class="hub-search-icon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </span>
-        <input type="search" id="hubSearch" class="hub-search-input" placeholder="도구 이름이나 키워드 검색 (예: 연봉, 취득세, DSR, 물때표, 사주, 레시피)" aria-label="도구 검색">
-        <span class="hub-search-kbd">Ctrl + K</span>
-      </div>
-      <div class="hub-tabs" id="hubTabs" role="tablist" aria-label="카테고리 필터">
-        <button type="button" class="hub-tab is-active" data-cat="all">전체 <span class="hub-tab-count">31</span></button>
+        <div class="hub-search-row">
+          <span class="hub-search-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input type="search" id="hubSearch" class="hub-search-input" placeholder="도구 이름이나 키워드 검색 (예: 연봉, 취득세, DSR, 물때표, 사주)" aria-label="도구 검색">
+          <span class="hub-search-kbd">Ctrl + K</span>
+        </div>
+
+        <div class="hub-tabs" id="hubTabs" role="tablist" aria-label="카테고리 필터">
+          <button type="button" class="hub-tab is-active" data-cat="all">전체 <span class="hub-tab-count">31</span></button>
           <button type="button" class="hub-tab" data-cat="finance">금융·투자 <span class="hub-tab-count">9</span></button>
           <button type="button" class="hub-tab" data-cat="work">직장·급여 <span class="hub-tab-count">6</span></button>
           <button type="button" class="hub-tab" data-cat="realestate">부동산·세금 <span class="hub-tab-count">3</span></button>
@@ -885,7 +889,80 @@ body {
           <button type="button" class="hub-tab" data-cat="nature">날씨·자연 <span class="hub-tab-count">2</span></button>
           <button type="button" class="hub-tab" data-cat="food">요리·레시피 <span class="hub-tab-count">3</span></button>
           <button type="button" class="hub-tab" data-cat="fortune">사주·타로 <span class="hub-tab-count">2</span></button>
+        </div>
       </div>
+
+      <aside class="quick-panel" id="featuredSection" aria-label="주요 도구 바로가기">
+        <div class="quick-panel-head">
+          <h2 class="quick-panel-title">주요 도구 바로실행</h2>
+          <span class="quick-panel-sub">대표 6종</span>
+        </div>
+        <div class="quick-list">
+
+          <a href="/loan-calculator" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">대출 이자 계산기</span>
+              <span class="quick-row-meta">원리금·원금·만기일시</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+
+          <a href="/dsr-calculator" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">DSR 대출 한도 계산기</span>
+              <span class="quick-row-meta">스트레스 DSR 반영</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+
+          <a href="/salary-calculator" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">연봉 실수령액 계산기</span>
+              <span class="quick-row-meta">4대보험·세금 반영</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+
+          <a href="/year-end-settlement" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">직장인 연말정산 절세 계산기</span>
+              <span class="quick-row-meta">환급·추가납부 진단</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+
+          <a href="/real-estate-tax" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">부동산 취득세·양도세·증여세 계산기</span>
+              <span class="quick-row-meta">취득·양도·증여</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+
+          <a href="/used-car-calculator" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">중고차 시세 감가상각 &amp; 취등록세 계산기</span>
+              <span class="quick-row-meta">딜러 매입가·시가표준액</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+
+          <a href="/tide-table" class="quick-row">
+            <span class="quick-row-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <span class="quick-row-main">
+              <span class="quick-row-name">바다나비 전국 물때표 &amp; 실시간 바다 날씨</span>
+              <span class="quick-row-meta">58개 항포구·해루질</span>
+            </span>
+            <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+      </aside>
     </div>
   </div>
 </header>
@@ -893,118 +970,34 @@ body {
 <main class="hub-main">
   <div class="hub-container">
 
-    <section class="featured-section" id="featuredSection">
-      <div class="section-heading">
-        <h2>자주 찾는 핵심 도구</h2>
-        <span>일상과 재테크에서 가장 많이 활용되는 대표 6종</span>
+
+    <aside class="yt-ad-unit" id="yt-ad-top" data-yt-ad-key="top" data-yt-ad-state="idle" aria-label="상단 콘텐츠 광고">
+      <span class="yt-ad-unit-label">ADVERTISEMENT</span>
+      <div class="yt-ad-unit-box">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-4261136816135278"
+             data-ad-slot=""
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
       </div>
-      <div class="featured-grid">
-
-          <a href="/loan-calculator" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">금융·투자</span>
-              <span class="tool-basis-tag">원리금·원금·만기일시</span>
-            </div>
-            <h3 class="feat-title">대출 이자 계산기</h3>
-            <p class="feat-desc">상환 방식별 월 납입금, 총 이자 부담, 거치기간 포함 회차별 상환 스케줄을 비교합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/loan-calculator</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-
-          <a href="/dsr-calculator" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">금융·투자</span>
-              <span class="tool-basis-tag">스트레스 DSR 반영</span>
-            </div>
-            <h3 class="feat-title">DSR 대출 한도 계산기</h3>
-            <p class="feat-desc">연소득과 기존 대출 원리금을 반영해 스트레스 DSR 기준 추가 대출 가능 한도를 산출합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/dsr-calculator</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-
-          <a href="/salary-calculator" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">직장·급여</span>
-              <span class="tool-basis-tag">4대보험·세금 반영</span>
-            </div>
-            <h3 class="feat-title">연봉 실수령액 계산기</h3>
-            <p class="feat-desc">비과세 식대와 부양가족 수를 반영한 월 예상 실수령액과 4대보험 공제 내역을 계산합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/salary-calculator</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-
-          <a href="/year-end-settlement" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">직장·급여</span>
-              <span class="tool-basis-tag">환급·추가납부 진단</span>
-            </div>
-            <h3 class="feat-title">직장인 연말정산 절세 계산기</h3>
-            <p class="feat-desc">총급여, 기납부세액, 카드 소비 비율, 연금·의료비·월세 공제를 입력해 환급액을 시뮬레이션합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/year-end-settlement</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-
-          <a href="/real-estate-tax" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">부동산·세금</span>
-              <span class="tool-basis-tag">취득·양도·증여</span>
-            </div>
-            <h3 class="feat-title">부동산 취득세·양도세·증여세 계산기</h3>
-            <p class="feat-desc">주택 수와 조정지역 여부에 따른 취득세, 장기보유특별공제 반영 양도세, 증여세를 계산합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/real-estate-tax</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-
-          <a href="/used-car-calculator" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">자동차</span>
-              <span class="tool-basis-tag">딜러 매입가·시가표준액</span>
-            </div>
-            <h3 class="feat-title">중고차 시세 감가상각 &amp; 취등록세 계산기</h3>
-            <p class="feat-desc">국산·수입 세부 세대 모델별 딜러 매입가·소매 시세와 법정 취등록세·공채 비용을 계산합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/used-car-calculator</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-
-          <a href="/tide-table" class="feat-card">
-            <div class="feat-top">
-              <span class="tool-cat-tag">날씨·자연</span>
-              <span class="tool-basis-tag">58개 항포구·해루질</span>
-            </div>
-            <h3 class="feat-title">바다나비 전국 물때표 &amp; 실시간 바다 날씨</h3>
-            <p class="feat-desc">서해·남해·동해·제주 58개 주요 항포구의 일별/주간/월간 만조·간조 시각과 물때표를 조회합니다.</p>
-            <div class="feat-foot">
-              <span class="feat-url">/tide-table</span>
-              <span class="feat-arrow" aria-hidden="true">바로가기 →</span>
-            </div>
-          </a>
-      </div>
-    </section>
+    </aside>
 
     <div id="hubEmpty" class="hub-empty">
-      일치하는 도구가 없습니다. 검색어를 지우거나 다른 카테고리를 선택해 보세요.
+      <div>일치하는 도구가 없습니다. 검색어를 바꾸거나 전체 목록으로 돌아가 보세요.</div>
+      <button type="button" class="hub-empty-reset" id="hubResetBtn">전체 도구 다시 보기</button>
     </div>
 
     <div id="catalogSections">
 
       <section class="cat-section" id="cat-finance" data-cat-section="finance">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">금융 · 투자 <span class="cat-count">9</span></h2>
-            <p class="cat-desc">대출, DSR, 예적금, 복리 은퇴, 배당, 해외주식 세금, 금리 일정</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <h2 class="cat-title">금융 · 투자</h2>
+            <span class="cat-count">9</span>
           </div>
+          <p class="cat-desc">대출, DSR, 예적금, 복리 은퇴, 배당, 해외주식 세금, 금리 일정</p>
         </div>
         <div class="tool-grid">
 
@@ -1016,7 +1009,7 @@ body {
               <p class="tool-card-desc">상환 방식별 월 납입금, 총 이자 부담, 거치기간 포함 회차별 상환 스케줄을 비교합니다.</p>
               <div class="tool-card-meta">
                 <span>원리금균등·원금균등·만기일시 상환 산식</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1028,7 +1021,7 @@ body {
               <p class="tool-card-desc">연소득과 기존 대출 원리금을 반영해 스트레스 DSR 기준 추가 대출 가능 한도를 산출합니다.</p>
               <div class="tool-card-meta">
                 <span>1금융권 40% · 2금융권 50% 규제 기준</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1040,7 +1033,7 @@ body {
               <p class="tool-card-desc">예치금·월 납입액·금리에 따른 단리/월복리 세전·세후 실수령액과 절세 효과를 비교합니다.</p>
               <div class="tool-card-meta">
                 <span>일반과세 15.4% · 세금우대 1.4% · 비과세 0%</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1052,7 +1045,7 @@ body {
               <p class="tool-card-desc">초기 자본과 월 적립액, 목표 수익률로 은퇴 목표 자금 도달 시점과 실질 구매력을 예측합니다.</p>
               <div class="tool-card-meta">
                 <span>월 복리 적립 · 72의 법칙 · 인플레이션 보정</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1064,7 +1057,7 @@ body {
               <p class="tool-card-desc">과거 특정 연도 금액의 현재 실질 가치와 미래 물가상승률에 따른 구매력 변화를 환산합니다.</p>
               <div class="tool-card-meta">
                 <span>통계청·한국은행 소비자물가지수(CPI) 시계열</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1076,7 +1069,7 @@ body {
               <p class="tool-card-desc">보유 수량과 주당 배당금으로 세후 월 배당 수령액과 배당 재투자 복리 성장을 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>국내 15.4% · 미국 15% · 금융소득종합과세</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1088,7 +1081,7 @@ body {
               <p class="tool-card-desc">미국 등 해외주식 매도 차익, 수수료, 손익통산 및 환차익을 반영한 예상 양도세를 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>소득세법 기본공제 250만원 · 지방소득세 포함 22%</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1100,7 +1093,7 @@ body {
               <p class="tool-card-desc">추가 매수 시 변경되는 평균 매수단가와 목표 평단에 맞추기 위한 필요 수량·금액을 구합니다.</p>
               <div class="tool-card-meta">
                 <span>가중평균 매수단가 · 목표 수익률 역산</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1112,7 +1105,7 @@ body {
               <p class="tool-card-desc">주요국 기준금리 발표일과 미국 CPI·고용지표·가상자산 정책 일정을 D-Day로 추적합니다.</p>
               <div class="tool-card-meta">
                 <span>한국은행 금통위 · 미 연준 FOMC · ECB · BOJ</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1120,10 +1113,12 @@ body {
 
       <section class="cat-section" id="cat-work" data-cat-section="work">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">직장 · 급여 · 노무 <span class="cat-count">6</span></h2>
-            <p class="cat-desc">연봉 실수령액, 주휴수당, 연차, 퇴직금, 실업급여, 연말정산</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <h2 class="cat-title">직장 · 급여 · 노무</h2>
+            <span class="cat-count">6</span>
           </div>
+          <p class="cat-desc">연봉 실수령액, 주휴수당, 연차, 퇴직금, 실업급여, 연말정산</p>
         </div>
         <div class="tool-grid">
 
@@ -1135,7 +1130,7 @@ body {
               <p class="tool-card-desc">비과세 식대와 부양가족 수를 반영한 월 예상 실수령액과 4대보험 공제 내역을 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>국민연금·건강보험·고용보험·근로소득 간이세액표</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1147,7 +1142,7 @@ body {
               <p class="tool-card-desc">시급·근무시간·5인 이상 여부·야간/연장/휴일 가산과 3.3% 또는 4대보험 공제를 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>근로기준법 제55·56조 · 주 15시간 이상 주휴수당</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1159,7 +1154,7 @@ body {
               <p class="tool-card-desc">입사일 기준과 회계연도 기준 발생 연차를 비교하고 미사용 연차수당 예상액을 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>근로기준법 제60조 연차유급휴가 산정 기준</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1171,7 +1166,7 @@ body {
               <p class="tool-card-desc">최근 3개월 급여, 상여금, 연차수당을 반영한 세전 퇴직금과 IRP 절세 후 실수령액을 산출합니다.</p>
               <div class="tool-card-meta">
                 <span>근로자퇴직급여 보장법 · 근속연수공제·환산급여</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1183,7 +1178,7 @@ body {
               <p class="tool-card-desc">퇴사 전 급여와 나이, 고용보험 가입기간을 기준으로 1일 구직급여와 총 수급액을 산출합니다.</p>
               <div class="tool-card-meta">
                 <span>고용보험법 연령 및 피보험기간별 지급일수 기준</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1195,7 +1190,7 @@ body {
               <p class="tool-card-desc">총급여, 기납부세액, 카드 소비 비율, 연금·의료비·월세 공제를 입력해 환급액을 시뮬레이션합니다.</p>
               <div class="tool-card-meta">
                 <span>소득세법 인적·신용카드·연금저축·월세 세액공제</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1203,10 +1198,12 @@ body {
 
       <section class="cat-section" id="cat-realestate" data-cat-section="realestate">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">부동산 · 세금 <span class="cat-count">3</span></h2>
-            <p class="cat-desc">취득세·양도세·증여세, 중개수수료, 전월세 전환율</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+            <h2 class="cat-title">부동산 · 세금</h2>
+            <span class="cat-count">3</span>
           </div>
+          <p class="cat-desc">취득세·양도세·증여세, 중개수수료, 전월세 전환율</p>
         </div>
         <div class="tool-grid">
 
@@ -1218,7 +1215,7 @@ body {
               <p class="tool-card-desc">주택 수와 조정지역 여부에 따른 취득세, 장기보유특별공제 반영 양도세, 증여세를 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>지방세법·소득세법 주택 수 및 보유기간 기준</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1230,7 +1227,7 @@ body {
               <p class="tool-card-desc">주택·오피스텔·상가 매매/전세/월세 거래금액과 부가세 포함 최대 중개보수를 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>공인중개사법 시행규칙 구간별 법정 상한요율</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1242,7 +1239,7 @@ body {
               <p class="tool-card-desc">보증금 증감에 따른 적정 월세와 대출이자 대비 전세·월세 거주 유불리를 비교합니다.</p>
               <div class="tool-card-meta">
                 <span>주택임대차보호법 법정 상한(기준금리+2%)</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1250,10 +1247,12 @@ body {
 
       <section class="cat-section" id="cat-auto" data-cat-section="auto">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">자동차 · 모빌리티 <span class="cat-count">4</span></h2>
-            <p class="cat-desc">중고차 시세·감가상각, 취등록세, 자동차세 연납, 전기차 TCO</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+            <h2 class="cat-title">자동차 · 모빌리티</h2>
+            <span class="cat-count">4</span>
           </div>
+          <p class="cat-desc">중고차 시세·감가상각, 취등록세, 자동차세 연납, 전기차 TCO</p>
         </div>
         <div class="tool-grid">
 
@@ -1265,7 +1264,7 @@ body {
               <p class="tool-card-desc">국산·수입 세부 세대 모델별 딜러 매입가·소매 시세와 법정 취등록세·공채 비용을 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>행정안전부 시가표준액 잔가율 · 지방세법 취득세</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1277,7 +1276,7 @@ body {
               <p class="tool-card-desc">신차·중고차 취득세 및 채권 할인 비용과 오토론 할부 원금·월 납입 스케줄을 함께 산출합니다.</p>
               <div class="tool-card-meta">
                 <span>승용 7% · 경차 4%(75만 감면) · 전기차 140만 감면</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1289,7 +1288,7 @@ body {
               <p class="tool-card-desc">배기량과 최초 등록연도를 바탕으로 연간 자동차세 및 1·3·6·9월 연납 시 할인 세액을 계산합니다.</p>
               <div class="tool-card-meta">
                 <span>배기량별 cc당 세액 · 3년차부터 연 5% 경감</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1301,18 +1300,32 @@ body {
               <p class="tool-card-desc">연간 주행거리와 충전/주유 단가를 반영해 친환경차와 내연기관 차량의 총소유비용을 비교합니다.</p>
               <div class="tool-card-meta">
                 <span>실구매가·보조금·충전/유류비·자동차세 10개년 비교</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
       </section>
 
+    <aside class="yt-ad-unit" id="yt-ad-mid" data-yt-ad-key="mid" data-yt-ad-state="idle" aria-label="중간 콘텐츠 광고">
+      <span class="yt-ad-unit-label">ADVERTISEMENT</span>
+      <div class="yt-ad-unit-box">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-4261136816135278"
+             data-ad-slot=""
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+      </div>
+    </aside>
+
       <section class="cat-section" id="cat-health" data-cat-section="health">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">건강 · 라이프 <span class="cat-count">2</span></h2>
-            <p class="cat-desc">102종 공인 심리·건강 자가진단, 얼굴형별 안경 추천</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+            <h2 class="cat-title">건강 · 라이프</h2>
+            <span class="cat-count">2</span>
           </div>
+          <p class="cat-desc">102종 공인 심리·건강 자가진단, 얼굴형별 안경 추천</p>
         </div>
         <div class="tool-grid">
 
@@ -1324,7 +1337,7 @@ body {
               <p class="tool-card-desc">우울(PHQ-9), 불안(GAD-7), 성인 ADHD, 수면, 번아웃, 신체 건강 등 102가지 척도를 자가 점검합니다.</p>
               <div class="tool-card-meta">
                 <span>보건복지부·WHO 공인 자가진단 문항 및 채점 기준</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1336,7 +1349,7 @@ body {
               <p class="tool-card-desc">얼굴형, 피부 톤, 도수·착용 목적에 맞는 안경테 형태와 브릿지·렌즈 사이즈 기준을 안내합니다.</p>
               <div class="tool-card-meta">
                 <span>얼굴형·이목구비 비율 기반 프레임 매칭 가이드</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1344,10 +1357,12 @@ body {
 
       <section class="cat-section" id="cat-nature" data-cat-section="nature">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">날씨 · 자연 · 레저 <span class="cat-count">2</span></h2>
-            <p class="cat-desc">전국 58개 항포구 물때표, 실시간 미세먼지 위성 지도</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <h2 class="cat-title">날씨 · 자연 · 레저</h2>
+            <span class="cat-count">2</span>
           </div>
+          <p class="cat-desc">전국 58개 항포구 물때표, 실시간 미세먼지 위성 지도</p>
         </div>
         <div class="tool-grid">
 
@@ -1359,7 +1374,7 @@ body {
               <p class="tool-card-desc">서해·남해·동해·제주 58개 주요 항포구의 일별/주간/월간 만조·간조 시각과 물때표를 조회합니다.</p>
               <div class="tool-card-meta">
                 <span>음력 물때(7·8물 체계) · 만조/간조 · 해루질 골든타임</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1371,7 +1386,7 @@ body {
               <p class="tool-card-desc">전국 주요 시·도별 미세먼지·초미세먼지 대기질 현황과 야외활동 등급 가이드를 한눈에 봅니다.</p>
               <div class="tool-card-meta">
                 <span>전국 권역별 대기질 등급 · 초미세먼지 가이드</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1379,10 +1394,12 @@ body {
 
       <section class="cat-section" id="cat-food" data-cat-section="food">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">요리 · 레시피 <span class="cat-count">3</span></h2>
-            <p class="cat-desc">황금 레시피 계량, 식재료 궁합 백과, 라면 조합 가이드</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
+            <h2 class="cat-title">요리 · 레시피</h2>
+            <span class="cat-count">3</span>
           </div>
+          <p class="cat-desc">황금 레시피 계량, 식재료 궁합 백과, 라면 조합 가이드</p>
         </div>
         <div class="tool-grid">
 
@@ -1394,7 +1411,7 @@ body {
               <p class="tool-card-desc">한식·집밥·안주 인기 메뉴의 실패 없는 계량 비율과 인분 수 맞춤 재료 목록을 제공합니다.</p>
               <div class="tool-card-meta">
                 <span>인분별 재료 계량 자동 환산 · 조리 단계 타이머</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1406,7 +1423,7 @@ body {
               <p class="tool-card-desc">식재료를 선택하면 영양 흡수율을 높이는 궁합 음식과 함께 피해야 할 상극 조합을 알려줍니다.</p>
               <div class="tool-card-meta">
                 <span>영양소 흡수 시너지 및 상극 식재료 조합 정리</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1418,7 +1435,7 @@ body {
               <p class="tool-card-desc">맵기 조절, 치즈·크림 조합 등 인기 라면 꿀조합 레시피와 재료 비율, 조리 팁을 정리했습니다.</p>
               <div class="tool-card-meta">
                 <span>불닭·짜파게티·신라면 등 변형 레시피 모음</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1426,10 +1443,12 @@ body {
 
       <section class="cat-section" id="cat-fortune" data-cat-section="fortune">
         <div class="cat-head">
-          <div>
-            <h2 class="cat-title">사주 · 타로 <span class="cat-count">2</span></h2>
-            <p class="cat-desc">24절기 정통 만세력 사주팔자, 78장 라이더-웨이트 타로</p>
+          <div class="cat-title-row">
+            <span class="cat-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+            <h2 class="cat-title">사주 · 타로</h2>
+            <span class="cat-count">2</span>
           </div>
+          <p class="cat-desc">24절기 정통 만세력 사주팔자, 78장 라이더-웨이트 타로</p>
         </div>
         <div class="tool-grid">
 
@@ -1441,7 +1460,7 @@ body {
               <p class="tool-card-desc">생년월일시로 사주팔자 4주 8자, 일주론, 오행 분포, 신살 및 세운 풀이를 확인합니다.</p>
               <div class="tool-card-meta">
                 <span>24절기 천문 기준 · 십성·십이운성·오행 균형</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
 
@@ -1453,7 +1472,7 @@ body {
               <p class="tool-card-desc">오늘의 운세, 연애·재회, 금전, 진로 고민에 맞춘 카드 뽑기와 상세 상징 풀이를 제공합니다.</p>
               <div class="tool-card-meta">
                 <span>라이더-웨이트 정/역방향 상징 해석 및 카드 도감</span>
-                <span class="tool-card-go">열기 →</span>
+                <svg class="row-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </a>
         </div>
@@ -1489,10 +1508,23 @@ body {
         </div>
         <div class="faq-item">
           <h3>개정 세법이나 오류를 발견하면 어디로 제보하나요?</h3>
-          <p><a href="/contact" style="color:#1d4ed8;">문의하기 페이지</a> 또는 운영 이메일(aringding@naver.com)로 해당 도구 주소와 내용을 보내주시면 확인 후 신속히 업데이트합니다.</p>
+          <p><a href="/contact" style="color:#2563eb;text-underline-offset:3px;">문의하기 페이지</a> 또는 운영 이메일(aringding@naver.com)로 해당 도구 주소와 내용을 보내주시면 확인 후 신속히 업데이트합니다.</p>
         </div>
       </div>
     </section>
+
+
+    <aside class="yt-ad-unit" id="yt-ad-bottom" data-yt-ad-key="bottom" data-yt-ad-state="idle" aria-label="하단 콘텐츠 광고">
+      <span class="yt-ad-unit-label">ADVERTISEMENT</span>
+      <div class="yt-ad-unit-box">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-4261136816135278"
+             data-ad-slot=""
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+      </div>
+    </aside>
 
   </div>
 </main>
@@ -1521,18 +1553,15 @@ body {
 (function () {
   var searchInput = document.getElementById('hubSearch');
   var tabsWrap = document.getElementById('hubTabs');
-  var featuredSec = document.getElementById('featuredSection');
   var emptyEl = document.getElementById('hubEmpty');
+  var resetBtn = document.getElementById('hubResetBtn');
   var sections = document.querySelectorAll('[data-cat-section]');
-  var cards = document.querySelectorAll('.tool-card');
   var activeCat = 'all';
 
   function applyFilter() {
     var q = (searchInput.value || '').trim().toLowerCase();
-    var isFiltered = q.length > 0 || activeCat !== 'all';
-    featuredSec.style.display = isFiltered ? 'none' : '';
-
     var visibleTotal = 0;
+
     sections.forEach(function (sec) {
       var secCat = sec.getAttribute('data-cat-section');
       var secVisible = 0;
@@ -1567,12 +1596,43 @@ body {
 
   searchInput.addEventListener('input', applyFilter);
 
-  // Support ?q= query parameter from WebSite SearchAction
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      searchInput.value = '';
+      activeCat = 'all';
+      tabsWrap.querySelectorAll('.hub-tab').forEach(function (b) {
+        b.classList.toggle('is-active', b.getAttribute('data-cat') === 'all');
+      });
+      applyFilter();
+      searchInput.focus();
+    });
+  }
+
   var params = new URLSearchParams(window.location.search);
   if (params.get('q')) {
     searchInput.value = params.get('q');
     applyFilter();
   }
+
+  // Google AdSense manual ad unit slots (paste 10-digit unit IDs after approval; Auto Ads runs automatically via <head>)
+  var YT_AD_SLOTS = {
+    top: '',
+    mid: '',
+    bottom: ''
+  };
+
+  Object.keys(YT_AD_SLOTS).forEach(function (key) {
+    var slotId = YT_AD_SLOTS[key];
+    var wrap = document.getElementById('yt-ad-' + key);
+    if (!wrap || !slotId) return;
+    var ins = wrap.querySelector('ins.adsbygoogle');
+    if (!ins) return;
+    ins.setAttribute('data-ad-slot', slotId);
+    wrap.setAttribute('data-yt-ad-state', 'active');
+    try {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    } catch (e) {}
+  });
 })();
 </script>
 </body>

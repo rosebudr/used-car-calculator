@@ -34,7 +34,7 @@
         var catName = categoriesMap[currentTool.category] ? categoriesMap[currentTool.category].name : '추천 도구';
         relatedHost.innerHTML =
           '<div class="yt-related-block">' +
-            '<h2 class="yt-related-title">' + catName + ' 관련 도구 더 보기</h2>' +
+            '<h2 class="yt-related-title">' + catName + ' 관련 도구</h2>' +
             '<div class="yt-related-grid">' +
               related.map(function (t) {
                 return '<a class="yt-related-card" href="/' + t.slug + '">' +
@@ -61,7 +61,7 @@
     backdrop.innerHTML =
       '<div class="yt-drawer-panel">' +
         '<div class="yt-drawer-head">' +
-          '<input type="search" class="yt-drawer-search" id="yt-drawer-search" placeholder="도구 이름 또는 키워드 검색 (예: 연봉, 취등록세, 물때표, 사주)">' +
+          '<input type="search" class="yt-drawer-search" id="yt-drawer-search" placeholder="도구 이름 또는 키워드 검색 (예: 연봉, 취득세, 물때표, 사주)">' +
           '<button type="button" class="yt-drawer-close" id="yt-drawer-close" aria-label="닫기">&times;</button>' +
         '</div>' +
         '<div class="yt-drawer-cats" id="yt-drawer-cats"></div>' +
@@ -105,7 +105,7 @@
       });
 
       if (list.length === 0) {
-        bodyWrap.innerHTML = '<div style="grid-column:1/-1;padding:32px 12px;text-align:center;color:#64748b;">검색 결과가 없습니다. 다른 키워드로 입력해 보세요.</div>';
+        bodyWrap.innerHTML = '<div style="grid-column:1/-1;padding:32px 12px;text-align:center;color:#64748b;">일치하는 도구가 없습니다. 다른 키워드로 검색해 보세요.</div>';
         return;
       }
 
@@ -122,34 +122,41 @@
       }).join('');
     }
 
-    function openDrawer() {
-      backdrop.classList.add('yt-open');
+    function openDrawer(instant) {
+      if (instant) backdrop.classList.add('yt-instant');
+      else backdrop.classList.remove('yt-instant');
       renderCats();
       renderTools();
-      setTimeout(function () { searchInput.focus(); }, 30);
+      backdrop.classList.add('yt-open');
+      setTimeout(function () { searchInput.focus(); }, instant ? 0 : 30);
     }
 
-    function closeDrawer() {
+    function closeDrawer(instant) {
+      if (instant) backdrop.classList.add('yt-instant');
+      else backdrop.classList.remove('yt-instant');
       backdrop.classList.remove('yt-open');
     }
 
     document.querySelectorAll('[data-yt-open-drawer]').forEach(function (btn) {
-      btn.addEventListener('click', openDrawer);
+      btn.addEventListener('click', function () { openDrawer(false); });
     });
 
-    closeBtn.addEventListener('click', closeDrawer);
+    closeBtn.addEventListener('click', function () { closeDrawer(false); });
     backdrop.addEventListener('click', function (e) {
-      if (e.target === backdrop) closeDrawer();
+      if (e.target === backdrop) closeDrawer(false);
     });
     searchInput.addEventListener('input', function () {
       searchTerm = searchInput.value;
       renderTools();
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && backdrop.classList.contains('yt-open')) closeDrawer();
+      if (e.key === 'Escape' && backdrop.classList.contains('yt-open')) {
+        closeDrawer(true);
+      }
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        openDrawer();
+        if (backdrop.classList.contains('yt-open')) closeDrawer(true);
+        else openDrawer(true);
       }
     });
   }
