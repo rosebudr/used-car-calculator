@@ -1705,7 +1705,7 @@ footer.global-footer {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1724,12 +1724,13 @@ footer.global-footer {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 배너 광고 ─── -->
 
 
@@ -1737,36 +1738,7 @@ footer.global-footer {
 
 
 <!-- ─── 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title" style="display:none;">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="광고창 닫기">✕</button>
-    <div class="welcome-icon-ring">💵</div>
-    <h3 id="welcome-modal-title"><span class="auto-year-dual">2026/2027</span> 배당금·배당수익률 정밀 계산기</h3>
-    <p>국내 15.4%·미국 15.0% 배당세 및 금융소득종합과세(2,000만원) 법정 세율이 적용된 최신 금융 계산기입니다.</p>
 
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
-      
-      <div class="welcome-ad-promo-inner">
-        <div class="promo-icon">🏛️</div>
-        <div class="promo-title">ISA & 연금저축 배당소득세 비과세 혜택</div>
-        <div class="promo-sub">일반형 200만 원, 서민형 400만 원까지 세금 0원! 초과분 9.9% 분리과세 절세법 확인</div>
-      </div>
-    </div>
-
-    <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
-      계산기 바로 시작하기
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="chk-hide-today">
-        <span>오늘 하루 보지 않기</span>
-      </label>
-      <button type="button" style="color:#64748b; font-size:12px;" onclick="closeWelcomeModal()">닫기</button>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 상단 글로벌 네비게이션 ─── -->
 <nav class="top-navbar" aria-label="상단 메뉴">
@@ -3271,7 +3243,7 @@ setInterval(updateDynamicYears, 60000);
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

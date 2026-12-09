@@ -1795,7 +1795,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1814,12 +1814,13 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600 윙 배너) ─── -->
 
 
@@ -1882,22 +1883,7 @@ body {
 <main class="main-wrapper" id="calculator-area">
 
   <!-- 상단 가로 반응형 광고 배너 (728x90) -->
-  <div class="ad-banner-box">
-    <div class="ad-tag">SPONSORED ADVERTISEMENT</div>
-    <!-- 구글 애드센스 상단 반응형 슬롯 -->
-    
-    <!-- 대체 상단 배너 디자인 -->
-    <div class="ad-banner-placeholder-h">
-      <div class="ad-banner-left">
-        <div class="icon">💡</div>
-        <div>
-          <div class="ad-banner-title">주담대 금리 0.1%p만 낮춰도 30년 이자 수천만 원 절약!</div>
-          <div class="ad-banner-subtitle">주요 시중은행 고정·변동금리 특판 상품 및 한도 우대 조건 비교</div>
-        </div>
-      </div>
-      <button class="ad-banner-btn" onclick="scrollToCalc()">실시간 금리 적용</button>
-    </div>
-  </div>
+  
 
   <!-- 계산 모드 탭 전환 (모드 1: 최대 대출 가능 한도 역산 / 모드 2: DSR 비율 판정) -->
   <div class="calc-mode-tabs" role="tablist">
@@ -2281,20 +2267,7 @@ body {
   </div>
 
   <!-- 결과 카드 하단 인피드 광고 박스 (300x250) -->
-  <div class="ad-banner-box" style="margin: 32px 0;">
-    <div class="ad-tag">SPONSORED ADVERTISEMENT</div>
-    
-    <div class="ad-banner-placeholder-h">
-      <div class="ad-banner-left">
-        <div class="icon">📈</div>
-        <div>
-          <div class="ad-banner-title">기존 고금리 대출, 저금리 대환으로 DSR 낮추기</div>
-          <div class="ad-banner-subtitle">온라인 대환대출 인프라를 활용하여 월 납입 원리금을 줄이고 추가 한도 확보</div>
-        </div>
-      </div>
-      <button class="ad-banner-btn" onclick="scrollToCalc()">대환대출 시뮬레이션</button>
-    </div>
-  </div>
+  
 
   <!-- ─── 3. DSR 전문 심층 가이드 콘텐츠 (구글 애드센스 규정 충족 및 SEO 최적화) ─── -->
   <article class="guide-article-container" id="guide-area">
@@ -2566,20 +2539,7 @@ body {
   </article>
 
   <!-- 하단 수평 배너 광고 (728x90) -->
-  <div class="ad-banner-box">
-    <div class="ad-tag">SPONSORED ADVERTISEMENT</div>
-    
-    <div class="ad-banner-placeholder-h">
-      <div class="ad-banner-left">
-        <div class="icon">💼</div>
-        <div>
-          <div class="ad-banner-title">직장인·사업자를 위한 맞춤형 대출 금리 비교</div>
-          <div class="ad-banner-subtitle">신용점수 영향 없는 1분 안전 가심사 및 한도 조회</div>
-        </div>
-      </div>
-      <button class="ad-banner-btn" onclick="scrollToCalc()">대출 한도 재계산</button>
-    </div>
-  </div>
+  
 
   <!-- ─── 4. 자주 묻는 질문 FAQ 아코디언 ─── -->
   <section class="faq-section" id="faq-area">
@@ -2688,39 +2648,7 @@ body {
 </main>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <div class="welcome-icon-ring">🏦</div>
-    <h3>2026 DSR 대출한도 계산기</h3>
-    <p>
-      금융위원회 스트레스 DSR 2단계 규정 반영!<br>
-      내 연소득과 기존 부채 기준 최대 대출 가능액을 확인하세요.
-    </p>
 
-    <!-- 모달 광고 슬롯 -->
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
-      <!-- 구글 애드센스 모달 슬롯 -->
-      
-      <!-- 대체 모달 광고 -->
-      <div class="welcome-ad-promo-inner">
-        <div class="promo-icon">📊</div>
-        <div>
-          <div class="promo-title">2026 주택담보대출 금리 인하 비교</div>
-          <div class="promo-sub">시중 은행별 최저금리 및 우대금리 조건 무료 확인</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="dont-show-today"> 오늘 하루 보지 않기
-      </label>
-      <button type="button" class="ad-banner-btn" style="padding: 6px 14px;" onclick="closeWelcomeModal()">계산기 바로가기</button>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 개인정보처리방침 모달 ─── -->
 <div class="policy-modal-overlay" id="privacy-modal">
@@ -3372,7 +3300,7 @@ try {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

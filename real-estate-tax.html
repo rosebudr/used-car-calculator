@@ -1424,7 +1424,7 @@ footer.global-footer {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1443,12 +1443,13 @@ footer.global-footer {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- 데스크톱 좌측 스카이스크래퍼 광고 배너 (160x600) -->
 
 
@@ -2294,32 +2295,7 @@ footer.global-footer {
 </section>
 
 <!-- 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) -->
-<div class="welcome-ad-overlay" id="welcome-modal" style="display: none;">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeAd();">&times;</button>
-    <div class="welcome-icon-ring">🏢</div>
-    <h3>부동산 세금 정밀 계산 포털에 오신 것을 환영합니다!</h3>
-    <p><span class="auto-year-current">2026</span>년 최신 개정 세법을 반영한 취득세, 양도세, 증여세 무료 시뮬레이터입니다.</p>
 
-    <!-- 모달 내 배너 광고 슬롯 -->
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED PROMOTION</span>
-      <div class="welcome-promo-content">
-        <div class="welcome-promo-title">🔥 1금융권 주택담보대출 최저금리 실시간 비교</div>
-        <div class="welcome-promo-desc">매매 잔금 및 대환 대출 금리 0.3%p 우대 쿠폰 & 한도 무료 확인</div>
-        <a href="#" class="welcome-promo-btn" onclick="alert('제휴 금융 포털로 연결됩니다.'); return false;">우대금리 조회하기</a>
-      </div>
-    </div>
-
-    <div class="welcome-modal-footer">
-      <label class="custom-checkbox-label" for="modal-today-close">
-        <input type="checkbox" id="modal-today-close">
-        <span style="font-size: 11.5px; color: #64748b;">오늘 하루 보지 않기</span>
-      </label>
-      <button type="button" class="btn-close-modal" onclick="closeWelcomeAd();">계산기 이용하기</button>
-    </div>
-  </div>
-</div>
 
 <!-- 글로벌 푸터 -->
 <footer class="global-footer">
@@ -2332,8 +2308,7 @@ footer.global-footer {
       <a href="sitemap.xml">사이트맵</a>
     </div>
     <p>
-      상호명: 부동산 세무 금융 리서치 | 사업자등록번호: 000-00-00000 | 책임자: 세무정보팀<br>
-      주소: 서울특별시 강남구 테헤란로 금융세무센터 12층 | 이메일: aringding@naver.com
+      운영: YourTools (yourtools.co.kr) | 문의: aringding@naver.com
     </p>
     <div class="footer-disclaimer">
       [면책 고지] 본 웹사이트에서 제공하는 취득세, 양도소득세, 증여세 계산 결과는 현행 소득세법, 지방세법, 상속세 및 증여세법에 기초한 모의 시뮬레이션입니다. 실제 과세관청의 부과 세액은 감면 특례, 주택 소유 히스토리, 주민등록표상 세대 분리 여부 등 개별 사실관계에 따라 달라질 수 있으므로, 최종 신고 및 계약 전 반드시 공인 세무사 또는 관할 세무서와 상담하시기 바랍니다.
@@ -3038,7 +3013,7 @@ window.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

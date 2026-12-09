@@ -4,7 +4,7 @@
   function loadCatalog(cb) {
     if (window.YOURTOOLS_CATALOG) return cb(window.YOURTOOLS_CATALOG);
     var s = document.createElement('script');
-    s.src = '/shared/tools-catalog.js';
+    s.src = '/shared/tools-catalog.js?v=20261209';
     s.onload = function () {
       if (window.YOURTOOLS_CATALOG) cb(window.YOURTOOLS_CATALOG);
     };
@@ -23,7 +23,23 @@
     var categoriesMap = {};
     catalog.categories.forEach(function (c) { categoriesMap[c.id] = c; });
 
-    // Populate related tools in footer if placeholder exists
+    // Populate same-category quick sub-navigation strip on tool pages
+    var subnavHost = document.getElementById('yt-subnav');
+    if (subnavHost && currentTool) {
+      var peers = catalog.tools.filter(function (t) { return t.category === currentTool.category; });
+      var catTitle = categoriesMap[currentTool.category] ? categoriesMap[currentTool.category].short : '';
+      subnavHost.innerHTML =
+        '<div class="yt-subnav-inner">' +
+          '<span class="yt-subnav-label">' + catTitle + '</span>' +
+          peers.map(function (t) {
+            return '<a class="yt-subnav-pill' + (t.slug === currentTool.slug ? ' yt-is-current' : '') + '" href="/' + t.slug + '">' +
+              t.short +
+            '</a>';
+          }).join('') +
+        '</div>';
+    }
+
+    // Populate related tools in footer
     var relatedHost = document.getElementById('yt-related-host');
     if (relatedHost && currentTool) {
       var related = catalog.tools.filter(function (t) {

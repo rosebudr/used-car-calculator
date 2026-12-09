@@ -2032,7 +2032,7 @@ img {
 
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -2051,12 +2051,13 @@ img {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 좌측 스카이스크래퍼 광고 (Desktop Floating 160x600) ─── -->
 
 
@@ -2088,46 +2089,7 @@ img {
 </header>
 
 <!-- ─── 사이트 접속 시 웰컴 광고 팝업 (Welcome Interstitial Modal - 규정 준수) ─── -->
-<div class="modal-overlay" id="welcomeModal" style="display:none;">
-  <div class="welcome-modal-card">
-    <div class="welcome-modal-top">
-      <button class="welcome-close-btn" onclick="closeWelcomeModal()" aria-label="닫기">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="welcome-badge">
-        <i class="fa-solid fa-sparkles"></i> 오늘의 운명 안내서
-      </div>
-      <h2 class="welcome-title">타로스텔라에 오신 것을 환영합니다</h2>
-      <p class="welcome-desc">당신이 마주한 고민의 실마리를 정통 타로 카드로 풀어보세요.</p>
-    </div>
-    <div class="welcome-body">
-      <div class="welcome-ad-box">
-        <div class="welcome-ad-header">
-          <span>SPONSORED ADVERTISEMENT</span>
-          <span>스폰서 링크</span>
-        </div>
-        <div class="welcome-ad-slot">
-          <!-- 애드센스 웰컴 배너 슬롯 -->
-          
-          
-          <div style="font-size:12px; color:#94a3b8; padding: 10px;">
-            <i class="fa-solid fa-wand-magic-sparkles" style="font-size:24px; color:#f59e0b; margin-bottom:6px;"></i><br>
-            타로스텔라는 무료로 운영되며 스폰서 광고를 통해 양질의 운세 콘텐츠를 제공합니다.
-          </div>
-        </div>
-      </div>
-      <button class="welcome-btn" onclick="closeWelcomeModal()">
-        <i class="fa-solid fa-cards-blank"></i> 오늘 내 운명의 타로점 시작하기
-      </button>
-      <div class="welcome-footer-row">
-        <label>
-          <input type="checkbox" id="dontShowToday"> 오늘 하루 다시 보지 않기
-        </label>
-        <span style="color:#64748b; font-size:11px;">안전하고 공정한 정통 타로 리딩</span>
-      </div>
-    </div>
-  </div>
-</div>
+
 
 <!-- ─── 메인 컨테이너 ─── -->
 <main class="main-wrapper">
@@ -3722,7 +3684,7 @@ function showToast(msg) {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

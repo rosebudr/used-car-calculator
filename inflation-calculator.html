@@ -1762,7 +1762,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1781,12 +1781,13 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600) ─── -->
 
 
@@ -1794,28 +1795,7 @@ body {
 
 
 <!-- ─── 접속 시 환영 전면 모달 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
-  <div class="welcome-ad-card">
-    <div class="welcome-ad-header">
-      <span class="ad-label">SPONSORED ADVERTISEMENT</span>
-      <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="광고 닫기">✕</button>
-    </div>
-    <div class="welcome-ad-body">
-      <!-- 구글 애드센스 모달 300x250 반응형 슬롯 -->
-      
-      <div class="ad-icon-box">💰</div>
-      <h3 id="welcome-modal-title">내 자산의 실질 구매력 지키기</h3>
-      <p>연 2.5% 인플레이션 시 20년 뒤 1억 원은 현재 약 6,100만 원의 가치로 하락합니다. 공인 통계청 데이터로 과거와 미래의 화폐가치를 무료로 시뮬레이션하세요.</p>
-      <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">계산기 바로 시작하기</button>
-    </div>
-    <div class="welcome-modal-footer">
-      <label>
-        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 동안 보지 않기
-      </label>
-      <button type="button" class="close-text-btn" onclick="closeWelcomeModal()">닫기</button>
-    </div>
-  </div>
-</div>
+
 
 <!-- ─── 상단 글로벌 네비게이션 ─── -->
 <nav class="top-navbar" aria-label="메인 네비게이션">
@@ -3066,7 +3046,7 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

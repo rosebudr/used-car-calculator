@@ -13,7 +13,7 @@
   --yt-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 
-/* Browser surface polish */
+/* Global browser surface & accessibility polish across all 36 pages */
 ::selection {
   background: #dbeafe;
   color: #0f172a;
@@ -21,12 +21,40 @@
 
 .yt-gnb a:focus-visible,
 .yt-gnb button:focus-visible,
+.yt-subnav a:focus-visible,
 .yt-drawer-panel a:focus-visible,
 .yt-drawer-panel button:focus-visible,
 .yt-drawer-panel input:focus-visible,
-.yt-portal-footer a:focus-visible {
-  outline: 2px solid #60a5fa;
+.yt-portal-footer a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2563eb;
   outline-offset: 2px;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+table,
+.yt-gnb,
+.yt-subnav {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Suppress any legacy placeholder ad boxes / auto-modals on tool pages */
+.ad-zone,
+.ad-banner-slot,
+.ad-wing-wrapper,
+.skyscraper-ad-wrapper,
+.side-banner-rail,
+.horizontal-ad-container,
+.incontent-ad-card,
+.inline-result-ad,
+.welcome-ad-overlay,
+.welcome-modal-overlay {
+  display: none !important;
 }
 
 .yt-gnb {
@@ -153,28 +181,94 @@
   height: 34px;
   padding: 0 12px;
   border-radius: 7px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.09);
   color: #ffffff;
   font-family: inherit;
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
-  font-variant-numeric: tabular-nums;
   transition: background-color 150ms ease, border-color 150ms ease, transform 150ms var(--yt-ease-out);
 }
 
 .yt-drawer-btn:hover {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.36);
 }
 
 .yt-drawer-btn:active {
   transform: scale(0.97);
 }
 
-/* Tool Switcher Modal / Drawer (Emil Kowalski motion craft) */
+/* Same-Category Quick Switcher Sub-Nav on Tool Pages */
+.yt-subnav {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  min-height: 40px;
+}
+
+.yt-subnav-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 6px 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.yt-subnav-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.yt-subnav-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #64748b;
+  white-space: nowrap;
+  padding-right: 4px;
+  flex-shrink: 0;
+}
+
+.yt-subnav-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #334155 !important;
+  text-decoration: none !important;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms var(--yt-ease-out);
+}
+
+.yt-subnav-pill:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1e3a5f !important;
+}
+
+.yt-subnav-pill:active {
+  transform: scale(0.97);
+}
+
+.yt-subnav-pill.yt-is-current {
+  background: #1e3a5f;
+  border-color: #1e3a5f;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Tool Switcher Modal / Drawer */
 .yt-drawer-backdrop {
   position: fixed;
   inset: 0;
@@ -539,10 +633,14 @@
   .yt-gnb-inner {
     padding: 0 14px;
   }
+  .yt-subnav-inner {
+    padding: 6px 14px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .yt-gnb *,
+  .yt-subnav *,
   .yt-drawer-backdrop,
   .yt-drawer-panel,
   .yt-drawer-panel *,
@@ -554,6 +652,7 @@
 
 @media print {
   .yt-gnb,
+  .yt-subnav,
   .yt-drawer-backdrop,
   .yt-portal-footer,
   .yt-ad-unit {

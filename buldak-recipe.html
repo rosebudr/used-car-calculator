@@ -2159,7 +2159,7 @@ img {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -2178,12 +2178,13 @@ img {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 날개 광고 (160x600 Skyscraper - 1380px 이상) ─── -->
 
 
@@ -2191,54 +2192,7 @@ img {
 
 
 <!-- ─── 접속 시 창 띄워서 광고보기 (Welcome Interstitial Modal) ─── -->
-<div id="welcomeModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
-  <div class="welcome-modal-card">
-    <div class="welcome-top-bar">
-      <button class="welcome-close-btn" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-      <div class="welcome-badge">
-        <i class="fa-solid fa-pepper-hot"></i> 오늘 하루 특선 레시피
-      </div>
-      <h2 id="welcomeTitle" class="welcome-title">불닭 & 라면 꿀조합 백과<br>방문을 환영합니다!</h2>
-      <p class="welcome-desc">국민 대표 라면 황금 레시피 30선과 스마트 조리 타이머를 무료로 이용하세요.</p>
-    </div>
 
-    <div class="welcome-body">
-      <div class="welcome-ad-slot-box">
-        <div class="welcome-ad-header">
-          <span>📢 SPONSORED ADVERTISEMENT</span>
-          <span>공식 광고 파트너</span>
-        </div>
-        
-        <!-- 구글 애드센스 300x250 반응형 슬롯 -->
-        
-        
-        
-        <!-- 백업 프로모션 배너 -->
-        <div class="welcome-ad-promo">
-          <div class="welcome-ad-icon">
-            <i class="fa-solid fa-bowl-rice"></i>
-          </div>
-          <div class="welcome-ad-text">
-            <h5>라면 전용 내열용기 & 인덕션 냄비</h5>
-            <p>열전도율 2배! 분식집 꼬들면을 집에서 그대로</p>
-          </div>
-        </div>
-      </div>
-
-      <button class="welcome-cta-btn" onclick="closeWelcomeModal()">
-        <i class="fa-solid fa-utensils"></i> 레시피 탐색 시작하기
-      </button>
-
-      <div class="welcome-footer-opts">
-        <label style="cursor:pointer;display:flex;align-items:center;gap:6px;">
-          <input type="checkbox" id="chkDontShowToday" style="accent-color: var(--primary);">
-          <span>오늘 하루 다시 보지 않기</span>
-        </label>
-        <span style="cursor:pointer;color:var(--text-light);" onclick="closeWelcomeModal()">닫기 ✕</span>
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 상단 글로벌 네비게이션 ─── -->
 <header class="header-nav">
@@ -4144,7 +4098,7 @@ window.addEventListener("keydown", (e) => {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

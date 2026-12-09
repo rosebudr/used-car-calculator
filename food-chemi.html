@@ -1912,7 +1912,7 @@ h1, h2, h3, h4, h5, h6, p, span, div, a, button, li {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1931,12 +1931,13 @@ h1, h2, h3, h4, h5, h6, p, span, div, a, button, li {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 좌측 고정 날개 광고 (데스크탑 화면 1540px 이상) ─── -->
 
 
@@ -2249,37 +2250,7 @@ h1, h2, h3, h4, h5, h6, p, span, div, a, button, li {
 </div>
 
 <!-- ─── 사이트 접속 시 웰컴 팝업 광고 모달 ─── -->
-<div class="welcome-modal-overlay" id="welcomeModal">
-  <div class="welcome-modal-content">
-    <div class="welcome-modal-header">
-      <div style="font-size:32px; margin-bottom:4px;">🥑</div>
-      <h3>오늘의 건강 식단 파트너, 푸드케미</h3>
-      <p>방문해 주셔서 감사합니다! 신선하고 건강한 음식 궁합을 지금 확인하세요.</p>
-    </div>
 
-    <div class="welcome-ad-box">
-      <div class="ad-label" style="position:absolute; top:4px; right:8px; background:transparent;">광고 · Sponsored</div>
-      <!-- 구글 애드센스 300x250 모달 배너 -->
-      
-      
-      <div style="color:#64748b; font-size:13px; text-align:center; padding:10px;">
-        🥗 <strong>푸드케미 스폰서 광고</strong><br>
-        <span style="font-size:11px; color:#94a3b8;">양질의 무료 정보 제공을 위한 공식 후원 영역입니다.</span>
-      </div>
-    </div>
-
-    <button class="welcome-action-btn" onclick="closeWelcomeModal()">
-      음식 궁합 및 레시피 탐색 시작하기
-    </button>
-
-    <div class="welcome-footer-row">
-      <label>
-        <input type="checkbox" id="chkDoNotShowToday"> 오늘 하루 보지 않기
-      </label>
-      <span class="btn-close-link" onclick="closeWelcomeModal()">창 닫기</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 애드센스 승인 필수 정책 모달 (About, Privacy, Terms, Disclaimer, Contact) ─── -->
 <div class="modal-overlay" id="policyModal" onclick="handleModalOutsideClick(event)">
@@ -3609,8 +3580,7 @@ function openPolicyModal(type) {
       <div style="background:#f8fafc; padding:16px; border-radius:8px; border:1px solid #e2e8f0; margin:16px 0;">
         <p>📧 <strong>공식 이메일:</strong> aringding@naver.com</p>
         <p>⏰ <strong>운영 시간:</strong> 평일 09:30 ~ 18:30 (주말 및 공휴일 제외)</p>
-        <p>🏢 <strong>주소:</strong> 대한민국 서울특별시 강남구 테헤란로 푸드케미 랩</p>
-      </div>
+        </div>
     `;
   }
 
@@ -3677,7 +3647,7 @@ function showToast(msg) {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

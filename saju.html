@@ -2118,7 +2118,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -2137,12 +2137,13 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 좌측 스카이스크래퍼 배너 (Desktop 1380px+) ─── -->
 
 
@@ -2172,46 +2173,7 @@ body {
 </header>
 
 <!-- ─── 사이트 접속 시 웰컴 광고 팝업 (Welcome Interstitial Modal - 규정 준수) ─── -->
-<div class="modal-overlay" id="welcomeModal" style="display:none;">
-  <div class="welcome-modal-card">
-    <div class="welcome-modal-top">
-      <button class="welcome-close-btn" onclick="closeWelcomeModal()" aria-label="닫기">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="welcome-badge">
-        <i class="fa-solid fa-sparkles"></i> 2025~2027 정통 만세력
-      </div>
-      <h2 class="welcome-title">천명사주에 오신 것을 환영합니다</h2>
-      <p class="welcome-desc">한국천문연구원 24절기 천문 시각 기반 정밀 만세력</p>
-    </div>
-    <div class="welcome-body">
-      <div class="welcome-ad-box">
-        <div class="welcome-ad-header">
-          <span>SPONSORED ADVERTISEMENT</span>
-          <span>스폰서 링크</span>
-        </div>
-        <div class="welcome-ad-slot">
-          <!-- 애드센스 웰컴 배너 슬롯 -->
-          
-          
-          <div style="font-size:12px; color:#94a3b8; padding: 12px;">
-            <i class="fa-solid fa-scale-balanced" style="font-size:24px; color:#f59e0b; margin-bottom:6px;"></i><br>
-            천명사주는 전 국민 누구나 무료로 정통 사주명리학을 열람할 수 있도록 스폰서 광고로 운영됩니다.
-          </div>
-        </div>
-      </div>
-      <button class="welcome-btn" onclick="closeWelcomeModal()">
-        <i class="fa-solid fa-wand-magic-sparkles"></i> 내 정통 사주팔자 무료 확인하기
-      </button>
-      <div class="welcome-footer-row">
-        <label>
-          <input type="checkbox" id="dontShowToday"> 오늘 하루 다시 보지 않기
-        </label>
-        <span style="color:#64748b; font-size:11px;">안전하고 신뢰받는 정통 만세력</span>
-      </div>
-    </div>
-  </div>
-</div>
+
 
 <!-- ─── 분석 중 3초 인터미션 광고 모달 ─── -->
 <div class="modal-overlay" id="analyzeModal" style="display:none;">
@@ -3027,7 +2989,7 @@ body {
     <a class="footer-link" onclick="openPolicyModal('disclaimer')">면책조항 및 고객문의</a>
   </div>
   <p style="margin-bottom:8px; color:#cbd5e1;">
-    천명사주 (Cheonmyeong Saju) · 운영팀: 명리역학연구회 · 사업자등록번호: 준비중 · 이메일: contact@cheonmyeong-saju.com
+    천명사주 (Cheonmyeong Saju) · 운영: YourTools (yourtools.co.kr) · 문의: aringding@naver.com
   </p>
   <p style="color:#94a3b8; font-size:11px; line-height:1.6;">
     본 서비스에서 제공하는 사주명리학 해석 및 만세력 정보는 전통 통계적 민속학 연구를 바탕으로 제작되었으며, 이용자의 주관적 판단을 돕는 참고 자료로 활용됩니다.<br>
@@ -3660,7 +3622,7 @@ const POLICY_TEXTS = {
       <p>Google을 포함한 제3자 공급업체는 쿠키를 사용하여 사용자가 본 웹사이트나 다른 웹사이트를 과거에 방문한 이력을 바탕으로 개인 맞춤형 광고를 게재합니다. Google의 광고 쿠키 사용으로 Google 및 파트너는 인터넷 방문 기록을 바탕으로 관련성 높은 광고를 제공할 수 있습니다. 이용자는 <a href="https://www.google.com/settings/ads" target="_blank" style="color:#f59e0b;">Google 광고 설정</a>에서 개인 맞춤 광고를 사용 중지할 수 있습니다.</p>
       <br>
       <h5>4. 개인정보 보호책임자 및 문의처</h5>
-      <p>개인정보 관련 문의나 제안 사항은 아래 고객지원 이메일로 접수해 주시면 지체 없이 처리해 드립니다.<br>이메일: contact@cheonmyeong-saju.com</p>
+      <p>개인정보 관련 문의나 제안 사항은 아래 고객지원 이메일로 접수해 주시면 지체 없이 처리해 드립니다.<br>이메일: aringding@naver.com</p>
     `
   },
   terms: {
@@ -3696,7 +3658,7 @@ const POLICY_TEXTS = {
       <br>
       <h5>2. 제휴 및 고객 지원 문의</h5>
       <p>오류 제보, 알고리즘 피드백, 제휴 문의는 아래 연락처로 접수해 주시기 바랍니다.<br>
-      이메일: contact@cheonmyeong-saju.com<br>
+      이메일: aringding@naver.com<br>
       답변 가능 시간: 평일 10:00 ~ 18:00 (공휴일 제외)</p>
     `
   }
@@ -3732,7 +3694,7 @@ function closePolicyModal() {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

@@ -1726,7 +1726,7 @@ input, select, textarea {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1745,12 +1745,13 @@ input, select, textarea {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600) ─── -->
 
 
@@ -2472,36 +2473,7 @@ input, select, textarea {
 </footer>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Interstitial Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <div class="welcome-icon-ring">📅</div>
-    <h3 id="welcome-modal-title"><span class="auto-year">2026</span> 연차 계산기 안내</h3>
-    <p>근로기준법 제60조 및 최신 대법원 판례 기준 입사일 vs 회계연도 연차 비교와 퇴직 시 정산 차액을 1초 만에 무료로 확인하세요.</p>
 
-    <!-- 모달 내부 애드센스 배너 슬롯 -->
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
-      
-      <!-- 애드센스 승인 전 모달 안내 슬롯 -->
-      <div style="padding:16px;text-align:center;">
-        <div style="font-size:14px;font-weight:700;color:var(--primary-indigo-dark);margin-bottom:6px;">💡 퇴직 전 연차 정산 꿀팁</div>
-        <div style="font-size:12px;color:var(--text-sub);line-height:1.5;">회계연도 기준 회사라도 퇴사 시 입사일 기준으로 계산하여 더 많은 연차수당을 받을 수 있습니다.</div>
-      </div>
-    </div>
-
-    <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">
-      계산기 바로가기 (닫기)
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 보지 않기
-      </label>
-      <span style="font-size:11px;color:#94a3b8;">1초 무료 계산</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 모바일 하단 플로팅 앵커 배너 ─── -->
 <aside class="mobile-anchor-ad" id="mobile-anchor-ad" aria-label="모바일 하단 배너">
@@ -3227,7 +3199,7 @@ function closePolicyModal(modalId) {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

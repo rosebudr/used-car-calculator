@@ -1654,7 +1654,7 @@ footer.site-footer {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 
@@ -1674,12 +1674,13 @@ footer.site-footer {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 상단 글로벌 네비게이션 ─── -->
 <nav class="top-navbar" aria-label="메인 네비게이션">
   <div class="top-navbar-inner">
@@ -2392,38 +2393,7 @@ footer.site-footer {
 </footer>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Interstitial Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-ad-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <div class="welcome-icon-ring">🚗</div>
-    <h3 id="welcome-modal-title"><span class="auto-year">2026</span> 자동차세 연납 계산기 안내</h3>
-    <p>지방세법 최신 개정안 기준 1월 연납 시 최고 약 4.58% 실질 세액 할인! 위택스 신청 전 예상 세액과 절약 금액을 1초 만에 무료로 확인하세요.</p>
 
-    <!-- 모달 내부 애드센스 배너 슬롯 -->
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag" style="font-size:10px;color:#94a3b8;font-weight:700;margin-bottom:6px;">SPONSORED ADVERTISEMENT</span>
-      
-      <!-- 애드센스 승인 전 모달 안내 슬롯 -->
-      <div style="padding:14px;text-align:center;">
-        <div style="font-size:14px;font-weight:700;color:var(--primary-indigo);margin-bottom:6px;">💡 연납 신청 꿀팁</div>
-        <div style="font-size:12px;color:var(--text-sub);line-height:1.5;">
-          한 번 연납으로 납부하면 다음 해부터는 관할 구청에서 매년 1월에 자동으로 연납 고지서를 보내주므로 다시 신청할 필요가 없습니다.
-        </div>
-      </div>
-    </div>
-
-    <button type="button" class="welcome-modal-btn" onclick="closeWelcomeModal()">
-      계산기 바로가기 (닫기)
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="welcome-today-hide"> 오늘 하루 보지 않기
-      </label>
-      <span style="font-size:11px;color:#94a3b8;">1초 무료 계산</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 모바일 하단 플로팅 앵커 배너 ─── -->
 <aside class="mobile-anchor-ad" id="mobile-anchor-ad" aria-label="모바일 하단 배너">
@@ -3080,7 +3050,7 @@ window.addEventListener('click', function(e) {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

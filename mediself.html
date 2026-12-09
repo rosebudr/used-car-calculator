@@ -1914,7 +1914,7 @@ footer {
 
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1933,38 +1933,15 @@ footer {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 0. 첫 접속 웰컴 팝업 배너 (광고 포함) ─── -->
-<div id="welcomeModal" class="welcome-modal-overlay" style="display:none;">
-  <div class="welcome-modal-content">
-    <button class="welcome-modal-close" onclick="closeWelcomeModal()" aria-label="닫기">&times;</button>
-    <div class="welcome-modal-header">
-      <span class="welcome-badge">🩺 메디셀프 건강 케어 서비스</span>
-      <h3>내 마음 & 건강 자가진단 1초 시작</h3>
-      <p>우울·불안·스트레스부터 신체 통증·아동 기질까지<br>회원가입 없이 즉시 무료로 확인하세요.</p>
-    </div>
 
-    <div class="welcome-modal-ad-box">
-      <span class="ad-tag">📢 SPONSORED ADVERTISEMENT</span>
-      
-      
-      <div style="font-size:12px;color:#64748b;margin-top:8px;">공식 심리상담 바우처 지원 및 맞춤 건강검진 혜택 안내</div>
-    </div>
-
-    <button class="btn-welcome-modal-start" onclick="startFromWelcomeModal()">무료 자가진단 바로 시작</button>
-    <div class="welcome-modal-bottom-row">
-      <label>
-        <input type="checkbox" id="chkDontShowToday"> 오늘 하루 다시 보지 않기
-      </label>
-      <span class="btn-close-text" onclick="closeWelcomeModal()">닫기</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 스크롤 시 화면에 항상 고정되는 플로팅 목록 버튼 ─── -->
 <button id="floatingBackBtn" class="floating-back-btn" onclick="goHome()" title="다른 검사 목록으로 돌아가기">
@@ -2288,9 +2265,8 @@ footer {
     </div>
 
     <p>
-      <strong>메디셀프 (MediSelf) - 대한민국 1등 국민 자가진단 & 심리검사 종합 플랫폼</strong><br>
-      운영사: 메디셀프 헬스케어 미디어랩 | 이메일: aringding@naver.com <br>
-      주소: 서울특별시 강남구 테헤란로 152 강남파이낸스센터 18층
+      <strong>메디셀프 (MediSelf) - 102종 공인 심리검사 & 건강 자가진단 종합 플랫폼</strong><br>
+      운영: YourTools (yourtools.co.kr) | 문의: aringding@naver.com
     </p>
 
     <div class="disclaimer-text">
@@ -3065,7 +3041,7 @@ function closePolicyModal() {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

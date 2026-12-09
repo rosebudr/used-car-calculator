@@ -1725,7 +1725,7 @@ input, select, textarea {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1744,12 +1744,13 @@ input, select, textarea {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 상단 글로벌 네비게이션 ─── -->
 <header class="top-navbar">
   <div class="top-navbar-inner">
@@ -2577,36 +2578,7 @@ input, select, textarea {
 </main>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Ad Interstitial Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <div class="welcome-icon-ring">🎁</div>
-    <h3><span class="auto-year">2026</span> 직장인 연말정산 절세 가이드</h3>
-    <p>최신 소득세법과 월세·연금 세액공제 상향 개정 사항이 반영되었습니다. 모의 계산 전 스폰서 혜택을 확인해보세요.</p>
 
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
-      
-      <!-- 대체 모달 배너 -->
-      <div class="welcome-ad-promo-inner">
-        <div class="promo-icon">📈</div>
-        <div class="promo-title"><span class="auto-year">2026</span> 직장인 13월의 월급 환급 리포트</div>
-        <div class="promo-sub">카드 황금비율 & 월세 170만원 환급 전략 즉시 확인</div>
-      </div>
-    </div>
-
-    <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
-      계산기 바로 시작하기
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="chk-hide-today"> 오늘 하루 동안 보지 않기
-      </label>
-      <span style="color:#94a3b8;">무료 금융 도구</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 개인정보처리방침 모달 (애드센스 정책 필수) ─── -->
 <div class="policy-modal-overlay" id="privacy-modal">
@@ -3188,7 +3160,7 @@ window.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

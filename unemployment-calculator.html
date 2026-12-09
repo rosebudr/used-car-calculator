@@ -1928,7 +1928,7 @@ input, select, textarea {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1947,12 +1947,13 @@ input, select, textarea {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 배너 (1480px 이상) ─── -->
 
 
@@ -1960,37 +1961,7 @@ input, select, textarea {
 
 
 <!-- ─── 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <div class="welcome-icon-ring">📋</div>
-    <h3 id="modal-title"><span class="dynamic-year">2026</span> 실업급여 모의계산기</h3>
-    <p>고용노동부 최신 고용보험법 법정 상·하한액 및 연령별 소정급여일수가 반영되었습니다. 무료 계산 전 추천 혜택을 확인하세요.</p>
 
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
-      <!-- 구글 애드센스 모달 슬롯 -->
-      
-      <!-- 대체 모달 광고 -->
-      <div class="welcome-ad-promo-inner">
-        <div class="promo-icon">🎯</div>
-        <div class="promo-title"><span class="dynamic-year">2026</span> 청년·구직자 재도약 패키지</div>
-        <div class="promo-sub">최대 300만원 구직촉진수당 & 1:1 맞춤형 취업 컨설팅 무료 지원</div>
-      </div>
-    </div>
-
-    <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
-      계산기 바로 시작하기
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="chk-hide-today"> 오늘 하루 동안 보지 않기
-      </label>
-      <span style="color:#94a3b8;">고용안정 공공정보</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 상단 네비게이션 ─── -->
 <nav class="top-navbar" aria-label="사이트 상단 네비게이션">
@@ -3216,7 +3187,7 @@ function closeLegalModal() {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

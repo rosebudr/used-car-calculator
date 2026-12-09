@@ -1665,7 +1665,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1684,64 +1684,20 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 양쪽 스카이스크래퍼 광고 (160x600) ─── -->
 
 
 
 
 <!-- ─── 접속 시 창 띄워서 광고보기 (Welcome Interstitial Modal) ─── -->
-<div id="welcome-modal" class="welcome-ad-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
-  <div class="welcome-modal-card">
-    <div class="welcome-top-bar">
-      <button class="welcome-close-btn" onclick="closeWelcomeModal()" aria-label="닫기">✕</button>
-      <div class="welcome-badge">
-        <span>📢 <span class="auto-year">2026</span> 주택임대차 금융 가이드</span>
-      </div>
-      <h2 id="welcomeTitle" class="welcome-title">전월세 전환율 & 보증금 유불리<br>계산 포털에 오신 것을 환영합니다</h2>
-      <p class="welcome-desc">주택임대차보호법 법정 상한선(기준금리+2.0%) 및 대출이자·세액공제를 종합 분석합니다.</p>
-    </div>
 
-    <div class="welcome-body">
-      <div class="welcome-ad-slot-box">
-        <div class="welcome-ad-header">
-          <span>SPONSORED ADVERTISEMENT</span>
-          <span>공식 광고 파트너</span>
-        </div>
-        
-        <!-- 구글 애드센스 300x250 반응형 슬롯 -->
-        
-        
-        
-        <!-- 백업 프로모션 배너 -->
-        <div class="welcome-ad-promo">
-          <div class="promo-icon">🏡</div>
-          <div>
-            <h5>1금융권 주택담보·전세자금 최저금리 비교</h5>
-            <p>신용점수 영향 없이 1분 만에 은행별 우대금리 조건 확인</p>
-          </div>
-        </div>
-      </div>
-
-      <button class="welcome-cta-btn" onclick="closeWelcomeModal()">
-        <span>계산기 시작하기</span> →
-      </button>
-
-      <div class="welcome-footer-opts">
-        <label style="cursor:pointer;display:flex;align-items:center;gap:6px;">
-          <input type="checkbox" id="chk-hide-today" style="accent-color: var(--primary-blue);">
-          <span>오늘 하루 다시 보지 않기</span>
-        </label>
-        <span style="cursor:pointer;color:var(--text-light);" onclick="closeWelcomeModal()">닫기 ✕</span>
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 상단 글로벌 네비게이션 ─── -->
 <header class="top-navbar">
@@ -2255,21 +2211,7 @@ body {
 
   <!-- ─── 본문 중간 인피드 광고 배너 ─── -->
   <div class="in-content-ad-wrapper">
-    <div class="ad-banner-box">
-      
-      
-
-      <div class="ad-banner-placeholder-h">
-        <div class="ad-banner-left">
-          <div class="icon">🔍</div>
-          <div>
-            <div class="ad-banner-title">국토교통부 실거래가 공개시스템 실시간 전월세 시세 조회</div>
-            <div class="ad-banner-subtitle">우리 동네 아파트·오피스텔·빌라 최근 실제 체결된 보증금 및 전환율 확인</div>
-          </div>
-        </div>
-        <a href="https://rt.molit.go.kr" target="_blank" rel="noopener noreferrer" class="ad-banner-btn">국토부 실거래가 보기</a>
-      </div>
-    </div>
+    
   </div>
 
   <!-- ─── 2026 주택 유형별 전월세 전환율 통계 조견표 ─── -->
@@ -3292,7 +3234,7 @@ document.addEventListener('DOMContentLoaded', () => {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

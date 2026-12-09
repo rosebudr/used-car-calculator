@@ -1496,7 +1496,7 @@ footer {
 
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1515,12 +1515,13 @@ footer {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 날개 광고 (160x600 Skyscraper - 1380px 이상 노출) ─── -->
 
 
@@ -1528,51 +1529,7 @@ footer {
 
 
 <!-- ─── 접속 시 창 띄워서 광고보기 (Welcome Interstitial Modal) ─── -->
-<div id="welcomeModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
-  <div class="modal-card">
-    <div class="modal-top-bar">
-      <button class="modal-close-btn" onclick="closeWelcomeModal()" aria-label="닫기">✕</button>
-      <div class="modal-badge">
-        <i class="fa-solid fa-cloud-sun"></i> 실시간 대기질 위성 리포트
-      </div>
-      <h2 id="welcomeTitle" class="modal-title">전국 실시간 미세먼지 지도<br>방문을 환영합니다!</h2>
-      <p class="modal-desc">초고해상도 위성지도와 바람길 기류 예측으로 오늘 하루 호흡기 건강을 안전하게 지키세요.</p>
-    </div>
 
-    <div class="modal-body">
-      <!-- 구글 애드센스 모달 슬롯 -->
-      <div class="modal-ad-zone">
-        <div class="modal-ad-label">광고 · Sponsored</div>
-        
-        
-        <!-- 애드센스 로딩 전 / 미표시 시 대체 콘텐츠 -->
-        <div class="modal-dummy-promo">
-          <i class="fa-solid fa-shield-virus"></i>
-          <h4>미세먼지·환절기 호흡기 케어 대전</h4>
-          <p>비강 세척기 & KF94 마스크 패키지 무료배송 이벤트</p>
-          <span style="font-size:11px; font-weight:700; color:#059669; background:#d1fae5; padding:3px 8px; border-radius:10px;">한정수량 프로모션</span>
-        </div>
-      </div>
-
-      <div class="modal-summary-box">
-        <strong>💡 오늘의 대기질 요약 가이드</strong><br>
-        수도권 및 중부지방은 북서풍의 영향으로 오전 한때 미세먼지 농도가 다소 높을 수 있습니다. 외출 시 KF80 이상의 보건용 마스크를 준비하시기 바랍니다.
-      </div>
-    </div>
-
-    <div class="modal-footer">
-      <button class="btn-modal-primary" onclick="closeWelcomeModal()">
-        <i class="fa-solid fa-map-location-dot"></i> 미세먼지 지도 바로 확인하기
-      </button>
-      <div class="modal-footer-sub">
-        <label>
-          <input type="checkbox" id="modalDismiss24h"> 오늘 하루 다시 보지 않기
-        </label>
-        <span style="cursor:pointer;" onclick="closeWelcomeModal()">창 닫기 ✕</span>
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- ─── Top Navigation Bar ─── -->
 <nav class="top-nav" aria-label="메인 네비게이션">
@@ -3094,7 +3051,7 @@ window.addEventListener('DOMContentLoaded', () => {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

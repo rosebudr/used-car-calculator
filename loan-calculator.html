@@ -1602,7 +1602,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1621,12 +1621,13 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 배너 (160x600 고정) ─── -->
 
 
@@ -2265,34 +2266,7 @@ body {
 </main>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal">
-  <div class="welcome-ad-modal">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <span class="welcome-ad-badge"><span class="auto-year">2026</span> 금융 계산 리서치</span>
-    <h3 class="welcome-ad-title">대출 이자 계산기 방문을 환영합니다</h3>
-    <p class="welcome-ad-desc">원리금균등·원금균등·만기일시 3대 상환 방식을 정밀 비교해보세요.</p>
-    
-    <!-- 모달 내부 배너 영역 -->
-    <div class="welcome-ad-slot-box">
-      <span class="ad-tag" style="margin-bottom:8px;">ADVERTISEMENT</span>
-      
-      <div class="promo-title">🏦 최신 시중은행 대출 금리 비교 & 절세 가이드</div>
-      <div class="promo-sub">스트레스 DSR 3단계 및 금리인하요구권 혜택 확인</div>
-      <a href="#guide-repayment" class="promo-link" onclick="closeWelcomeModal()">이자 절약 팁 확인하기</a>
-    </div>
 
-    <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
-      대출 이자 계산기 바로 이용하기
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="chk-today-dismiss"> 오늘 하루 동안 이 창 보지 않기
-      </label>
-      <span style="cursor:pointer;" onclick="closeWelcomeModal()">닫기</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 정책 모달 1: 개인정보처리방침 ─── -->
 <div class="policy-modal-overlay" id="privacy-modal">
@@ -3158,7 +3132,7 @@ document.addEventListener('DOMContentLoaded', () => {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

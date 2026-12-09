@@ -1601,7 +1601,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1620,12 +1620,13 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600 고정) ─── -->
 
 
@@ -2441,41 +2442,7 @@ body {
 </main>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal">
-  <div class="welcome-ad-box">
-    <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    <div class="welcome-icon-ring">🏢</div>
-    <h3><span class="auto-year">2026</span> 부동산 복비 계산기 안내</h3>
-    <p>
-      공인중개사법 시행규칙 별표1 법정 상한요율과 월세 70배 특례 산식이 완벽 반영되었습니다. 계약 전 스폰서 금융 혜택을 확인해보세요.
-    </p>
 
-    <div class="welcome-ad-slot-frame">
-      <span class="ad-tag">SPONSORED ADVERTISEMENT</span>
-      <!-- 구글 애드센스 모달 슬롯 -->
-      
-      <!-- 대체 모달 광고 -->
-      <div class="welcome-ad-promo-inner">
-        <div class="promo-icon">🏡</div>
-        <div>
-          <div class="promo-title"><span class="auto-year">2026</span> 내 집 마련 주택담보대출 우대금리</div>
-          <div class="promo-sub">디딤돌·신생아 특례대출 금리 1%대 조건 & 한도 비교</div>
-        </div>
-      </div>
-    </div>
-
-    <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
-      계산기 바로 시작하기
-    </button>
-
-    <div class="welcome-modal-footer-opts">
-      <label>
-        <input type="checkbox" id="chk-hide-today"> 오늘 하루 동안 보지 않기
-      </label>
-      <span style="color:#94a3b8;">무료 부동산 법률 도구</span>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 개인정보처리방침 모달 ─── -->
 <div class="policy-modal-overlay" id="privacy-modal">
@@ -3101,7 +3068,7 @@ function showToast(msg) {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>

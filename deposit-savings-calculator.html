@@ -1683,7 +1683,7 @@ body {
 }
 </style>
 <!-- YT-PORTAL-HEAD-START -->
-<link rel="stylesheet" href="/shared/portal.css">
+<link rel="stylesheet" href="/shared/portal.css?v=20261209">
 <!-- YT-PORTAL-HEAD-END -->
 </head>
 <body>
@@ -1702,12 +1702,13 @@ body {
     <div class="yt-gnb-right">
       <a href="/" class="yt-gnb-link yt-hide-mobile">홈</a>
       <a href="/about" class="yt-gnb-link yt-hide-mobile">소개</a>
+      <a href="/contact" class="yt-gnb-link yt-hide-mobile">문의</a>
       <button type="button" class="yt-drawer-btn" data-yt-open-drawer>전체 도구 (31)</button>
     </div>
   </div>
 </nav>
+<div class="yt-subnav" id="yt-subnav" aria-label="같은 분야 도구 바로가기"></div>
 <!-- YT-PORTAL-GNB-END -->
-
 <!-- ─── 데스크톱 좌측 스카이스크래퍼 광고 (160x600 고정) ─── -->
 
 
@@ -2293,37 +2294,7 @@ body {
 </main>
 
 <!-- ─── 사이트 접속 시 환영 모달 전면 광고창 (Welcome Ad Modal) ─── -->
-<div class="welcome-ad-overlay" id="welcome-modal">
-  <div class="welcome-ad-modal">
-    <div class="welcome-ad-header">
-      <div class="welcome-ad-header-title">
-        <span>🎉</span> <span class="auto-year">2026</span> 예·적금 절세 혜택 안내
-      </div>
-      <button type="button" class="welcome-ad-close" onclick="closeWelcomeModal()" aria-label="창 닫기">✕</button>
-    </div>
-    
-    <div class="welcome-ad-body">
-      <div class="modal-ad-banner">
-        <div class="modal-ad-tag">SPONSORED / ADVERTISEMENT</div>
-        <div class="modal-ad-headline">💰 이자소득세 15.4%를 1.4%로 줄이는 법</div>
-        <div class="modal-ad-desc">
-          신협·새마을금고·농협 세금우대 3,000만원 한도와 비과세종합저축 5,000만원 한도를 계산기에서 즉시 비교하세요!
-        </div>
-        <a href="#compare-section" class="btn-modal-action" onclick="closeWelcomeModal()">절세 비교표 바로가기</a>
-      </div>
 
-      <button type="button" class="btn-welcome-confirm" onclick="closeWelcomeModal()">
-        계산기 바로 시작하기
-      </button>
-
-      <div class="welcome-modal-footer-opts">
-        <label>
-          <input type="checkbox" id="chk-hide-today"> 오늘 하루 동안 보지 않기
-        </label>
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- ─── 개인정보처리방침 모달 ─── -->
 <div class="policy-modal-overlay" id="privacy-modal">
@@ -3029,7 +3000,7 @@ document.addEventListener('DOMContentLoaded', () => {
     </div>
   </div>
 </footer>
-<script defer src="/shared/portal.js"></script>
+<script defer src="/shared/portal.js?v=20261209"></script>
 <!-- YT-PORTAL-FOOTER-END -->
 </body>
 </html>
